@@ -1,2 +1,2 @@
-# FashionUpP000368SE
+# FashionUp game using Unity
 
