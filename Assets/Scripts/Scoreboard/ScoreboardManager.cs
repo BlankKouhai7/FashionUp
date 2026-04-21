@@ -13,7 +13,7 @@ public class ScoreboardManager : MonoBehaviour
     public GameObject attemptsCanvas;
 
     [Header("Selected View Elements")]
-    public Text selectedLevelText;
+    public TMP_Text selectedLevelText;
 
     [Header("Score Table")]
     public Transform scoreTableContent; // Content under ScoreboardCanvas
@@ -133,9 +133,9 @@ public class ScoreboardManager : MonoBehaviour
             Transform row = historyTableContent.GetChild(i);
             row.gameObject.SetActive(true);
 
-            Text dateText = row.Find("DateText").GetComponent<Text>();
-            Text scoreText = row.Find("ScoreText").GetComponent<Text>();
-            Text timeText = row.Find("TimeText").GetComponent<Text>();
+            TMP_Text dateText = row.Find("DateText").GetComponent<TMP_Text>();
+            TMP_Text scoreText = row.Find("ScoreText").GetComponent<TMP_Text>();
+            TMP_Text timeText = row.Find("TimeText").GetComponent<TMP_Text>();
             Image medalImage = row.Find("Image").GetComponent<Image>();
 
             dateText.text = entry.date;
@@ -201,7 +201,31 @@ public class ScoreboardManager : MonoBehaviour
                 break;
 
             case "Level3Time":
-                PopulateHistory("Level3TimeHistory", "Level 3: Time Mode", false, MedalType.TimeLevel3);
+                PopulateHistory("Level3TimeHistory", "Level 3: Time Mode", false, MedalType.TimeStandard);
+                break;
+
+            case "Level4Score":
+                PopulateHistory("Level4ScoreHistory", "Level 4: Standard Mode", true, MedalType.Score10Based);
+                break;
+
+            case "Level4Time":
+                PopulateHistory("Level4TimeHistory", "Level 4: Time Mode", false, MedalType.TimeStandard);
+                break;
+
+            case "Level5Score":
+                PopulateHistory("Level5ScoreHistory", "Level 5: Standard Mode", true, MedalType.Score10Based);
+                break;
+
+            case "Level5Time":
+                PopulateHistory("Level5TimeHistory", "Level 5: Time Mode", false, MedalType.TimeStandard);
+                break;
+
+            case "Level6Score":
+                PopulateHistory("Level6ScoreHistory", "Level 6: Standard Mode", true, MedalType.Score10Based);
+                break;
+
+            case "Level6Time":
+                PopulateHistory("Level6TimeHistory", "Level 6: Time Mode", false, MedalType.TimeStandard);
                 break;
 
             default:
