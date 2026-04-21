@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Globalization;
 using UnityEngine;
 using UnityEngine.UI;
+using TMPro;
 
 
 public class ScoreboardManager : MonoBehaviour
@@ -216,8 +217,8 @@ public enum MedalType { Score10Based, TimeStandard, TimeLevel3 }
 public class LevelSummary
 {
     public string displayName;       // e.g. "Level 1: Standard Mode"
-    public Text scoreText;           // BestScoreText
-    public Text timeText;            // BestTimeText
+    public TMP_Text scoreText;           // BestScoreText
+    public TMP_Text timeText;            // BestTimeText
     public Image medalImage;         // Medal image
     public string playerPrefKey;     // e.g. "Level1BestScore"
     public bool isScoreMode;         // true for score, false for time
