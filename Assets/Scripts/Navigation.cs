@@ -34,4 +34,26 @@ public class Navigation : MonoBehaviour
     {
         SceneManager.LoadScene("HomePage");
     }
+    public void GoToWhatAreTextiles()
+    {
+        SceneManager.LoadScene("WhatAreTextiles");
+    }
+    public void GoToFibresToFabrics()
+    {
+        SceneManager.LoadScene("FibresToFabrics");
+    }
+    public void GoToUnderstandingMaterials()
+    {
+        SceneManager.LoadScene("UnderstandingMaterials");
+    }
+      public void GoToWhyTextiles()
+    {
+        SceneManager.LoadScene("WhyTextiles");
+    }
+
+    public void GoToHome()
+    {
+        SceneManager.LoadScene("BgInfoPage"); // main bg page name
+    }
+ 
 }
