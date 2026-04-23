@@ -3,6 +3,9 @@ using UnityEngine.SceneManagement;
 
 public class Navigation : MonoBehaviour
 {
+
+    private string chapters;
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -51,7 +54,7 @@ public class Navigation : MonoBehaviour
         SceneManager.LoadScene("WhyTextiles");
     }
 
-    public void GoToHome()
+    public void GoToBackgroundInformationSelection()
     {
         SceneManager.LoadScene("BgInfoPage"); // main bg page name
     }
