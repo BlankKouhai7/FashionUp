@@ -3,7 +3,9 @@ using System.Collections.Generic;
 using System.Globalization;
 using UnityEngine;
 using UnityEngine.UI;
-using TMPro;
+using System.ComponentModel;
+using System.Diagnostics;
+using System.Reflection;
 
 
 public class ScoreboardManager : MonoBehaviour
@@ -13,7 +15,7 @@ public class ScoreboardManager : MonoBehaviour
     public GameObject attemptsCanvas;
 
     [Header("Selected View Elements")]
-    public TMP_Text selectedLevelText;
+    public Text selectedLevelText;
 
     [Header("Score Table")]
     public Transform scoreTableContent; // Content under ScoreboardCanvas
@@ -30,13 +32,12 @@ public class ScoreboardManager : MonoBehaviour
     private bool currentIsScoreMode;
     private MedalType currentMedalType;
 
-
-
     // Start is called before the first frame update
     void Start()
     {
         ShowMainScoreboard(); // Show ScoreboardCanvas by default
         PopulateMainScoreboard();
+
     }
 
     public void ShowMainScoreboard()
@@ -118,6 +119,7 @@ public class ScoreboardManager : MonoBehaviour
             return; // Nothing to populate
         }
 
+
         // Get all child rows automatically
         int rowCount = historyTableContent.childCount;
 
@@ -133,9 +135,9 @@ public class ScoreboardManager : MonoBehaviour
             Transform row = historyTableContent.GetChild(i);
             row.gameObject.SetActive(true);
 
-            TMP_Text dateText = row.Find("DateText").GetComponent<TMP_Text>();
-            TMP_Text scoreText = row.Find("ScoreText").GetComponent<TMP_Text>();
-            TMP_Text timeText = row.Find("TimeText").GetComponent<TMP_Text>();
+            Text dateText = row.Find("DateText").gameObject.GetComponent<Text>();
+            Text scoreText = row.Find("ScoreText").gameObject.GetComponent<Text>();
+            Text timeText = row.Find("TimeText").gameObject.GetComponent<Text>();
             Image medalImage = row.Find("Image").GetComponent<Image>();
 
             dateText.text = entry.date;
@@ -241,8 +243,8 @@ public enum MedalType { Score10Based, TimeStandard, TimeLevel3 }
 public class LevelSummary
 {
     public string displayName;       // e.g. "Level 1: Standard Mode"
-    public TMP_Text scoreText;           // BestScoreText
-    public TMP_Text timeText;            // BestTimeText
+    public Text scoreText;           // BestScoreText
+    public Text timeText;            // BestTimeText
     public Image medalImage;         // Medal image
     public string playerPrefKey;     // e.g. "Level1BestScore"
     public bool isScoreMode;         // true for score, false for time
