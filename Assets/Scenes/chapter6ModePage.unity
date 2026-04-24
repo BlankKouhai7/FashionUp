@@ -706,8 +706,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 194}
-  m_SizeDelta: {x: 200, y: 50}
+  m_AnchoredPosition: {x: 4.2233, y: 194}
+  m_SizeDelta: {x: 652.3699, y: 57.0683}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &780014816
 MonoBehaviour:
@@ -729,7 +729,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Topic
+  m_text: 6. Selecting Textiles for End Use
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1033,6 +1033,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: HomePage
       objectReference: {fileID: 0}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 141548961}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: gotoHomePage
+      objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -1293,6 +1301,34 @@ PrefabInstance:
     - target: {fileID: 2578221278618010280, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
       propertyPath: m_Name
       value: BackIcon
+      objectReference: {fileID: 0}
+    - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 141548961}
+    - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: gotoHomePage
+      objectReference: {fileID: 0}
+    - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Navigation, Assembly-CSharp
+      objectReference: {fileID: 0}
+    - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
