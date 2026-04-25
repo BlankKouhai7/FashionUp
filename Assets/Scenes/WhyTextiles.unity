@@ -285,11 +285,11 @@ MonoBehaviour:
   m_text: 'Understanding textiles helps fashion students make better decisions about
     product quality, performance, sustainability, & cost.
 
-    
 
-    It allows
-    future professionals to choose the right materials for the right purpose & to
-    communicate effectively with suppliers & manufacturers.
+
+    It allows future
+    professionals to choose the right materials for the right purpose & to communicate
+    effectively with suppliers & manufacturers.
 
 '
   m_isRightToLeft: 0
@@ -722,7 +722,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: -7715037564853632802, guid: dad6ee6ed366a4ef2b02d398efea998b, type: 3}
+  m_Sprite: {fileID: 21300000, guid: dad6ee6ed366a4ef2b02d398efea998b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
