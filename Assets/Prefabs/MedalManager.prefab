@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8142748949510791776
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 134345742914779143}
+  - component: {fileID: 4371405975979829956}
+  m_Layer: 0
+  m_Name: MedalManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &134345742914779143
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8142748949510791776}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4371405975979829956
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8142748949510791776}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a97d8f8626d2fc48806c81f175d1512, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  medalImage: {fileID: 0}
+  diamondMedalSprite: {fileID: 3244622203517571467, guid: 589a2a64347fb354d804d16068250096,
+    type: 3}
+  goldMedalSprite: {fileID: -3988769855312385993, guid: 0cf0df7e27c78bf4f90079fdb919be92,
+    type: 3}
+  silverMedalSprite: {fileID: -8584647517806083662, guid: 4e67d5d2cf63d8c47b8b7e396fc77223,
+    type: 3}
+  bronzeMedalSprite: {fileID: 283712890811582696, guid: e5e344fe5d5390c43813e209c17bcf74,
+    type: 3}
+  rustyMedalSprite: {fileID: -3850219862764381112, guid: b952d1920b92ca74aa9aa0f843f42942,
+    type: 3}
+  bronzeMedal: {fileID: 1775064582653446205, guid: 4e4a50f51348aac47bd1858f091381a3,
+    type: 3}
+  silverMedal: {fileID: 1234098243057016982, guid: 6e40e7b2db64c45478c520aa9d6e60f8,
+    type: 3}
+  goldMedal: {fileID: 4406616278788478315, guid: 3f937705f13f6c14481348828b8a417f,
+    type: 3}
+  diamondMedal: {fileID: 1651734158066113923, guid: f5806d5f08bd61849bfd5e73067806ef,
+    type: 3}
+  rustyMedal: {fileID: 8026886450961202868, guid: 9d25ea20f16ffb04db394cc5abb460a0,
+    type: 3}
