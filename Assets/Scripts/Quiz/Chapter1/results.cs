@@ -1,0 +1,68 @@
+using System;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class results : MonoBehaviour
+{
+    // initializing fields for displaying the results 
+    public TextMeshProUGUI score;
+    public TextMeshProUGUI feedback;
+    public Image medalFromScore;
+    public TextMeshProUGUI highScore;
+    private String summaryText;
+
+
+    public Button restartLevel; 
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        score.text = "You Scored: " + progressTracker.currentScore.ToString();
+        highScore.text = "Your best score is: " ; 
+        
+        if(progressTracker.currentScore == 10)
+        {
+           medalFromScore.sprite = Resources.Load<Sprite>("Diamond");  
+           //feedback.text = 
+        }
+        else if(progressTracker.currentScore >= 9)
+        {
+            medalFromScore.sprite = Resources.Load<Sprite>("Gold");
+        }
+        else if(progressTracker.currentScore >= 7)
+        {
+            medalFromScore.sprite = Resources.Load<Sprite>("Silver");
+        }
+        else if(progressTracker.currentScore >= 5)
+        {
+            medalFromScore.sprite = Resources.Load<Sprite>("Bronze");
+        }
+        else
+        {
+            medalFromScore.sprite = Resources.Load<Sprite>("Rust");
+
+        }
+
+        feedback.text = addFeedback(progressTracker.currentScore);
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+
+    public string addFeedback(int score)
+    {
+        string feedbackSummary = score switch
+        {
+            
+            10 => "A perfect score! Your knowledge is obviously crystal clear.", 
+            >= 9 => "Well done! Your chemistry prowess is gold standard.", 
+            >= 7 => "Great work with sterling effort!", 
+            >= 5 => "Nice try! You joined tin and copper.",
+            _ => "Good Effort! But your chemistry is a little rusty."
+        };
+        return feedbackSummary;
+    }
+}

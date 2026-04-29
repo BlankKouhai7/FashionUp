@@ -1,0 +1,65 @@
+{
+    "chapter": "2",
+    "QuizQuestions":
+    [
+        {
+            "type": "Multiple Choice",
+            "prompt": "What is yarn?​",
+            "correctAnswer": "Fibres twisted together​​",
+            "otherOptions": ["A woven fabric​​", "A dyeing technique​​", "A garment steam​​"]
+        },
+        {
+            "type": "Image-based",
+            "prompt": "This type of yarn is made by twisting yarns together to improve strength​​",
+            "correctAnswer": "Ply yarn​",
+            "otherOptions":["Staple yarn​", "Filament yarn​", "Placeholder"]
+        },
+        {
+            "type": "True or False",
+            "prompt": "Filament yarns are long, continuous fibres​​",
+            "correctAnswer": "True"
+        },
+        {
+            "type": "Multiple Choice",
+            "prompt": "Staple fibres must be:​​",
+            "correctAnswer": "Twisted to form yarn​",
+            "otherOptions": ["Melted","Printed","Plated"]
+        },
+        {
+            "type": "Multiple Choice",
+            "prompt": "Which yarn is smoother?​​​",
+            "correctAnswer": "Filament yarn​​",
+            "otherOptions": ["Staple yarn​","Placeholder","Placeholder"]   
+        },
+        {
+            "type": "Multiple Choice",
+            "prompt": "A cotton-polyester blended yarn is made for:​​",
+            "correctAnswer": "Lower cost, better performance​",
+            "otherOptions": ["Luxury shine​", "Waterproofing​", "Heat setting​"]
+        }
+        , 
+        {
+            "type":"Multiple Choice",
+            "prompt": "Yarn count primarily tells us:​​",
+            "correctAnswer": "Thickness",
+            "otherOptions": ["Colour", "Stretch", "Price"]
+        },
+          {
+            "type":"True or False",
+            "prompt": "Placeholder1​",
+            "correctAnswer": "False"
+        }
+        ,
+          {
+            "type":"True or False",
+            "prompt": "Placeholder2",
+            "correctAnswer": "True"
+        },
+          {
+            "type":"True or False",
+            "prompt": "Placeholder3",
+            "correctAnswer": "False"
+        }
+
+    ]
+}
