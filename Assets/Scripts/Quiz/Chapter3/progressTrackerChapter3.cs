@@ -16,6 +16,7 @@ public class progressTrackerChapter3 : MonoBehaviour
 
     void Start()
     {
+        Debug.Log("Current Score:" + currentScore);
         Debug.Log(progress);
         checkAnswerChapter3.userAnswer = "";
         progressStatus.text = "Question: " + progress.ToString() + "/10";  

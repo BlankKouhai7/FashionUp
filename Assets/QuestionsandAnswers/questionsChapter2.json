@@ -25,11 +25,12 @@
             "correctAnswer": "Twisted to form yarn​",
             "otherOptions": ["Melted","Printed","Plated"]
         },
+
         {
             "type": "Multiple Choice",
             "prompt": "Which yarn is smoother?​​​",
             "correctAnswer": "Filament yarn​​",
-            "otherOptions": ["Staple yarn​","Placeholder","Placeholder"]   
+            "otherOptions": ["Staple yarn​","Placeholder","Testß"]   
         },
         {
             "type": "Multiple Choice",

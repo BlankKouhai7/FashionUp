@@ -53,13 +53,13 @@
             "prompt": "Wool fibres come from animal sources​.",
             "correctAnswer": "True"
         },
-          {
+        {
             "type":"True or False",
             "prompt": "Placeholder1​",
             "correctAnswer": "False"
         }
         ,
-          {
+        {
             "type":"True or False",
             "prompt": "Placeholder2",
             "correctAnswer": "True"

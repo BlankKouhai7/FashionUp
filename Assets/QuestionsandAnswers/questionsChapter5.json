@@ -1,0 +1,68 @@
+{
+    "chapter": "1",
+    "QuizQuestions":
+    [
+        {
+            "type": "Multiple Choice",
+            "prompt": "Which of the following best describes a textile fibre?​",
+            "correctAnswer": "A long, thin structure that forms yarns​",
+            "otherOptions": ["A finished garment​", "A chemical dye​", "A fabric finish​"]
+        },
+        {
+            "type": "Multiple Choice",
+            "prompt": "Which is a natural plant fibre?​",
+            "correctAnswer": "Cotton",
+            "otherOptions":["Nylon", "Polyester​", "Acrylic"]
+        },
+        {
+            "type": "Multiple Choice",
+            "prompt": "Which property is common in cotton?​",
+            "correctAnswer": "Breathable and absorbent​",
+            "otherOptions": ["Very stretchy​","Melts under heat​","Dries extremely fast​"]
+        },
+        {
+            "type": "Multiple Choice",
+            "prompt": "Which fibre is man-made from chemicals?​",
+            "correctAnswer": "Polyester",
+            "otherOptions": ["Linen","Silk","Cotton"]
+        },
+        {
+            "type": "Multiple Choice",
+            "prompt": "Polyester is known for being:​​",
+            "correctAnswer": "Quick-drying and durable​",
+            "otherOptions": ["Highly absorbent​","Very heat-sensitive and weak​","Naturally sourced from plants​"]   
+        },
+        {
+            "type": "Image-based",
+            "prompt": "Which material matches the image shown?​",
+            "correctAnswer": "Cotton",
+            "otherOptions": ["Wool", "Polyester", "Silk"],
+            "image":"cotton" 
+        }
+        ,
+        {
+            "type":"Image-based",
+            "prompt": "Identify the fibre shown in the microscopic image​.",
+            "correctAnswer":"Wool",
+            "otherOptions": ["Polyester", "Silk", "Cotton"],
+            "image": "wool_Microscope"
+        }
+        , 
+        {
+            "type":"True or False",
+            "prompt": "Wool fibres come from animal sources​.",
+            "correctAnswer": "True"
+        },
+          {
+            "type":"True or False",
+            "prompt": "Placeholder1​",
+            "correctAnswer": "False"
+        }
+        ,
+          {
+            "type":"True or False",
+            "prompt": "Placeholder2",
+            "correctAnswer": "True"
+        }
+    ]
+}

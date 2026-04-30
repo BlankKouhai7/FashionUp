@@ -56,7 +56,7 @@ public class randomizeFeatureChapter2 : MonoBehaviour
 
         //  submit button not appearing on first render until an answer is made
         submitButton.SetActive(false);
-        
+
         // rendering the questions from the Json file
         quiz quizQuestions = JsonUtility.FromJson<quiz>(textJSON.text);
         //Debug.Log(quizQuestions.QuizQuestions[1].otherOptions[0]);

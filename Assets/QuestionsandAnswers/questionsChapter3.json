@@ -51,13 +51,12 @@
             "type":"Multiple Choice",
             "prompt": "Fabrics are created from yarns through:​",
             "correctAnswer": "Knitting and Weaving​",
-             "otherOptions": ["Dyeing", "Brushing", "Printing"]
+            "otherOptions": ["Dyeing", "Brushing", "Printing"]
         },
           {
             "type":"True or False",
             "prompt": "Placeholder1​",
             "correctAnswer": "False"
-           
         }
         ,
           {

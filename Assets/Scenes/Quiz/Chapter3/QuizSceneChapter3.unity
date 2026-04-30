@@ -397,8 +397,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 1923546792}
-        m_TargetAssemblyTypeName: checkAnswerChapter2, Assembly-CSharp
-        m_MethodName: checkAnswers2
+        m_TargetAssemblyTypeName: checkAnswerChapter3, Assembly-CSharp
+        m_MethodName: checkAnswers
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -548,7 +548,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 489103831}
-        m_TargetAssemblyTypeName: progressTrackerChapter2, Assembly-CSharp
+        m_TargetAssemblyTypeName: progressTrackerChapter3, Assembly-CSharp
         m_MethodName: redoQuiz
         m_Mode: 1
         m_Arguments:
@@ -695,7 +695,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 303
+      value: 275.83
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -918,7 +918,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: updateAnswerChapter2, Assembly-CSharp
+      value: updateAnswerChapter3, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 4484628579577701848, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_Pivot.x
@@ -1147,9 +1147,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 489103824}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: af8ae9fcc10624334b1ac0604da3fa90, type: 3}
+  m_Script: {fileID: 11500000, guid: ab6dd2b7868a14dac87c01339d47d069, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::progressTrackerChapter2
+  m_EditorClassIdentifier: Assembly-CSharp::progressTrackerChapter3
   progressStatus: {fileID: 1418183424}
   quizPage: {fileID: 1923546784}
   resultsPage: {fileID: 660204481}
@@ -1538,7 +1538,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: updateAnswerChapter2, Assembly-CSharp
+      value: updateAnswerChapter3, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 4484628579577701848, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_Pivot.x
@@ -1998,7 +1998,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: updateAnswerChapter2, Assembly-CSharp
+      value: updateAnswerChapter3, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 4484628579577701848, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_Pivot.x
@@ -2107,9 +2107,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 729186465}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 34ed0911576c14a5098dc59b101086bd, type: 3}
+  m_Script: {fileID: 11500000, guid: 0ee07f7f0aad84b5c99f1ab7857a81b2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::updateAnswerChapter2
+  m_EditorClassIdentifier: Assembly-CSharp::updateAnswerChapter3
   submitButton: {fileID: 253926873}
   mcqSection: {fileID: 1473145155}
   TorFSection: {fileID: 56285663}
@@ -2412,9 +2412,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 468060866}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 34ed0911576c14a5098dc59b101086bd, type: 3}
+  m_Script: {fileID: 11500000, guid: 0ee07f7f0aad84b5c99f1ab7857a81b2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::updateAnswerChapter2
+  m_EditorClassIdentifier: Assembly-CSharp::updateAnswerChapter3
   submitButton: {fileID: 253926873}
   mcqSection: {fileID: 1473145155}
   TorFSection: {fileID: 56285663}
@@ -2495,7 +2495,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: updateAnswerChapter2, Assembly-CSharp
+      value: updateAnswerChapter3, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 4484628579577701848, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_Pivot.x
@@ -2666,7 +2666,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls:
       - m_Target: {fileID: 489103831}
-        m_TargetAssemblyTypeName: progressTrackerChapter2, Assembly-CSharp
+        m_TargetAssemblyTypeName: progressTrackerChapter3, Assembly-CSharp
         m_MethodName: nextQuestion
         m_Mode: 1
         m_Arguments:
@@ -3272,9 +3272,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 981894537}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 34ed0911576c14a5098dc59b101086bd, type: 3}
+  m_Script: {fileID: 11500000, guid: 0ee07f7f0aad84b5c99f1ab7857a81b2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::updateAnswerChapter2
+  m_EditorClassIdentifier: Assembly-CSharp::updateAnswerChapter3
   submitButton: {fileID: 253926873}
   mcqSection: {fileID: 1473145155}
   TorFSection: {fileID: 56285663}
@@ -3303,9 +3303,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 634579588}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 34ed0911576c14a5098dc59b101086bd, type: 3}
+  m_Script: {fileID: 11500000, guid: 0ee07f7f0aad84b5c99f1ab7857a81b2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::updateAnswerChapter2
+  m_EditorClassIdentifier: Assembly-CSharp::updateAnswerChapter3
   submitButton: {fileID: 253926873}
   mcqSection: {fileID: 1473145155}
   TorFSection: {fileID: 56285663}
@@ -3694,7 +3694,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: updateAnswerChapter2, Assembly-CSharp
+      value: updateAnswerChapter3, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 4484628579577701848, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_Pivot.x
@@ -3803,9 +3803,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1809457751}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 34ed0911576c14a5098dc59b101086bd, type: 3}
+  m_Script: {fileID: 11500000, guid: 0ee07f7f0aad84b5c99f1ab7857a81b2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::updateAnswerChapter2
+  m_EditorClassIdentifier: Assembly-CSharp::updateAnswerChapter3
   submitButton: {fileID: 253926873}
   mcqSection: {fileID: 1473145155}
   TorFSection: {fileID: 56285663}
@@ -3968,7 +3968,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
-      value: updateAnswerChapter2, Assembly-CSharp
+      value: updateAnswerChapter3, Assembly-CSharp
       objectReference: {fileID: 0}
     - target: {fileID: 4484628579577701848, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_Pivot.x
@@ -4073,9 +4073,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1828347415}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 34ed0911576c14a5098dc59b101086bd, type: 3}
+  m_Script: {fileID: 11500000, guid: 0ee07f7f0aad84b5c99f1ab7857a81b2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::updateAnswerChapter2
+  m_EditorClassIdentifier: Assembly-CSharp::updateAnswerChapter3
   submitButton: {fileID: 253926873}
   mcqSection: {fileID: 1473145155}
   TorFSection: {fileID: 56285663}
@@ -4413,10 +4413,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1923546784}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c522281a8f7824ae9ac33b98da34a8b9, type: 3}
+  m_Script: {fileID: 11500000, guid: 6c33d80be12f84df894d18c0c1c3206d, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::checkAnswerChapter2
-  textJSON: {fileID: 4900000, guid: 899313879f1014b1a88889fefdd2dfe9, type: 3}
+  m_EditorClassIdentifier: Assembly-CSharp::checkAnswerChapter3
+  textJSON: {fileID: 4900000, guid: 85bcb29a7d4f948429dbfba349d2000c, type: 3}
   submitAnswer: {fileID: 253926874}
   option1: {fileID: 1610340110}
   option2: {fileID: 688699492}
@@ -4436,10 +4436,10 @@ MonoBehaviour:
   m_GameObject: {fileID: 1923546784}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d00fed66f2f984aa5a13e917f5d62a6a, type: 3}
+  m_Script: {fileID: 11500000, guid: f325b672c8d234e1a85a7955525ea6a2, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::randomizeFeatureChapter2
-  textJSON: {fileID: 4900000, guid: 899313879f1014b1a88889fefdd2dfe9, type: 3}
+  m_EditorClassIdentifier: Assembly-CSharp::randomizeFeatureChapter3
+  textJSON: {fileID: 4900000, guid: 85bcb29a7d4f948429dbfba349d2000c, type: 3}
   ImageBasedQuestion: {fileID: 1844671588}
   prompt: {fileID: 1066783794}
   q1: {fileID: 609969289}

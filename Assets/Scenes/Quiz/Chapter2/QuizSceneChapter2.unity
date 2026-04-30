@@ -1150,6 +1150,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: af8ae9fcc10624334b1ac0604da3fa90, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::progressTrackerChapter2
+  progress2: 1
+  currentIndex2: 0
   progressStatus: {fileID: 1418183424}
   quizPage: {fileID: 1923546784}
   resultsPage: {fileID: 660204481}

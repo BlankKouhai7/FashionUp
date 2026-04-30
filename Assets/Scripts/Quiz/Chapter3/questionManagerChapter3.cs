@@ -62,6 +62,7 @@ public class randomizeFeatureChapter3 : MonoBehaviour
         // rendering the questions from the Json file
         quiz quizQuestions = JsonUtility.FromJson<quiz>(textJSON.text);
         //Debug.Log(quizQuestions.QuizQuestions[1].otherOptions[0]);
+        Debug.Log(quizQuestions.QuizQuestions[progressTrackerChapter3.currentIndex]);
 
         // Randomize the options inserted to the quiz
         System.Random rnd = new System.Random();
