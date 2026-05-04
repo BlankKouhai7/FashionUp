@@ -22,24 +22,24 @@ public class results : MonoBehaviour
         
         if(progressTracker.currentScore == 10)
         {
-           medalFromScore.sprite = Resources.Load<Sprite>("Diamond");  
+           medalFromScore.sprite = Resources.Load<Sprite>("Medals/Diamond");  
            //feedback.text = 
         }
         else if(progressTracker.currentScore >= 9)
         {
-            medalFromScore.sprite = Resources.Load<Sprite>("Gold");
+            medalFromScore.sprite = Resources.Load<Sprite>("Medals/Gold");
         }
         else if(progressTracker.currentScore >= 7)
         {
-            medalFromScore.sprite = Resources.Load<Sprite>("Silver");
+            medalFromScore.sprite = Resources.Load<Sprite>("Medals/Silver");
         }
         else if(progressTracker.currentScore >= 5)
         {
-            medalFromScore.sprite = Resources.Load<Sprite>("Bronze");
+            medalFromScore.sprite = Resources.Load<Sprite>("Medals/Bronze");
         }
         else
         {
-            medalFromScore.sprite = Resources.Load<Sprite>("Rust");
+            medalFromScore.sprite = Resources.Load<Sprite>("Medals/Rust");
 
         }
 
