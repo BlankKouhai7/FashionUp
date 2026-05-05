@@ -1,0 +1,68 @@
+{
+    "chapter": "3",
+    "QuizQuestions":
+    [
+        {
+            "type": "Multiple Choice",
+            "prompt": "Which method interlaces yarns at right angles?​​",
+            "correctAnswer": "Weaving",
+            "otherOptions": ["Knitting", "Feiting","Bonding"]
+        },
+        {
+            "type": "Image-based",
+            "prompt": "Using the diagram, determine the number of weft yarns inserted across the fabric​​",
+            "correctAnswer": "9",
+            "otherOptions":["10", "18", "19"],
+            "image": ""
+        },
+        {
+            "type": "Multiple Choice",
+            "prompt": "In woven fabrics, warp yarns run:​​",
+            "correctAnswer": "Along the fabric length​​",
+            "otherOptions": ["Across the fabric​","Placeholder​","Placeholder​"]
+        },
+        {
+            "type": "Multiple Choice",
+            "prompt": "Which fabric is stretchier?​​",
+            "correctAnswer": "Knitted",
+            "otherOptions": ["Woven","Placeholder​","Placeholder​"]
+        },
+        {
+            "type": "True or False",
+            "prompt": "Twill weave creates diagonal lines​​​",
+            "correctAnswer": "True"
+        },
+        {
+            "type": "Multiple Choice",
+            "prompt": "Which material matches the image shown?​",
+            "correctAnswer": "Satin",
+            "otherOptions": ["Plain","Twill","Sateen"]
+        }
+        ,
+        {
+            "type":"Image-based",
+            "prompt": "The image represents a woven or knit fabric",
+            "correctAnswer":"Knit",
+            "otherOptions": ["Woven", "Placeholder", "Placeholder​"],
+            "image": "wool_Microscope"
+        }
+        , 
+        {
+            "type":"Multiple Choice",
+            "prompt": "Fabrics are created from yarns through:​",
+            "correctAnswer": "Knitting and Weaving​",
+            "otherOptions": ["Dyeing", "Brushing", "Printing"]
+        },
+          {
+            "type":"True or False",
+            "prompt": "Placeholder1​",
+            "correctAnswer": "False"
+        }
+        ,
+          {
+            "type":"True or False",
+            "prompt": "Placeholder2",
+            "correctAnswer": "True"
+        }
+    ]
+}
