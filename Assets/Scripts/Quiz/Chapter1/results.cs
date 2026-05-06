@@ -43,6 +43,11 @@ public class results : MonoBehaviour
 
         }
 
+        // update score 
+        updateScore(); 
+        Debug.Log("Updating score");
+        Debug.Log("New high score" + PlayerPrefs.GetInt("Level1BestScore")) ; 
+
         feedback.text = addFeedback(progressTracker.currentScore);
     }
 
@@ -68,6 +73,9 @@ public class results : MonoBehaviour
 
     public void updateScore()
     {
-        if(progressTracker.currentScore >= PlayerPrefs.GetInt("Level1BestScore")){}
+        if(progressTracker.currentScore >= PlayerPrefs.GetInt("Level1BestScore"))
+        {
+            PlayerPrefs.SetInt("Level1BestScore",progressTracker.currentScore);
+        }
     }
 }
