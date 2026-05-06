@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: ba47229d9b3638a41ab0d0b38381592f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6463419140193414024
+    second: Switch between photos and drawings_0
+  - first:
+      213: 3171260151827632397
+    second: Switch between photos and drawings_1
+  - first:
+      213: 1229116023876439266
+    second: Switch between photos and drawings_2
+  - first:
+      213: -4682071055000802789
+    second: Switch between photos and drawings_3
+  - first:
+      213: 5798695997342640330
+    second: Switch between photos and drawings_4
+  - first:
+      213: 1534502535940520107
+    second: Switch between photos and drawings_5
+  - first:
+      213: -1690840528453561954
+    second: Switch between photos and drawings_6
+  - first:
+      213: -653629269109052481
+    second: Switch between photos and drawings_7
+  - first:
+      213: 6277021981404239716
+    second: Switch between photos and drawings_8
+  - first:
+      213: -4879052496638458831
+    second: Switch between photos and drawings_9
+  - first:
+      213: -5643715655352057191
+    second: Switch between photos and drawings_10
+  - first:
+      213: -8968293679644772614
+    second: Switch between photos and drawings_11
+  - first:
+      213: -9211243559623119017
+    second: Switch between photos and drawings_12
+  - first:
+      213: -585005777260104290
+    second: Switch between photos and drawings_13
+  - first:
+      213: 5120822486836282506
+    second: Switch between photos and drawings_14
+  - first:
+      213: 6840277121811982160
+    second: Switch between photos and drawings_15
+  - first:
+      213: 7641630037034314839
+    second: Switch between photos and drawings_16
+  - first:
+      213: -3723130763307718417
+    second: Switch between photos and drawings_17
+  - first:
+      213: 7922177267237856734
+    second: Switch between photos and drawings_18
+  - first:
+      213: 6632279630169149731
+    second: Switch between photos and drawings_19
+  - first:
+      213: -5390392543080371506
+    second: Switch between photos and drawings_20
+  - first:
+      213: -62287464290341344
+    second: Switch between photos and drawings_21
+  - first:
+      213: 829868181376336102
+    second: Switch between photos and drawings_22
+  - first:
+      213: 8505450733244903107
+    second: Switch between photos and drawings_23
+  - first:
+      213: 7545679111860183596
+    second: Switch between photos and drawings_24
+  - first:
+      213: -2211045710079131711
+    second: Switch between photos and drawings_25
+  - first:
+      213: 3273319005520083866
+    second: Switch between photos and drawings_26
+  - first:
+      213: -1146101966147028310
+    second: Switch between photos and drawings_27
+  - first:
+      213: -3483639905224506238
+    second: Switch between photos and drawings_28
+  - first:
+      213: -6455079418597091379
+    second: Switch between photos and drawings_29
+  - first:
+      213: -134633300741554392
+    second: Switch between photos and drawings_30
+  - first:
+      213: -1744154685048703085
+    second: Switch between photos and drawings_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Switch between photos and drawings_0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 386
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b60bd967da2b950800000000000000
+      internalID: 6463419140193414024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_1
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 370
+        width: 42
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0199085e44920c20800000000000000
+      internalID: 3171260151827632397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_2
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 362
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec45e6f282be0110800000000000000
+      internalID: 1229116023876439266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_3
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 354
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1ae981ae21f50fb0800000000000000
+      internalID: -4682071055000802789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_4
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 387
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8661a694b197050800000000000000
+      internalID: 5798695997342640330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_5
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 300
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8bba12de5ab4510800000000000000
+      internalID: 1534502535940520107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_6
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 301
+        width: 37
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9111b17f7de888e0800000000000000
+      internalID: -1690840528453561954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_7
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 343
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbbe4ff84a7dde6f0800000000000000
+      internalID: -653629269109052481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_8
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 330
+        width: 37
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4671be82c367c1750800000000000000
+      internalID: 6277021981404239716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_9
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 313
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134c169ca9f1a4cb0800000000000000
+      internalID: -4879052496638458831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_10
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 293
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9920e6d538e7da1b0800000000000000
+      internalID: -5643715655352057191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_11
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 283
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af674671a683a8380800000000000000
+      internalID: -8968293679644772614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_12
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 303
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f2f0929c61b2080800000000000000
+      internalID: -9211243559623119017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_13
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 292
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e953cd65854a1e7f0800000000000000
+      internalID: -585005777260104290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_14
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 276
+        width: 41
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8485b5abe0d01740800000000000000
+      internalID: 5120822486836282506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_15
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 272
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057a5da0dcb8dee50800000000000000
+      internalID: 6840277121811982160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_16
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 261
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75ca26618068c0a60800000000000000
+      internalID: 7641630037034314839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_17
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 266
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8e6b8fb48c45cc0800000000000000
+      internalID: -3723130763307718417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_18
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 255
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed52365404a31fd60800000000000000
+      internalID: 7922177267237856734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_19
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 241
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3219a4f2f279a0c50800000000000000
+      internalID: 6632279630169149731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_20
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 240
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecaa7c5aa8a7135b0800000000000000
+      internalID: -5390392543080371506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_21
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 229
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ea30991e5b22ff0800000000000000
+      internalID: -62287464290341344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_22
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 217
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e00651d6b8448b00800000000000000
+      internalID: 829868181376336102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_23
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 194
+        width: 47
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cee5a9c06e690670800000000000000
+      internalID: 8505450733244903107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_24
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 188
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22e28b6c23a7b860800000000000000
+      internalID: 7545679111860183596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_25
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 172
+        width: 33
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cff49c24a9c051e0800000000000000
+      internalID: -2211045710079131711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_26
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 159
+        width: 41
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b3f80fa4a2d6d20800000000000000
+      internalID: 3273319005520083866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_27
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 151
+        width: 23
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaafd67855a3810f0800000000000000
+      internalID: -1146101966147028310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_28
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 176
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284c7bb96ff97afc0800000000000000
+      internalID: -3483639905224506238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_29
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 139
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc7d5912873fa66a0800000000000000
+      internalID: -6455079418597091379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_30
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 112
+        width: 46
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f7c5ee9bfa12ef0800000000000000
+      internalID: -134633300741554392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Switch between photos and drawings_31
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 121
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397b65c0e848bc7e0800000000000000
+      internalID: -1744154685048703085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Switch between photos and drawings_0: 6463419140193414024
+      Switch between photos and drawings_1: 3171260151827632397
+      Switch between photos and drawings_10: -5643715655352057191
+      Switch between photos and drawings_11: -8968293679644772614
+      Switch between photos and drawings_12: -9211243559623119017
+      Switch between photos and drawings_13: -585005777260104290
+      Switch between photos and drawings_14: 5120822486836282506
+      Switch between photos and drawings_15: 6840277121811982160
+      Switch between photos and drawings_16: 7641630037034314839
+      Switch between photos and drawings_17: -3723130763307718417
+      Switch between photos and drawings_18: 7922177267237856734
+      Switch between photos and drawings_19: 6632279630169149731
+      Switch between photos and drawings_2: 1229116023876439266
+      Switch between photos and drawings_20: -5390392543080371506
+      Switch between photos and drawings_21: -62287464290341344
+      Switch between photos and drawings_22: 829868181376336102
+      Switch between photos and drawings_23: 8505450733244903107
+      Switch between photos and drawings_24: 7545679111860183596
+      Switch between photos and drawings_25: -2211045710079131711
+      Switch between photos and drawings_26: 3273319005520083866
+      Switch between photos and drawings_27: -1146101966147028310
+      Switch between photos and drawings_28: -3483639905224506238
+      Switch between photos and drawings_29: -6455079418597091379
+      Switch between photos and drawings_3: -4682071055000802789
+      Switch between photos and drawings_30: -134633300741554392
+      Switch between photos and drawings_31: -1744154685048703085
+      Switch between photos and drawings_4: 5798695997342640330
+      Switch between photos and drawings_5: 1534502535940520107
+      Switch between photos and drawings_6: -1690840528453561954
+      Switch between photos and drawings_7: -653629269109052481
+      Switch between photos and drawings_8: 6277021981404239716
+      Switch between photos and drawings_9: -4879052496638458831
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

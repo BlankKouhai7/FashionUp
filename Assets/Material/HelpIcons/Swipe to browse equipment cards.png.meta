@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 421bca3f9eaa45a4b9c685967fe0f44e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 296940963046826406
+    second: Swipe to browse equipment cards_0
+  - first:
+      213: 5663435049577325594
+    second: Swipe to browse equipment cards_1
+  - first:
+      213: 2549264729955944217
+    second: Swipe to browse equipment cards_2
+  - first:
+      213: 4149762171740243402
+    second: Swipe to browse equipment cards_3
+  - first:
+      213: 5954912125070885751
+    second: Swipe to browse equipment cards_4
+  - first:
+      213: 3873121972108499409
+    second: Swipe to browse equipment cards_5
+  - first:
+      213: -2800763948114032287
+    second: Swipe to browse equipment cards_6
+  - first:
+      213: -5606221235738545010
+    second: Swipe to browse equipment cards_7
+  - first:
+      213: 1023218786473069263
+    second: Swipe to browse equipment cards_8
+  - first:
+      213: 3036293548162166846
+    second: Swipe to browse equipment cards_9
+  - first:
+      213: -6481544066900850208
+    second: Swipe to browse equipment cards_10
+  - first:
+      213: 7290238721589611202
+    second: Swipe to browse equipment cards_11
+  - first:
+      213: -6323685571204039971
+    second: Swipe to browse equipment cards_12
+  - first:
+      213: -1534960402715905578
+    second: Swipe to browse equipment cards_13
+  - first:
+      213: -2852207915421297844
+    second: Swipe to browse equipment cards_14
+  - first:
+      213: -4892947183889201736
+    second: Swipe to browse equipment cards_15
+  - first:
+      213: 8606698928711601747
+    second: Swipe to browse equipment cards_16
+  - first:
+      213: 3080014966046531323
+    second: Swipe to browse equipment cards_17
+  - first:
+      213: 7487543057695554022
+    second: Swipe to browse equipment cards_18
+  - first:
+      213: -6267882252839563182
+    second: Swipe to browse equipment cards_19
+  - first:
+      213: 7945246671856551922
+    second: Swipe to browse equipment cards_20
+  - first:
+      213: -5722479500681797277
+    second: Swipe to browse equipment cards_21
+  - first:
+      213: -3431065102095995223
+    second: Swipe to browse equipment cards_22
+  - first:
+      213: -6130110837499910160
+    second: Swipe to browse equipment cards_23
+  - first:
+      213: 1779660800313011157
+    second: Swipe to browse equipment cards_24
+  - first:
+      213: -2636269029718748163
+    second: Swipe to browse equipment cards_25
+  - first:
+      213: -4727382286990794041
+    second: Swipe to browse equipment cards_26
+  - first:
+      213: -4999443311601289633
+    second: Swipe to browse equipment cards_27
+  - first:
+      213: 670403129190434033
+    second: Swipe to browse equipment cards_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 289
+        width: 37
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a12bad8b32fe1400800000000000000
+      internalID: 296940963046826406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_1
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 319
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a14ad82eb20989e40800000000000000
+      internalID: 5663435049577325594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_2
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 266
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917c47be3cec06320800000000000000
+      internalID: 2549264729955944217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_3
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 289
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac54ee475bae69930800000000000000
+      internalID: 4149762171740243402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_4
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 289
+        width: 25
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773448bf60914a250800000000000000
+      internalID: 5954912125070885751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_5
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 289
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d99947b9e710c530800000000000000
+      internalID: 3873121972108499409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_6
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 289
+        width: 27
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16941fc3700b129d0800000000000000
+      internalID: -2800763948114032287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_7
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 289
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e847d873d73b232b0800000000000000
+      internalID: -5606221235738545010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_8
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 289
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcacb37a014333e00800000000000000
+      internalID: 1023218786473069263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_9
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 289
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30340425e4132a20800000000000000
+      internalID: 3036293548162166846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_10
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 289
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e98558030eec06a0800000000000000
+      internalID: -6481544066900850208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_11
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 289
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ca8520fd712c2560800000000000000
+      internalID: 7290238721589611202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_12
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 289
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddabe113a71cd38a0800000000000000
+      internalID: -6323685571204039971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_13
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 289
+        width: 37
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1f3d375a9b2bae0800000000000000
+      internalID: -1534960402715905578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_14
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 208
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4391c7330cea68d0800000000000000
+      internalID: -2852207915421297844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_15
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 185
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5498fc572c81cb0800000000000000
+      internalID: -4892947183889201736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_16
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 238
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e079e4313217770800000000000000
+      internalID: 8606698928711601747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_17
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 185
+        width: 32
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe17120b496eba20800000000000000
+      internalID: 3080014966046531323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_18
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 208
+        width: 41
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9b2628db819e760800000000000000
+      internalID: 7487543057695554022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_19
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 208
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250d589bc420409a0800000000000000
+      internalID: -6267882252839563182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_20
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 208
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f74dd890cf234e60800000000000000
+      internalID: 7945246671856551922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_21
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 208
+        width: 24
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361286f863ba590b0800000000000000
+      internalID: -5722479500681797277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_22
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 208
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae245cd7786260d0800000000000000
+      internalID: -3431065102095995223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_23
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 208
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f7ab090ca87deaa0800000000000000
+      internalID: -6130110837499910160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_24
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 208
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5db285f9110a2b810800000000000000
+      internalID: 1779660800313011157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_25
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 208
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df31047f8471a6bd0800000000000000
+      internalID: -2636269029718748163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_26
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 208
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2a0725bd6f46eb0800000000000000
+      internalID: -4727382286990794041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_27
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 208
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f567d49dbc86e9ab0800000000000000
+      internalID: -4999443311601289633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Swipe to browse equipment cards_28
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 208
+        width: 14
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4c4b31810cd4900800000000000000
+      internalID: 670403129190434033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Swipe to browse equipment cards_0: 296940963046826406
+      Swipe to browse equipment cards_1: 5663435049577325594
+      Swipe to browse equipment cards_10: -6481544066900850208
+      Swipe to browse equipment cards_11: 7290238721589611202
+      Swipe to browse equipment cards_12: -6323685571204039971
+      Swipe to browse equipment cards_13: -1534960402715905578
+      Swipe to browse equipment cards_14: -2852207915421297844
+      Swipe to browse equipment cards_15: -4892947183889201736
+      Swipe to browse equipment cards_16: 8606698928711601747
+      Swipe to browse equipment cards_17: 3080014966046531323
+      Swipe to browse equipment cards_18: 7487543057695554022
+      Swipe to browse equipment cards_19: -6267882252839563182
+      Swipe to browse equipment cards_2: 2549264729955944217
+      Swipe to browse equipment cards_20: 7945246671856551922
+      Swipe to browse equipment cards_21: -5722479500681797277
+      Swipe to browse equipment cards_22: -3431065102095995223
+      Swipe to browse equipment cards_23: -6130110837499910160
+      Swipe to browse equipment cards_24: 1779660800313011157
+      Swipe to browse equipment cards_25: -2636269029718748163
+      Swipe to browse equipment cards_26: -4727382286990794041
+      Swipe to browse equipment cards_27: -4999443311601289633
+      Swipe to browse equipment cards_28: 670403129190434033
+      Swipe to browse equipment cards_3: 4149762171740243402
+      Swipe to browse equipment cards_4: 5954912125070885751
+      Swipe to browse equipment cards_5: 3873121972108499409
+      Swipe to browse equipment cards_6: -2800763948114032287
+      Swipe to browse equipment cards_7: -5606221235738545010
+      Swipe to browse equipment cards_8: 1023218786473069263
+      Swipe to browse equipment cards_9: 3036293548162166846
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
