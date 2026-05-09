@@ -1,10 +1,10 @@
 using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
+using System.Diagnostics;
 using UnityEngine;
 using UnityEngine.UI;
 using System.ComponentModel;
-using System.Diagnostics;
 using System.Reflection;
 
 
@@ -231,6 +231,7 @@ public class ScoreboardManager : MonoBehaviour
                 break;
 
             default:
+                UnityEngine.Debug.LogWarning("Unknown history ID: " + id); 
                 break;
         }
     }
