@@ -18,7 +18,7 @@ public class results : MonoBehaviour
     void Start()
     {
         score.text = "You Scored: " + progressTracker.currentScore.ToString();
-        highScore.text = "Your best score is: " ; 
+        highScore.text = "Your best score is: "+  PlayerPrefs.GetInt("Level1BestScore"); 
         
         if(progressTracker.currentScore == 10)
         {
@@ -43,6 +43,11 @@ public class results : MonoBehaviour
 
         }
 
+        // update score 
+        updateScore(); 
+        Debug.Log("Updating score");
+        Debug.Log("New high score" + PlayerPrefs.GetInt("Level1BestScore")) ; 
+
         feedback.text = addFeedback(progressTracker.currentScore);
     }
 
@@ -64,5 +69,13 @@ public class results : MonoBehaviour
             _ => "Good Effort! But your chemistry is a little rusty."
         };
         return feedbackSummary;
+    }
+
+    public void updateScore()
+    {
+        if(progressTracker.currentScore >= PlayerPrefs.GetInt("Level1BestScore"))
+        {
+            PlayerPrefs.SetInt("Level1BestScore",progressTracker.currentScore);
+        }
     }
 }
