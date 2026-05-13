@@ -32,11 +32,16 @@ public class Navigation : MonoBehaviour
 
     public void gotoAboutUsPage()
     {
-        SceneManager.LoadScene("AboutUsPage");
+        SceneManager.LoadScene("InfoPage");
     }
 
     public void gotoHomePage()
     {
         SceneManager.LoadScene("HomePage");
+    }
+
+    public void gotoSettingsPage()
+    {
+        SceneManager.LoadScene("settingsPage");
     }
 }

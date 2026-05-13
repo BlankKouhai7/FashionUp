@@ -199,17 +199,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 288716405}
   m_CullTransparentMesh: 1
---- !u!114 &374020605 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
-  m_PrefabInstance: {fileID: 4898927209426540914}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
 --- !u!224 &397471620 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 2215236478301132219, guid: 934e133a0f7284718803286550b2cb21, type: 3}
@@ -947,7 +936,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -955,15 +944,19 @@ PrefabInstance:
       objectReference: {fileID: 1347152727}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: gotoModePage
+      value: gotoModeLevel3Scene
+      objectReference: {fileID: 0}
+    - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Navigation, Runtime
       objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
       value: 
-      objectReference: {fileID: 1545145004}
+      objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.UI.Button, UnityEngine.UI
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 5998125222528816461, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_Color.b
@@ -1117,17 +1110,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 2215236478301132219, guid: 934e133a0f7284718803286550b2cb21, type: 3}
   m_PrefabInstance: {fileID: 1946933360}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1393999460 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
-  m_PrefabInstance: {fileID: 1946933360}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
 --- !u!1001 &1436707652
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1405,17 +1387,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 2215236478301132219, guid: 934e133a0f7284718803286550b2cb21, type: 3}
   m_PrefabInstance: {fileID: 1274863402}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1545145004 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
-  m_PrefabInstance: {fileID: 1274863402}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
 --- !u!1001 &1571132087
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2040,7 +2011,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -2048,15 +2019,19 @@ PrefabInstance:
       objectReference: {fileID: 1347152727}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: gotoModePage
+      value: gotoModeLevel2Scene
+      objectReference: {fileID: 0}
+    - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Navigation, Runtime
       objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
       value: 
-      objectReference: {fileID: 1393999460}
+      objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.UI.Button, UnityEngine.UI
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 5998125222528816461, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_Color.b
@@ -2422,7 +2397,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Mode
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -2430,15 +2405,19 @@ PrefabInstance:
       objectReference: {fileID: 1347152727}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
-      value: gotoModePage
+      value: gotoModeLevel1Scene
+      objectReference: {fileID: 0}
+    - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Navigation, Runtime
       objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgument
       value: 
-      objectReference: {fileID: 374020605}
+      objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
-      value: UnityEngine.UI.Button, UnityEngine.UI
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 5998125222528816461, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_Color.b
