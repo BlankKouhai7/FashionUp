@@ -15,9 +15,19 @@ public class Navigation : MonoBehaviour
         
     }
 
-    public void gotoModeScene()
+    public void gotoModeLevel1Scene()
     {
-        SceneManager.LoadScene("ModePage");
+        SceneManager.LoadScene("chapter1ModePage");
+    }
+
+    public void gotoModeLevel2Scene()
+    {
+        SceneManager.LoadScene("chapter2ModePage");
+    }
+
+    public void gotoModeLevel3Scene()
+    {
+        SceneManager.LoadScene("chapter3ModePage");
     }
 
     public void gotoAboutUsPage()
