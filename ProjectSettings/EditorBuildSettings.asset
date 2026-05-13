@@ -39,6 +39,9 @@ EditorBuildSettings:
     path: Assets/Scenes/chapter3ModePage.unity
     guid: 65fd007bb0c2d4c2bb943ff095cb158e
   - enabled: 1
+    path: Assets/Scenes/Scoreboard.unity
+    guid: 8d8ac294d81b337479e9427fcfb0bf55
+  - enabled: 1
     path: Assets/Scenes/chapter4ModePage.unity
     guid: 4e5ec85cdb41d4d08969737c5f4144a0
   - enabled: 1
@@ -47,5 +50,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/chapter6ModePage.unity
     guid: 1a663d11fe7f5459b80544194d532e8c
+  - enabled: 1
+    path: Assets/Scenes/InfoPage.unity
+    guid: f57b9b7f5f1de7f4197664fee0cb8332
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

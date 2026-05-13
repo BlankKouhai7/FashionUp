@@ -44,4 +44,14 @@ public class Navigation : MonoBehaviour
     {
         SceneManager.LoadScene("settingsPage");
     }
+
+    public void gotoBgInfoPage()
+    {
+        SceneManager.LoadScene("BgInfoPage");
+    }
+
+    public void gotoScoreboard()
+    {
+        SceneManager.LoadScene("Scoreboard");
+    }
 }
