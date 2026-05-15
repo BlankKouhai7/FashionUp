@@ -1,68 +1,64 @@
 {
-    "chapter": "1",
+    "chapter": "6",
     "QuizQuestions":
     [
         {
             "type": "Multiple Choice",
-            "prompt": "Which of the following best describes a textile fibre?​",
-            "correctAnswer": "A long, thin structure that forms yarns​",
-            "otherOptions": ["A finished garment​", "A chemical dye​", "A fabric finish​"]
+            "prompt": "Which fibre is most suitable for summer shirts?​​​",
+            "correctAnswer": "Cotton​​",
+            "otherOptions": ["Wool​", "Acrylic​", "Nylon​"]
         },
         {
             "type": "Multiple Choice",
-            "prompt": "Which is a natural plant fibre?​",
-            "correctAnswer": "Cotton",
-            "otherOptions":["Nylon", "Polyester​", "Acrylic"]
+            "prompt": "Activewear often uses polyester because it is:​",
+            "correctAnswer": "Fast-drying and durable​",
+            "otherOptions": ["Very absorbent​", "Heavy", "Wrinkle-prone​"]
         },
         {
-            "type": "Multiple Choice",
-            "prompt": "Which property is common in cotton?​",
-            "correctAnswer": "Breathable and absorbent​",
-            "otherOptions": ["Very stretchy​","Melts under heat​","Dries extremely fast​"]
-        },
-        {
-            "type": "Multiple Choice",
-            "prompt": "Which fibre is man-made from chemicals?​",
-            "correctAnswer": "Polyester",
-            "otherOptions": ["Linen","Silk","Cotton"]
-        },
-        {
-            "type": "Multiple Choice",
-            "prompt": "Polyester is known for being:​​",
-            "correctAnswer": "Quick-drying and durable​",
-            "otherOptions": ["Highly absorbent​","Very heat-sensitive and weak​","Naturally sourced from plants​"]   
-        },
-        {
-            "type": "Image-based",
-            "prompt": "Which material matches the image shown?​",
-            "correctAnswer": "Cotton",
-            "otherOptions": ["Wool", "Polyester", "Silk"],
-            "image":"cotton" 
-        }
-        ,
-        {
-            "type":"Image-based",
-            "prompt": "Identify the fibre shown in the microscopic image​.",
-            "correctAnswer":"Wool",
-            "otherOptions": ["Polyester", "Silk", "Cotton"],
-            "image": "wool_Microscope"
-        }
-        , 
-        {
-            "type":"True or False",
-            "prompt": "Wool fibres come from animal sources​.",
+            "type": "True or False",
+            "prompt": "Fabric choice affects comfort and product performance",
             "correctAnswer": "True"
         },
-          {
+        {
+            "type": "Multiple Choice",
+            "prompt": "Which finish is ideal for school uniforms?​​​",
+            "correctAnswer": "Wrinkle-resistant​",
+            "otherOptions":  ["Tanning", "Brushing", "Mercerising"]
+        },
+        {
+            "type": "Multiple Choice",
+            "prompt": "Denim is usually made from:​​",
+            "correctAnswer": "Cotton​​",
+            "otherOptions": ["Silk","Nylon","Wool​"]
+        },
+        {
             "type":"True or False",
-            "prompt": "Placeholder1​",
-            "correctAnswer": "False"
-        }
-        ,
+            "prompt": "Different end uses require different fabric properties.​",
+            "correctAnswer":"True"
+        }, 
+        {
+            "type":"2Options",
+            "prompt": "Is the following suitable for Sportswear​:Moisture-wicking polyester​​",
+            "correctAnswer": "Yes",
+            "otherOptions":["No​"]
+        },
           {
-            "type":"True or False",
-            "prompt": "Placeholder2",
-            "correctAnswer": "True"
+            "type":"Multiple Choice",
+            "prompt": "Which factor is NOT considered when choosing textiles for end use?​",
+            "correctAnswer": "The designer’s favourite colour​",
+            "otherOptions": ["Performance","Comfort","Aethetic"]
+        },
+        {
+            "type":"Multiple Choice",
+            "prompt": "Which choice helps make a textile product more sustainable?",
+            "correctAnswer": "Choosing materials that last longer​",
+            "otherOptions": ["Using fabrics that wear out quickly​","Producing garments that cannot be repaired​","Changing products every season​"]
+        },
+        {
+            "type":"Multiple Choice",
+            "prompt": "What does the “Reduce” principle in the 3Rs mean in fashion?​",
+            "correctAnswer": "Reducing the amount of waste and resources used​​",
+            "otherOptions": ["Making clothes heavier​","Producing more garments every year","Using more materials in production​"]
         }
     ]
 }

@@ -1,68 +1,67 @@
 {
-    "chapter": "1",
+    "chapter": "4",
     "QuizQuestions":
     [
         {
             "type": "Multiple Choice",
-            "prompt": "Which of the following best describes a textile fibre?​",
-            "correctAnswer": "A long, thin structure that forms yarns​",
-            "otherOptions": ["A finished garment​", "A chemical dye​", "A fabric finish​"]
+            "prompt": "Dyeing adds colour to​:​",
+            "correctAnswer": "Fibre, yarns, or fabrics​",
+            "otherOptions": ["Only finished garments​", "Only yarns​", "Only fabrics​"]
+        },
+        {
+            "type": "2OptionsImage",
+            "prompt": "Identify if this is dyeing or printing:​",
+            "correctAnswer": "Printing",
+            "otherOptions": ["Dyeing"],
+            "image": ""
+        },
+        {
+            "type": "True or False",
+            "prompt": "Printing applies colour to specific areas only​",
+            "correctAnswer": "True"
+        },
+        {
+            "type": "2Options",
+            "prompt": "Which method colours the entire fibre/yarn/fabric uniformly?​",
+            "correctAnswer": "Dyeing",
+            "otherOptions":  ["Printing"]
         },
         {
             "type": "Multiple Choice",
-            "prompt": "Which is a natural plant fibre?​",
-            "correctAnswer": "Cotton",
-            "otherOptions":["Nylon", "Polyester​", "Acrylic"]
+            "prompt": "What is a print repeat?​​​",
+            "correctAnswer": "The distance before a pattern repeats​​",
+            "otherOptions": ["A fault​","A colour error​","A dye bath​"]   
         },
         {
-            "type": "Multiple Choice",
-            "prompt": "Which property is common in cotton?​",
-            "correctAnswer": "Breathable and absorbent​",
-            "otherOptions": ["Very stretchy​","Melts under heat​","Dries extremely fast​"]
-        },
-        {
-            "type": "Multiple Choice",
-            "prompt": "Which fibre is man-made from chemicals?​",
-            "correctAnswer": "Polyester",
-            "otherOptions": ["Linen","Silk","Cotton"]
-        },
-        {
-            "type": "Multiple Choice",
-            "prompt": "Polyester is known for being:​​",
-            "correctAnswer": "Quick-drying and durable​",
-            "otherOptions": ["Highly absorbent​","Very heat-sensitive and weak​","Naturally sourced from plants​"]   
-        },
-        {
-            "type": "Image-based",
-            "prompt": "Which material matches the image shown?​",
-            "correctAnswer": "Cotton",
-            "otherOptions": ["Wool", "Polyester", "Silk"],
-            "image":"cotton" 
-        }
-        ,
-        {
-            "type":"Image-based",
-            "prompt": "Identify the fibre shown in the microscopic image​.",
-            "correctAnswer":"Wool",
-            "otherOptions": ["Polyester", "Silk", "Cotton"],
-            "image": "wool_Microscope"
+            "type":"2Options",
+            "prompt": "Pigment printing is best for:",
+            "correctAnswer":"Surface Colouring",
+            "otherOptions": ["Deep Penetration"]
         }
         , 
         {
+            "type":"2OptionsImage",
+            "prompt": "Identify if this is dyeing or printing:​",
+            "correctAnswer": "Printing",
+            "otherOptions":["Dyeing"],
+            "image": ""
+        },
+          {
             "type":"True or False",
-            "prompt": "Wool fibres come from animal sources​.",
+            "prompt": "Digital printing allows very detailed patterns​​",
             "correctAnswer": "True"
+        }
+        ,
+          {
+            "type":"Multiple Choice",
+            "prompt": "Which process uses heat to fix colours?",
+            "correctAnswer": "Steaming",
+            "otherOptions": ["Cold Wash","Felting","Combing"]
         },
         {
             "type":"True or False",
             "prompt": "Placeholder1​",
             "correctAnswer": "False"
-        }
-        ,
-        {
-            "type":"True or False",
-            "prompt": "Placeholder2",
-            "correctAnswer": "True"
         }
     ]
 }

@@ -1,65 +1,61 @@
 {
-    "chapter": "1",
+    "chapter": "5",
     "QuizQuestions":
     [
         {
             "type": "Multiple Choice",
-            "prompt": "Which of the following best describes a textile fibre?​",
-            "correctAnswer": "A long, thin structure that forms yarns​",
-            "otherOptions": ["A finished garment​", "A chemical dye​", "A fabric finish​"]
+            "prompt": "A textile finish is applied to:​​",
+            "correctAnswer": "Improve performance​​",
+            "otherOptions": ["Colour change only​", "Reduce yarn thickness​", "Remove warp yarns​"]
         },
         {
             "type": "Multiple Choice",
-            "prompt": "Which is a natural plant fibre?​",
-            "correctAnswer": "Cotton",
-            "otherOptions":["Nylon", "Polyester​", "Acrylic"]
+            "prompt": "Which finish makes fabric water-repellent?​",
+            "correctAnswer": "Coating",
+            "otherOptions": ["Brushing", "Mercerising​", "Calendaring"]
         },
         {
-            "type": "Multiple Choice",
-            "prompt": "Which property is common in cotton?​",
-            "correctAnswer": "Breathable and absorbent​",
-            "otherOptions": ["Very stretchy​","Melts under heat​","Dries extremely fast​"]
-        },
-        {
-            "type": "Multiple Choice",
-            "prompt": "Which fibre is man-made from chemicals?​",
-            "correctAnswer": "Polyester",
-            "otherOptions": ["Linen","Silk","Cotton"]
-        },
-        {
-            "type": "Multiple Choice",
-            "prompt": "Polyester is known for being:​​",
-            "correctAnswer": "Quick-drying and durable​",
-            "otherOptions": ["Highly absorbent​","Very heat-sensitive and weak​","Naturally sourced from plants​"]   
-        },
-        {
-            "type": "Image-based",
-            "prompt": "Which material matches the image shown?​",
-            "correctAnswer": "Cotton",
-            "otherOptions": ["Wool", "Polyester", "Silk"],
-            "image":"cotton" 
-        }
-        ,
-        {
-            "type":"Image-based",
-            "prompt": "Identify the fibre shown in the microscopic image​.",
-            "correctAnswer":"Wool",
-            "otherOptions": ["Polyester", "Silk", "Cotton"],
-            "image": "wool_Microscope"
-        }
-        , 
-        {
-            "type":"True or False",
-            "prompt": "Wool fibres come from animal sources​.",
+            "type": "True or False",
+            "prompt": "Softening finishes improve handle/feel",
             "correctAnswer": "True"
         },
+        {
+            "type": "Multiple Choice",
+            "prompt": "Fire-retardant finishes are used for:​​",
+            "correctAnswer": "Protective clothing",
+            "otherOptions":  ["Swimwear", "Scarves", "Underwear"]
+        },
+        {
+            "type": "Multiple Choice",
+            "prompt": "Which finish improves colour brightness?​​",
+            "correctAnswer": "Mercerising",
+            "otherOptions": ["Brushing","Sanding","Coating​"]   
+        },
+        {
+            "type": "True or False",
+            "prompt": "Functional textiles are designed to perform a specific task​",
+            "correctAnswer": "True"
+        },
+        {
+            "type":"Multiple Choice",
+            "prompt": "Which fabric might use UV-protection finishes?",
+            "correctAnswer":"Sportswear",
+            "otherOptions": ["Towels", "Curtains", "Socks"]
+        }, 
+        {
+            "type":"2OptionsImage",
+            "prompt": "Identify the finish:​",
+            "correctAnswer": "Water repellent",
+            "otherOptions":["Anti-microbial​"],
+            "image": ""
+        },
           {
-            "type":"True or False",
-            "prompt": "Placeholder1​",
-            "correctAnswer": "False"
-        }
-        ,
-          {
+            "type":"Multiple Choice",
+            "prompt": "Which finish makes a fabric feel softer and warmer by raising the surface fibres?",
+            "correctAnswer": "Brushing",
+            "otherOptions": ["Calendaring","Coating​","Mercerising​"]
+        },
+        {
             "type":"True or False",
             "prompt": "Placeholder2",
             "correctAnswer": "True"
