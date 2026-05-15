@@ -1,0 +1,76 @@
+{
+    "chapter": "3",
+    "chapter3Questions":
+    [
+        {
+            "instructions": "Determine the number of weft yarns inserted across the fabric​",
+            "correctValue": 10,
+            "maximumValue": 20,
+            "minimumValue": 0,
+            "image": "q1L3"
+        },
+        {
+            "instructions": "Determine the number of warp yarns inserted across the fabric​​",
+            "correctValue": 10,
+            "maximumValue": 20,
+            "minimumValue": 0,
+            "image": "q2L3"
+        },
+        {
+            "instructions": "Count the total number of yarns (warp + weft) shown​​",
+            "correctValue": 20,
+            "maximumValue": 20,
+            "minimumValue": 0,
+            "image": "q3L3"
+        },
+        {
+             "instructions": "Determine the number of weft yarns inserted across the fabric​​​​​",
+            "correctValue": 8,
+            "maximumValue": 20,
+            "minimumValue": 0,
+            "image": "q4L3"
+        },
+        {
+            "instructions": "How many weft yarns are missing to complete the pattern?​​​​",
+            "correctValue": 2,
+            "maximumValue": 20,
+            "minimumValue": 0,
+            "image": "q5L3"
+        },
+        {
+            "instructions": "How many yarns are present across the width?​​​​​",
+            "correctValue": 9,
+            "maximumValue": 20,
+            "minimumValue": 0,
+            "image": "q6L3"
+        },
+        {
+            "instructions": "How many wales (columns of loops) are shown?​​",
+            "correctValue": 6,
+            "maximumValue": 20,
+            "minimumValue": 0,
+            "image": "q7L3"
+        },
+        {
+            "instructions": "How many courses (rows of loops) are shown?​",
+            "correctValue": 5,
+            "maximumValue": 20,
+            "minimumValue": 0,
+            "image": "q8L3"
+        },
+         {
+            "instructions": "How many visible loops are shown in the fabric?​",
+            "correctValue": 12,
+            "maximumValue": 20,
+            "minimumValue": 0,
+            "image": "q9L3"
+        },
+         {
+            "instructions": "How many loops are missing to complete the knitted pattern?​",
+            "correctValue": 2,
+            "maximumValue": 20,
+            "minimumValue": 0,
+            "image": "q10L3"
+        }
+    ]
+}

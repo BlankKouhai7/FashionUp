@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: a5dca8c0559d449e1875bc62e60cd0b8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1723355575553253589
+    second: trackquestion&score 1_0
+  - first:
+      213: 7851071627360128847
+    second: trackquestion&score 1_1
+  - first:
+      213: -3653397174054631267
+    second: trackquestion&score 1_2
+  - first:
+      213: -7275157192403419017
+    second: trackquestion&score 1_3
+  - first:
+      213: 1113102858571017002
+    second: trackquestion&score 1_4
+  - first:
+      213: -440484056898513070
+    second: trackquestion&score 1_5
+  - first:
+      213: -7171249563914907055
+    second: trackquestion&score 1_6
+  - first:
+      213: -4593528648261898187
+    second: trackquestion&score 1_7
+  - first:
+      213: -4525637174479951954
+    second: trackquestion&score 1_8
+  - first:
+      213: -5495046999052504055
+    second: trackquestion&score 1_9
+  - first:
+      213: -4422032606926590483
+    second: trackquestion&score 1_10
+  - first:
+      213: -1611132270446458149
+    second: trackquestion&score 1_11
+  - first:
+      213: -7450818929534531534
+    second: trackquestion&score 1_12
+  - first:
+      213: -1630922747438939675
+    second: trackquestion&score 1_13
+  - first:
+      213: 397067442986226889
+    second: trackquestion&score 1_14
+  - first:
+      213: -5054512254866952106
+    second: trackquestion&score 1_15
+  - first:
+      213: 4409102646507716347
+    second: trackquestion&score 1_16
+  - first:
+      213: -4567290405451821410
+    second: trackquestion&score 1_17
+  - first:
+      213: -8966798929342488955
+    second: trackquestion&score 1_18
+  - first:
+      213: -3246256707329881236
+    second: trackquestion&score 1_19
+  - first:
+      213: -5903394027110037735
+    second: trackquestion&score 1_20
+  - first:
+      213: 8529317404583639228
+    second: trackquestion&score 1_21
+  - first:
+      213: 2615206296841658745
+    second: trackquestion&score 1_22
+  - first:
+      213: -1873704632506150918
+    second: trackquestion&score 1_23
+  - first:
+      213: -7858842689279464785
+    second: trackquestion&score 1_24
+  - first:
+      213: -8664971276623825069
+    second: trackquestion&score 1_25
+  - first:
+      213: 4289814457910263681
+    second: trackquestion&score 1_26
+  - first:
+      213: -6611377897891206660
+    second: trackquestion&score 1_27
+  - first:
+      213: 6546108677101772963
+    second: trackquestion&score 1_28
+  - first:
+      213: 9091593964506626730
+    second: trackquestion&score 1_29
+  - first:
+      213: 3716562960057210744
+    second: trackquestion&score 1_30
+  - first:
+      213: 8778098769050416178
+    second: trackquestion&score 1_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: trackquestion&score 1_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1000
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d06a86e3c69ae710800000000000000
+      internalID: 1723355575553253589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_1
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 577
+        width: 54
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fc2fe5c0c94fc60800000000000000
+      internalID: 7851071627360128847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_2
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 577
+        width: 46
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d98ce0170a68c4dc0800000000000000
+      internalID: -3653397174054631267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_3
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 638
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7708aa53413790b90800000000000000
+      internalID: -7275157192403419017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_4
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 577
+        width: 54
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2be8930729827f00800000000000000
+      internalID: 1113102858571017002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_5
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 577
+        width: 51
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2575753851613e9f0800000000000000
+      internalID: -440484056898513070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_6
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 577
+        width: 44
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1525d2b348a9a7c90800000000000000
+      internalID: -7171249563914907055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_7
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 531
+        width: 62
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530f4ce28028040c0800000000000000
+      internalID: -4593528648261898187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_8
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 577
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7e1d8b7f4b131c0800000000000000
+      internalID: -4525637174479951954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_9
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 577
+        width: 53
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904366d4edbadb3b0800000000000000
+      internalID: -5495046999052504055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_10
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 577
+        width: 54
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded22fed5c8c1a2c0800000000000000
+      internalID: -4422032606926590483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_11
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 531
+        width: 52
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdaced57cbb14a9e0800000000000000
+      internalID: -1611132270446458149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_12
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 577
+        width: 53
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2388653e8af599890800000000000000
+      internalID: -7450818929534531534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_13
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 577
+        width: 49
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e14cc6f66ccd59e0800000000000000
+      internalID: -1630922747438939675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_14
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 577
+        width: 46
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c411135cbaa28500800000000000000
+      internalID: 397067442986226889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_15
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 577
+        width: 26
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650fbc752e3cad9b0800000000000000
+      internalID: -5054512254866952106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_16
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 577
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfeb35f1f77403d30800000000000000
+      internalID: 4409102646507716347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_17
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 577
+        width: 54
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9e8ef42399bd90c0800000000000000
+      internalID: -4567290405451821410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 415
+        width: 53
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58e1034c1e78f8380800000000000000
+      internalID: -8966798929342488955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_19
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 415
+        width: 53
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b8fdd59baf2f2d0800000000000000
+      internalID: -3246256707329881236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_20
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 415
+        width: 79
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91781fce86ee21ea0800000000000000
+      internalID: -5903394027110037735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_21
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 415
+        width: 51
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8b3cc3df83e5670800000000000000
+      internalID: 8529317404583639228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_22
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 415
+        width: 49
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971ac9165441b4420800000000000000
+      internalID: 2615206296841658745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_23
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 415
+        width: 54
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff877560934ff5e0800000000000000
+      internalID: -1873704632506150918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_24
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 415
+        width: 51
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa62d74638cfe290800000000000000
+      internalID: -7858842689279464785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_25
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 415
+        width: 53
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357bfdb6886dfb780800000000000000
+      internalID: -8664971276623825069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_26
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 415
+        width: 63
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f7314658b788b30800000000000000
+      internalID: 4289814457910263681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_27
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 415
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9635894daaf34a0800000000000000
+      internalID: -6611377897891206660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_28
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 415
+        width: 44
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0e0c7b82378da50800000000000000
+      internalID: 6546108677101772963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_29
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 415
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaab0889a84db2e70800000000000000
+      internalID: 9091593964506626730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_30
+      rect:
+        serializedVersion: 2
+        x: 754
+        y: 415
+        width: 53
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877959b2252e39330800000000000000
+      internalID: 3716562960057210744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: trackquestion&score 1_31
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 415
+        width: 48
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2343b84725212d970800000000000000
+      internalID: 8778098769050416178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: d34b1811ef9d84d20818eecc5fa309cf
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      trackquestion&score 1_0: 1723355575553253589
+      trackquestion&score 1_1: 7851071627360128847
+      trackquestion&score 1_10: -4422032606926590483
+      trackquestion&score 1_11: -1611132270446458149
+      trackquestion&score 1_12: -7450818929534531534
+      trackquestion&score 1_13: -1630922747438939675
+      trackquestion&score 1_14: 397067442986226889
+      trackquestion&score 1_15: -5054512254866952106
+      trackquestion&score 1_16: 4409102646507716347
+      trackquestion&score 1_17: -4567290405451821410
+      trackquestion&score 1_18: -8966798929342488955
+      trackquestion&score 1_19: -3246256707329881236
+      trackquestion&score 1_2: -3653397174054631267
+      trackquestion&score 1_20: -5903394027110037735
+      trackquestion&score 1_21: 8529317404583639228
+      trackquestion&score 1_22: 2615206296841658745
+      trackquestion&score 1_23: -1873704632506150918
+      trackquestion&score 1_24: -7858842689279464785
+      trackquestion&score 1_25: -8664971276623825069
+      trackquestion&score 1_26: 4289814457910263681
+      trackquestion&score 1_27: -6611377897891206660
+      trackquestion&score 1_28: 6546108677101772963
+      trackquestion&score 1_29: 9091593964506626730
+      trackquestion&score 1_3: -7275157192403419017
+      trackquestion&score 1_30: 3716562960057210744
+      trackquestion&score 1_31: 8778098769050416178
+      trackquestion&score 1_4: 1113102858571017002
+      trackquestion&score 1_5: -440484056898513070
+      trackquestion&score 1_6: -7171249563914907055
+      trackquestion&score 1_7: -4593528648261898187
+      trackquestion&score 1_8: -4525637174479951954
+      trackquestion&score 1_9: -5495046999052504055
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
