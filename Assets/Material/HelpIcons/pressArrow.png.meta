@@ -1,0 +1,1105 @@
+fileFormatVersion: 2
+guid: b33383b21cbf94ec4b2b361b89f8bfaa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6795731593527761707
+    second: pressArrow_0
+  - first:
+      213: -9177979961064922486
+    second: pressArrow_1
+  - first:
+      213: 7648682891738772305
+    second: pressArrow_2
+  - first:
+      213: -1024514790092657825
+    second: pressArrow_3
+  - first:
+      213: -1101850626824837066
+    second: pressArrow_4
+  - first:
+      213: 8630218457862415439
+    second: pressArrow_5
+  - first:
+      213: 5862799285776547091
+    second: pressArrow_6
+  - first:
+      213: 4340905517300525468
+    second: pressArrow_7
+  - first:
+      213: -2850752861989019671
+    second: pressArrow_8
+  - first:
+      213: 3184306571209622791
+    second: pressArrow_9
+  - first:
+      213: 2542817312820984020
+    second: pressArrow_10
+  - first:
+      213: 3798294715299234816
+    second: pressArrow_11
+  - first:
+      213: -7857214790012174442
+    second: pressArrow_12
+  - first:
+      213: -1223405483176389067
+    second: pressArrow_13
+  - first:
+      213: 6681456674935508075
+    second: pressArrow_14
+  - first:
+      213: 3115856122331484798
+    second: pressArrow_15
+  - first:
+      213: 5750925324762200217
+    second: pressArrow_16
+  - first:
+      213: 3505372403586364796
+    second: pressArrow_17
+  - first:
+      213: -5699152880345777097
+    second: pressArrow_18
+  - first:
+      213: 8075279111196696009
+    second: pressArrow_19
+  - first:
+      213: 8745792144247619702
+    second: pressArrow_20
+  - first:
+      213: -1573704657643040261
+    second: pressArrow_21
+  - first:
+      213: 7091706540575975654
+    second: pressArrow_22
+  - first:
+      213: 2733254530090520828
+    second: pressArrow_23
+  - first:
+      213: 8053782538221215433
+    second: pressArrow_24
+  - first:
+      213: -5429975855559657408
+    second: pressArrow_25
+  - first:
+      213: -3216960345179360817
+    second: pressArrow_26
+  - first:
+      213: -7985196255456813130
+    second: pressArrow_27
+  - first:
+      213: 8391462697251738051
+    second: pressArrow_28
+  - first:
+      213: 3535766606954593304
+    second: pressArrow_29
+  - first:
+      213: -2056352090121180048
+    second: pressArrow_30
+  - first:
+      213: 8201275548607328525
+    second: pressArrow_31
+  - first:
+      213: 1783522446660444046
+    second: pressArrow_32
+  - first:
+      213: 1706876425614459732
+    second: pressArrow_33
+  - first:
+      213: 1115662818598871050
+    second: pressArrow_34
+  - first:
+      213: 6928706436225269860
+    second: pressArrow_35
+  - first:
+      213: 657495664625422570
+    second: pressArrow_36
+  - first:
+      213: 8570347111638613442
+    second: pressArrow_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pressArrow_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1006
+        height: 1000
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4e0eafe16b0b1a0800000000000000
+      internalID: -6795731593527761707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_1
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 577
+        width: 53
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8262193ad341a080800000000000000
+      internalID: -9177979961064922486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_2
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 577
+        width: 49
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15372b9c094952a60800000000000000
+      internalID: 7648682891738772305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_3
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 577
+        width: 46
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ba46df93138c1f0800000000000000
+      internalID: -1024514790092657825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_4
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 577
+        width: 46
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638609851b075b0f0800000000000000
+      internalID: -1101850626824837066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_5
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 577
+        width: 51
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44a8ea66f1b4c770800000000000000
+      internalID: 8630218457862415439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_6
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 577
+        width: 53
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31dff1253e8dc5150800000000000000
+      internalID: 5862799285776547091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_7
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 577
+        width: 53
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c992b32a19efd3c30800000000000000
+      internalID: 4340905517300525468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_8
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 577
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ef57be30671078d0800000000000000
+      internalID: -2850752861989019671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_9
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 577
+        width: 72
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70544e094fde03c20800000000000000
+      internalID: 3184306571209622791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_10
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 577
+        width: 51
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d87863afd6e94320800000000000000
+      internalID: 2542817312820984020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_11
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 577
+        width: 53
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00487a95be046b430800000000000000
+      internalID: 3798294715299234816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_12
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 577
+        width: 46
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ff06d17c095f290800000000000000
+      internalID: -7857214790012174442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_13
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 577
+        width: 47
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5369107e137950fe0800000000000000
+      internalID: -1223405483176389067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_14
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 577
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6c81bb227d49bc50800000000000000
+      internalID: 6681456674935508075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_15
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 577
+        width: 54
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e725bce72aebd3b20800000000000000
+      internalID: 3115856122331484798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_16
+      rect:
+        serializedVersion: 2
+        x: 961
+        y: 577
+        width: 45
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998bf38fc146fcf40800000000000000
+      internalID: 5750925324762200217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_17
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 415
+        width: 46
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75f839f0a595a030800000000000000
+      internalID: 3505372403586364796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_18
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 415
+        width: 63
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73c785696aa88e0b0800000000000000
+      internalID: -5699152880345777097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_19
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 476
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cdd2052197211070800000000000000
+      internalID: 8075279111196696009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_20
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 415
+        width: 46
+        height: 77
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67008453e9b4f5970800000000000000
+      internalID: 8745792144247619702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_21
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 415
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf11fc3a3f3192ae0800000000000000
+      internalID: -1573704657643040261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_22
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 415
+        width: 51
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e86852768dca6260800000000000000
+      internalID: 7091706540575975654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_23
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 369
+        width: 52
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0d5c283887ee520800000000000000
+      internalID: 2733254530090520828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_24
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 415
+        width: 53
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce5be83c88c4cf60800000000000000
+      internalID: 8053782538221215433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_25
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 415
+        width: 46
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0483b668ab9d4a4b0800000000000000
+      internalID: -5429975855559657408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_26
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 369
+        width: 62
+        height: 102
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc1f0193c9f0b53d0800000000000000
+      internalID: -3216960345179360817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_27
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 415
+        width: 47
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf97b32052ee2190800000000000000
+      internalID: -7985196255456813130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_28
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 415
+        width: 53
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c191affcd6747470800000000000000
+      internalID: 8391462697251738051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_29
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 415
+        width: 54
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c7738eef0911130800000000000000
+      internalID: 3535766606954593304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_30
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 253
+        width: 63
+        height: 101
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ce1374bae5673e0800000000000000
+      internalID: -2056352090121180048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_31
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 314
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0136d3c8a8c0d170800000000000000
+      internalID: 8201275548607328525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 253
+        width: 53
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f912a373850c810800000000000000
+      internalID: 1783522446660444046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_33
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 253
+        width: 48
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4530d30d01b00b710800000000000000
+      internalID: 1706876425614459732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_34
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 253
+        width: 51
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0062b72c61ab7f00800000000000000
+      internalID: 1115662818598871050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_35
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 253
+        width: 26
+        height: 56
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4608b2c3bc5b72060800000000000000
+      internalID: 6928706436225269860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_36
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 253
+        width: 53
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae09b5bc2d4ef1900800000000000000
+      internalID: 657495664625422570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pressArrow_37
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 207
+        width: 59
+        height: 103
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdb3075a4dffe670800000000000000
+      internalID: 8570347111638613442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 024151192e9c04e0b9e84ac5f3562532
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pressArrow_0: -6795731593527761707
+      pressArrow_1: -9177979961064922486
+      pressArrow_10: 2542817312820984020
+      pressArrow_11: 3798294715299234816
+      pressArrow_12: -7857214790012174442
+      pressArrow_13: -1223405483176389067
+      pressArrow_14: 6681456674935508075
+      pressArrow_15: 3115856122331484798
+      pressArrow_16: 5750925324762200217
+      pressArrow_17: 3505372403586364796
+      pressArrow_18: -5699152880345777097
+      pressArrow_19: 8075279111196696009
+      pressArrow_2: 7648682891738772305
+      pressArrow_20: 8745792144247619702
+      pressArrow_21: -1573704657643040261
+      pressArrow_22: 7091706540575975654
+      pressArrow_23: 2733254530090520828
+      pressArrow_24: 8053782538221215433
+      pressArrow_25: -5429975855559657408
+      pressArrow_26: -3216960345179360817
+      pressArrow_27: -7985196255456813130
+      pressArrow_28: 8391462697251738051
+      pressArrow_29: 3535766606954593304
+      pressArrow_3: -1024514790092657825
+      pressArrow_30: -2056352090121180048
+      pressArrow_31: 8201275548607328525
+      pressArrow_32: 1783522446660444046
+      pressArrow_33: 1706876425614459732
+      pressArrow_34: 1115662818598871050
+      pressArrow_35: 6928706436225269860
+      pressArrow_36: 657495664625422570
+      pressArrow_37: 8570347111638613442
+      pressArrow_4: -1101850626824837066
+      pressArrow_5: 8630218457862415439
+      pressArrow_6: 5862799285776547091
+      pressArrow_7: 4340905517300525468
+      pressArrow_8: -2850752861989019671
+      pressArrow_9: 3184306571209622791
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
