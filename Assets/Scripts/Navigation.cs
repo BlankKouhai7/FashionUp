@@ -103,4 +103,14 @@ public class Navigation : MonoBehaviour
     {
         SceneManager.LoadScene("level1Quiz");
     }
+
+    public void gotoLevel2Quiz()
+    {
+        SceneManager.LoadScene("level2Quiz");
+    }
+
+    public void gotoLevel3Quiz()
+    {
+        SceneManager.LoadScene("level3Quiz");
+    }
 }

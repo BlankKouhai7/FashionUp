@@ -73,7 +73,7 @@ public class resultsChapter2 : MonoBehaviour
         if(progressTrackerChapter2.currentScore >= PlayerPrefs.GetInt("Level2BestScore"))
         {
             Debug.Log("Updating Score");
-            PlayerPrefs.SetInt("Level2BestScore",progressTracker.currentScore);
+            PlayerPrefs.SetInt("Level2BestScore",progressTrackerChapter2.currentScore);
         }
     }
 }
