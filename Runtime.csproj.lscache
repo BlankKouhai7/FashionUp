@@ -62,24 +62,6 @@ Assets/Scripts/
  Navigation.cs
  PanelManager.cs
  ProgressTracking/MedalManager.cs
- Quiz/Chapter1/
-  checkAnswer.cs
-  progressTracker.cs
-  questionManager.cs
-  results.cs
-  updateAnswer.cs
- Quiz/Chapter2/
-  checkAnswerChapter2.cs
-  progressTrackerChapter2.cs
-  questionManagerChapter2.cs
-  resultsChapter2.cs
-  updateAnswerChapter2.cs
- Quiz/Chapter3/
-  checkAnswerChapter3.cs
-  progressTrackerChapter3.cs
-  questionManagerChapter3.cs
-  resultsChapter3.cs
-  updateAnswerChapter3.cs
  Quiz/Chapter4/
   checkAnswerChapter4.cs
   progressTrackerChapter4.cs
@@ -98,6 +80,18 @@ Assets/Scripts/
   questionManagerChpater6.cs
   resultsChpater6.cs
   updateAnswerChpater6.cs
+ Quiz/Level1/
+  checkAnswer.cs
+  progressTracker.cs
+  questionManager.cs
+  results.cs
+  updateAnswer.cs
+ Quiz/Level2/
+  checkAnswerChapter2.cs
+  progressTrackerChapter2.cs
+  questionManagerChapter2.cs
+  resultsChapter2.cs
+  updateAnswerChapter2.cs
  Scoreboard/
   HistoryManager.cs
   PlayHistoryEntry.cs

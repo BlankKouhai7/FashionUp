@@ -9,11 +9,11 @@ EditorBuildSettings:
     path: Assets/Scenes/HomePage.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
-    path: Assets/Scenes/chapter1ModePage.unity
+    path: Assets/Scenes/level1ModePage.unity
     guid: eb4e9a389625140d2bdbb096b04bcafc
   - enabled: 1
     path: Assets/Scenes/AboutUsPage.unity
-    guid: ec4c0885388be4098adbc87ec21b0cc9
+    guid: 7064bae45b697274e89982d67555da8f
   - enabled: 1
     path: Assets/Scenes/settingsPage.unity
     guid: 69dd0142eaa524de28d97ea6472e495c
@@ -32,22 +32,58 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/FibrestoFabrics.unity
     guid: f6241224ef09abd41a6bc86a46c6f41d
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Old modePage/chapter2ModePage.unity
     guid: 10cf9601e00f04540aec5794ac07df2b
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Old modePage/chapter3ModePage.unity
     guid: 65fd007bb0c2d4c2bb943ff095cb158e
   - enabled: 1
     path: Assets/Scenes/Scoreboard.unity
     guid: 8d8ac294d81b337479e9427fcfb0bf55
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Old modePage/chapter4ModePage.unity
     guid: 4e5ec85cdb41d4d08969737c5f4144a0
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Old modePage/chapter5ModePage.unity
     guid: c2f6130e32a394689bd6337f37c16b75
   - enabled: 1
+    path: Assets/Scenes/Level1Info.unity
+    guid: 71d9fadadf0ff884d8748d96e253103b
+  - enabled: 1
+    path: Assets/Scenes/Level2Info.unity
+    guid: b61c1599f2ea4b34f84734a8cdef0f39
+  - enabled: 1
+    path: Assets/Scenes/level2ModePage.unity
+    guid: b45d723148cc15c429fb6b1e3c10b0c2
+  - enabled: 1
+    path: Assets/Scenes/Level3Info.unity
+    guid: 9d96e9aee789b27498929c4315c088ad
+  - enabled: 1
+    path: Assets/Scenes/level3ModePage.unity
+    guid: 579c6271b34535b44996a7403550a897
+  - enabled: 1
+    path: Assets/Scenes/Level4Info.unity
+    guid: e3c3e90a43bf10a4987d8111b610f646
+  - enabled: 1
+    path: Assets/Scenes/level4ModePage.unity
+    guid: bcb1d556471ffa84b9bc88c42fef346f
+  - enabled: 1
+    path: Assets/Scenes/Quiz/Chapter1/level1Quiz.unity
+    guid: 700fc6e4a4ef246b492b129fdccd811b
+  - enabled: 1
+    path: Assets/Scenes/Level5Info.unity
+    guid: 4ac321ff6743f9642a95bbcfdcc97d0b
+  - enabled: 1
+    path: Assets/Scenes/level5ModePage.unity
+    guid: 452645ec118ba114c8dc13d74d445b38
+  - enabled: 1
+    path: Assets/Scenes/Level6Info.unity
+    guid: 16abb2ba7ac799c4eb457c2e350c60e9
+  - enabled: 1
+    path: Assets/Scenes/level6ModePage.unity
+    guid: 027157c38cc07724c8333feb3ba46d3d
+  - enabled: 0
     path: Assets/Scenes/Old modePage/chapter6ModePage.unity
     guid: 1a663d11fe7f5459b80544194d532e8c
   - enabled: 1

@@ -1,0 +1,79 @@
+using System;
+using TMPro;
+using UnityEngine;
+using UnityEngine.UI;
+
+public class resultsChapter2 : MonoBehaviour
+{
+    // initializing fields for displaying the results 
+    public TextMeshProUGUI score;
+    public TextMeshProUGUI feedback;
+    public Image medalFromScore;
+    public TextMeshProUGUI highScore;
+    private String summaryText;
+
+
+    public Button restartLevel; 
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+        score.text = "You Scored: " + progressTrackerChapter2.currentScore.ToString();
+        highScore.text = "Your best score is: " ; 
+        
+        if(progressTrackerChapter2.currentScore == 10)
+        {
+           medalFromScore.sprite = Resources.Load<Sprite>("Diamond");  
+           //feedback.text = 
+        }
+        else if(progressTrackerChapter2.currentScore >= 9)
+        {
+            medalFromScore.sprite = Resources.Load<Sprite>("Gold");
+        }
+        else if(progressTrackerChapter2.currentScore >= 7)
+        {
+            medalFromScore.sprite = Resources.Load<Sprite>("Silver");
+        }
+        else if(progressTrackerChapter2.currentScore >= 5)
+        {
+            medalFromScore.sprite = Resources.Load<Sprite>("Bronze");
+        }
+        else
+        {
+            medalFromScore.sprite = Resources.Load<Sprite>("Rust");
+
+        }
+
+        updateScore(); 
+
+        feedback.text = addFeedback(progressTrackerChapter2.currentScore);
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        
+    }
+
+    public string addFeedback(int score)
+    {
+        string feedbackSummary = score switch
+        {
+            
+            10 => "A perfect score! Your knowledge is obviously crystal clear.", 
+            >= 9 => "Well done! Your chemistry prowess is gold standard.", 
+            >= 7 => "Great work with sterling effort!", 
+            >= 5 => "Nice try! You joined tin and copper.",
+            _ => "Good Effort! But your chemistry is a little rusty."
+        };
+        return feedbackSummary;
+    }
+
+    public void updateScore()
+    {
+        if(progressTrackerChapter2.currentScore >= PlayerPrefs.GetInt("Level2BestScore"))
+        {
+            Debug.Log("Updating Score");
+            PlayerPrefs.SetInt("Level2BestScore",progressTracker.currentScore);
+        }
+    }
+}

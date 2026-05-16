@@ -1279,8 +1279,8 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 184120961}
   m_HandleRect: {fileID: 184120960}
   m_Direction: 2
-  m_Value: 0.999999
-  m_Size: 0.46426246
+  m_Value: 0.99999917
+  m_Size: 0.46426255
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -1459,10 +1459,22 @@ PrefabInstance:
     - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 561483838}
+      objectReference: {fileID: 561483840}
     - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: gotoModeLevel1Scene
+      objectReference: {fileID: 0}
+    - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Navigation, Runtime
+      objectReference: {fileID: 0}
+    - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

@@ -42,6 +42,7 @@ public class resultsLevel3 : MonoBehaviour
             medalFromScore.sprite = Resources.Load<Sprite>("Rust");
 
         }
+        updateScore();
 
         feedback.text = addFeedback(progressTrackerLevel3.currentScore);
     }
@@ -64,5 +65,13 @@ public class resultsLevel3 : MonoBehaviour
             _ => "Good Effort! But your chemistry is a little rusty."
         };
         return feedbackSummary;
+    }
+
+    public void updateScore()
+    {
+        if(progressTrackerLevel3.currentScore >= PlayerPrefs.GetInt("Level3BestScore"))
+        {
+            PlayerPrefs.SetInt("Level1BestScore",progressTrackerLevel3.currentScore);
+        }
     }
 }
