@@ -1064,7 +1064,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &491601915
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1550,16 +1550,44 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 612473217}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 612473216}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: gotoHomePage
       objectReference: {fileID: 0}
     - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: quitQuiz
+      objectReference: {fileID: 0}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: Navigation, Runtime
+      objectReference: {fileID: 0}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: progressTrackerLevel3, Runtime
+      objectReference: {fileID: 0}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     - target: {fileID: 5520279840182732294, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_Color.b
@@ -1575,11 +1603,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_Pivot.x
-      value: 0.49999955
+      value: 0.49999973
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_Pivot.y
-      value: 0.49999997
+      value: 0.50000006
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_AnchorMax.x
@@ -1599,11 +1627,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 129.7888
+      value: 132.9386
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 129.7888
+      value: 120.8927
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_LocalScale.x
@@ -1647,11 +1675,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -522.1
+      value: -523
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 275.06
+      value: 273.7
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -2895,8 +2923,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 515, y: 295.35}
-  m_SizeDelta: {x: 41.57, y: 56.5584}
+  m_AnchoredPosition: {x: 515.1874, y: 293.65}
+  m_SizeDelta: {x: 38.3332, y: 53.532}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1305855310
 MonoBehaviour:

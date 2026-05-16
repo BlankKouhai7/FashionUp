@@ -65,7 +65,7 @@ public class Level3Manager : MonoBehaviour
 
         // display pictures
         //Debug.Log(quizQuestions.chapter3Questions[progressTrackerLevel3.currentIndex].image);
-        photoPlaceholder.sprite = Resources.Load<Sprite>(quizQuestions.chapter3Questions[progressTrackerLevel3.currentIndex].image);
+        photoPlaceholder.sprite = Resources.Load<Sprite>("level3Pictures/"+ quizQuestions.chapter3Questions[progressTrackerLevel3.currentIndex].image);
         
         submitButton.gameObject.SetActive(false);
         submitButton.onClick.AddListener(checkAnswer);

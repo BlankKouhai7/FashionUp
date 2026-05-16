@@ -201,8 +201,8 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1490389067}
   m_HandleRect: {fileID: 1490389066}
   m_Direction: 2
-  m_Value: 0.999999
-  m_Size: 0.46426246
+  m_Value: 0.99999917
+  m_Size: 0.46426255
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -1183,7 +1183,7 @@ PrefabInstance:
     - target: {fileID: 3066172980538554049, guid: 345b7b9108f38e543a151357605ab083, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 806514444}
     - target: {fileID: 3066172980538554049, guid: 345b7b9108f38e543a151357605ab083, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
       value: gotoHomePage
@@ -1412,10 +1412,22 @@ PrefabInstance:
     - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 806514444}
     - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_CallState
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: gotoModeLevel3Scene
+      objectReference: {fileID: 0}
+    - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Navigation, Runtime
+      objectReference: {fileID: 0}
+    - target: {fileID: 5002903627706965329, guid: 451e8feebb8cd483f951e10c08e5ba8e, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1540,7 +1552,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 320}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -162, y: -46.99997}
+  m_AnchoredPosition: {x: -190.258, y: -46.99997}
   m_SizeDelta: {x: 100, y: 94}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &728055694
@@ -1668,6 +1680,8 @@ GameObject:
   - component: {fileID: 806514441}
   - component: {fileID: 806514440}
   - component: {fileID: 806514439}
+  - component: {fileID: 806514444}
+  - component: {fileID: 806514443}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -1765,6 +1779,31 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &806514443
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 806514438}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: af746f6a98cfd436b9919aa77696af73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Runtime::showInstructionsPanel
+  helpPanel: {fileID: 1863050801}
+--- !u!114 &806514444
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 806514438}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e48c43c3439f34c9c9d1420ba23a2b86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Runtime::Navigation
 --- !u!1 &885820254
 GameObject:
   m_ObjectHideFlags: 0
@@ -2050,7 +2089,7 @@ PrefabInstance:
     - target: {fileID: 2319026003628451169, guid: b157c13566ade074d89b727abebb0638, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
-      objectReference: {fileID: 0}
+      objectReference: {fileID: 806514443}
     - target: {fileID: 2319026003628451169, guid: b157c13566ade074d89b727abebb0638, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
@@ -2867,7 +2906,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 335}
   m_AnchorMin: {x: 1, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -232.74197, y: -62.598022}
+  m_AnchoredPosition: {x: -261, y: -62.598022}
   m_SizeDelta: {x: 168.3853, y: 94}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2065948111
