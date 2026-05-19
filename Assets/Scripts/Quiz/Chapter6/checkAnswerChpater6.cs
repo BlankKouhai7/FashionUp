@@ -52,6 +52,7 @@ public class checkAnswerChapter6 : MonoBehaviour
             Debug.Log("No Answer is Displayed");
             return;
         }
+        //ColorBlock clr = selectedButton.colors;
         else
         {
             //if(userAnswer == quizQuestions.QuizQuestions[questionIndex].correctAnswer)

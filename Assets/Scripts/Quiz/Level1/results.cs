@@ -17,6 +17,11 @@ public class results : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        // update score 
+        updateScore(); 
+        Debug.Log("Updating score");
+        Debug.Log("New high score" + PlayerPrefs.GetInt("Level1BestScore")) ; 
+
         score.text = "You Scored: " + progressTracker.currentScore.ToString();
         highScore.text = "Your best score is: "+  PlayerPrefs.GetInt("Level1BestScore"); 
         
@@ -43,12 +48,12 @@ public class results : MonoBehaviour
 
         }
 
-        // update score 
-        updateScore(); 
-        Debug.Log("Updating score");
-        Debug.Log("New high score" + PlayerPrefs.GetInt("Level1BestScore")) ; 
 
         feedback.text = addFeedback(progressTracker.currentScore);
+
+        // Add score to level 1 standard quiz history
+        HistoryManager.SaveNewEntry("Level1ScoreHistory", progressTracker.currentScore);
+
     }
 
     // Update is called once per frame
