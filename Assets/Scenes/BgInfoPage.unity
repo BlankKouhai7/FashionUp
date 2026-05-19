@@ -4951,7 +4951,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 212473002869095756, guid: 527d5f9b51dce4436bfc42a2abd6f29c, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: -0.0015869
+      value: -0.0015869141
       objectReference: {fileID: 0}
     - target: {fileID: 212473002869095756, guid: 527d5f9b51dce4436bfc42a2abd6f29c, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -7450,7 +7450,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &1729614756
 RectTransform:
   m_ObjectHideFlags: 0
@@ -8040,6 +8040,18 @@ PrefabInstance:
     - target: {fileID: 2516490845445822007, guid: 345b7b9108f38e543a151357605ab083, type: 3}
       propertyPath: m_Color.r
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3066172980538554049, guid: 345b7b9108f38e543a151357605ab083, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 1459859988}
+    - target: {fileID: 3066172980538554049, guid: 345b7b9108f38e543a151357605ab083, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: gotoHomePage
+      objectReference: {fileID: 0}
+    - target: {fileID: 3066172980538554049, guid: 345b7b9108f38e543a151357605ab083, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Navigation, Runtime
       objectReference: {fileID: 0}
     - target: {fileID: 5191531092382357977, guid: 345b7b9108f38e543a151357605ab083, type: 3}
       propertyPath: m_Name
