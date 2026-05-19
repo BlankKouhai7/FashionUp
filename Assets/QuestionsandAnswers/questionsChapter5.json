@@ -47,7 +47,7 @@
             "prompt": "Identify the finish:​",
             "correctAnswer": "Water repellent",
             "otherOptions":["Anti-microbial​"],
-            "image": ""
+            "image": "level5Pictures/L5P1"
         },
           {
             "type":"Multiple Choice",
