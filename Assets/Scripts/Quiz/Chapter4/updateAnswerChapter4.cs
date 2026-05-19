@@ -1,60 +1,45 @@
-using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
-using NUnit.Framework.Constraints;
-using System.Linq.Expressions;
-
 
 public class updateAnswerChapter4 : MonoBehaviour
 {
-
-    
     public GameObject submitButton;
     public GameObject mcqSection;
     public GameObject TorFSection;
 
-    
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-    }
-    // selecting the user's choice
     public void updateUserAnswer()
     {
-        // change sprite 
-        if(mcqSection.activeSelf == true)
+        if (mcqSection != null && mcqSection.activeSelf == true)
         {
-            foreach(Button options in mcqSection.GetComponentsInChildren<Button>())
+            foreach (Button option in mcqSection.GetComponentsInChildren<Button>(true))
             {
-                resetSprite(options);
+                if (option.gameObject.activeSelf) resetSprite(option);
             }
         }
-        else if(TorFSection.activeSelf == true)
+
+        if (TorFSection != null && TorFSection.activeSelf == true)
         {
-              foreach(Button options in TorFSection.GetComponentsInChildren<Button>())
+            foreach (Button option in TorFSection.GetComponentsInChildren<Button>(true))
             {
-                resetSprite(options);
+                if (option.gameObject.activeSelf) resetSprite(option);
             }
         }
+
         checkAnswerChapter4.selectedButton = GetComponent<Button>();
         checkAnswerChapter4.selectedButton.image.sprite = Resources.Load<Sprite>("selectedButton");
         checkAnswerChapter4.userAnswer = GetComponentInChildren<TMP_Text>().text;
-        Debug.Log(checkAnswerChapter4.userAnswer);
-        Debug.Log(checkAnswerChapter4.selectedButton);
-        submitButton.SetActive(true);
+
+        Debug.Log("Selected answer: " + checkAnswerChapter4.userAnswer);
+
+        if (submitButton != null) submitButton.SetActive(true);
     }
-    
-    // reset sprites when user decides on choosing another option 
+
     public void resetSprite(Button button)
     {
-        button.GetComponent<Image>().sprite = Resources.Load<Sprite>("normal_Button");
+        if (button != null)
+        {
+            button.image.sprite = Resources.Load<Sprite>("normal_Button");
+        }
     }
-    
 }

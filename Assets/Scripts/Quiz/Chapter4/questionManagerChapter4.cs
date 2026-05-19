@@ -1,19 +1,14 @@
-using System;
 using System.Collections.Generic;
 using System.Linq;
-using Mono.Cecil;
 using TMPro;
-using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class randomizeFeatureChapter4 : MonoBehaviour
+public class questionManagerChapter4 : MonoBehaviour
 {
-    
     public TextAsset textJSON;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    
-    public TextMeshProUGUI ImageBasedQuestion; 
+
+    public TextMeshProUGUI ImageBasedQuestion;
     public TextMeshProUGUI prompt;
     public TextMeshProUGUI q1;
     public TextMeshProUGUI q2;
@@ -25,8 +20,7 @@ public class randomizeFeatureChapter4 : MonoBehaviour
     public Button option2;
     public Button option3;
     public Button option4;
-    // variable for keeping selected answer
-    private string selectedAnswer;
+
     public GameObject MCQField;
     public GameObject ImageBasedField;
     public GameObject ToFfield;
@@ -35,7 +29,6 @@ public class randomizeFeatureChapter4 : MonoBehaviour
     public Image imagePlaceholder;
     public GameObject submitButton;
 
-    
     [System.Serializable]
     public class question
     {
@@ -49,101 +42,131 @@ public class randomizeFeatureChapter4 : MonoBehaviour
     [System.Serializable]
     public class quiz
     {
+        public string chapter;
         public question[] QuizQuestions;
     }
+
     void Start()
     {
+        Debug.Log("QUESTION MANAGER CHAPTER 4 STARTED");
 
-        //  submit button not appearing on first render until an answer is made
         submitButton.SetActive(false);
 
-        
+        checkAnswerChapter4.userAnswer = "";
+        checkAnswerChapter4.selectedButton = null;
 
-        // rendering the questions from the Json file
         quiz quizQuestions = JsonUtility.FromJson<quiz>(textJSON.text);
-        //Debug.Log(quizQuestions.QuizQuestions[1].otherOptions[0]);
 
-        // Randomize the options inserted to the quiz
-        System.Random rnd = new System.Random();
-        List<string> optionsDisplay = new List<string>();
-        //int randomQuestionIndex = rnd.Next(quizQuestions.QuizQuestions.Length);
-        checkAnswerChapter4.questionIndex = progressTrackerChapter4.currentIndex;
-        
-        // For 4 options : MCQ and image-based questions
-        //if(quizQuestions.QuizQuestions[progressTracker.currentIndex].type == "Multiple Choice"|| quizQuestions.QuizQuestions[progressTracker.currentIndex].type == "Image-based")
-        if(determineType(quizQuestions.QuizQuestions[progressTrackerChapter4.currentIndex].type) == "Multiple Choice" || determineType(quizQuestions.QuizQuestions[progressTrackerChapter4.currentIndex].type) == "Image-based")
+        int index = progressTrackerChapter4.currentIndex;
+
+        if (index >= quizQuestions.QuizQuestions.Length)
         {
-            Debug.Log("4 Options");
-            // For displaying questions
-            // For MCQ type questions
-            //if(quizQuestions.QuizQuestions[progressTracker.currentIndex].type == "Multiple Choice")
-            if(determineType(quizQuestions.QuizQuestions[progressTrackerChapter4.currentIndex].type) == "Multiple Choice")
+            Debug.LogError("Question index is too high: " + index);
+            return;
+        }
+
+        checkAnswerChapter4.questionIndex = index;
+
+        question currentQuestion = quizQuestions.QuizQuestions[index];
+
+        Debug.Log("Current Question Type: [" + currentQuestion.type + "]");
+        Debug.Log("Current Question Prompt: " + currentQuestion.prompt);
+
+        HideAllSections();
+        ResetButtons();
+
+        string type = currentQuestion.type.Trim();
+
+        if (type == "Multiple Choice")
+        {
+            ShowQuestionText(currentQuestion.prompt);
+            ShowOptions(currentQuestion, 4);
+        }
+        else if (type == "2Options")
+        {
+            ShowQuestionText(currentQuestion.prompt);
+            ShowOptions(currentQuestion, 2);
+        }
+        else if (type == "2OptionsImage")
+        {
+            ImageBasedField.SetActive(true);
+            MCQField.SetActive(true);
+
+            ImageBasedQuestion.text = currentQuestion.prompt;
+
+            Sprite img = Resources.Load<Sprite>(currentQuestion.image);
+            if (img != null)
             {
-                MCQQuestionField.SetActive(true);
+                imagePlaceholder.sprite = img;
             }
-            // For Image-based type questions 
             else
             {
-                ImageBasedField.SetActive(true);
-                ImageBasedQuestion.text = quizQuestions.QuizQuestions[progressTrackerChapter4.currentIndex].prompt;
-                imagePlaceholder.sprite = Resources.Load<Sprite>(quizQuestions.QuizQuestions[progressTrackerChapter4.currentIndex].image);
-            }
-            MCQField.SetActive(true);
-             //Add correct value in list
-            optionsDisplay.Add(quizQuestions.QuizQuestions[progressTrackerChapter4.currentIndex].correctAnswer);
-            // shuffle options 
-            while(optionsDisplay.Count <4)
-            {
-                int randomIndex = rnd.Next(quizQuestions.QuizQuestions[progressTrackerChapter4.currentIndex].otherOptions.Length);
-                String newVal = quizQuestions.QuizQuestions[progressTrackerChapter4.currentIndex].otherOptions[randomIndex];
-                if(!optionsDisplay.Contains(newVal))
-                {
-                    optionsDisplay.Add(newVal);
-                }
+                Debug.LogError("Image not found: " + currentQuestion.image);
             }
 
-            // Randomize the positions of the options
-            List<string> shuffledList = optionsDisplay.OrderBy(x => UnityEngine.Random.value).ToList();
-
-            // place them in each option
-            prompt.text = quizQuestions.QuizQuestions[progressTrackerChapter4.currentIndex].prompt;
-            q1.text = shuffledList[0];
-            q2.text = shuffledList[1];
-            q3.text = shuffledList[2];
-            q4.text = shuffledList[3];
-        }
-        // for 2 options 
-        else
-        {
-            Debug.Log("2 Options");
-            MCQQuestionField.SetActive(true);
-            ToFfield.SetActive(true);
-
-            // For displaying the question 
-            ToFQuestion.text = quizQuestions.QuizQuestions[progressTrackerChapter4.currentIndex].prompt;
-        }
-    }    
-
-    // Update is called once per frame
-    void Update()
-    {
-    }
-
-    public string determineType(String type)
-    {
-        string final = ""; 
-        if(type == "Multiple Choice")
-        {
-            final = "Multiple Choice";
-        }
-        else if(type == "Image-based")
-        {
-            final = "Image-based"; 
+            ShowOptions(currentQuestion, 2);
         }
         else if (type == "True or False")
         {
-            final = "True or False";
+            MCQQuestionField.SetActive(true);
+            ToFfield.SetActive(true);
+
+            ToFQuestion.text = currentQuestion.prompt;
         }
-        return final;
+        else
+        {
+            Debug.LogError("Unknown question type: " + type);
+        }
+    }
+
+    void ShowQuestionText(string questionText)
+    {
+        MCQQuestionField.SetActive(true);
+        MCQField.SetActive(true);
+        prompt.text = questionText;
+    }
+
+    void ShowOptions(question currentQuestion, int optionCount)
+    {
+        List<string> options = new List<string>();
+        options.Add(currentQuestion.correctAnswer);
+
+        if (currentQuestion.otherOptions != null)
+        {
+            options.AddRange(currentQuestion.otherOptions);
+        }
+
+        List<string> shuffled = options.OrderBy(x => Random.value).ToList();
+
+        option1.gameObject.SetActive(true);
+        option2.gameObject.SetActive(true);
+        option3.gameObject.SetActive(optionCount >= 3);
+        option4.gameObject.SetActive(optionCount >= 4);
+
+        q1.text = shuffled[0];
+        q2.text = shuffled[1];
+
+        if (optionCount >= 3) q3.text = shuffled[2];
+        if (optionCount >= 4) q4.text = shuffled[3];
+    }
+
+    void HideAllSections()
+    {
+        MCQField.SetActive(false);
+        ImageBasedField.SetActive(false);
+        ToFfield.SetActive(false);
+        MCQQuestionField.SetActive(false);
+    }
+
+    void ResetButtons()
+    {
+        Button[] buttons = { option1, option2, option3, option4 };
+
+        foreach (Button btn in buttons)
+        {
+            btn.gameObject.SetActive(true);
+            btn.interactable = true;
+            btn.image.sprite = Resources.Load<Sprite>("normal_Button");
+        }
     }
 }
