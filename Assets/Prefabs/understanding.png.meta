@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: e90b75a390f10334b9c3347a7a835599
+guid: 89007dc7dd12cb946815776d557bafe5
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3428770699164948710
-    second: fibrestofabrics_0
+      213: 2699603263218191233
+    second: understanding_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: fibrestofabrics_0
+      name: understanding_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 378
-        height: 167
+        width: 1536
+        height: 1024
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: a17610c273f8a60d0800000000000000
-      internalID: -3428770699164948710
+      spriteID: 18b0b926ddae67520800000000000000
+      internalID: 2699603263218191233
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      fibrestofabrics_0: -3428770699164948710
+      understanding_0: 2699603263218191233
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

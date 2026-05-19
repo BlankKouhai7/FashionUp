@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 5dd20db67edb1d14aa156c1393ece6e6
+guid: 5641a20262f0bdb45a7fa8c9c47956a6
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 1649394614207606048
-    second: understanding_materials_0
+      213: -1962232674613264622
+    second: whattextiless_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -100,13 +100,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: understanding_materials_0
+      name: whattextiless_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 382
-        height: 254
+        width: 1536
+        height: 1024
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -115,8 +115,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 02d694aa9a3d3e610800000000000000
-      internalID: 1649394614207606048
+      spriteID: 21ff20f57cfb4c4e0800000000000000
+      internalID: -1962232674613264622
       vertices: []
       indices: 
       edges: []
@@ -135,7 +135,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      understanding_materials_0: 1649394614207606048
+      whattextiless_0: -1962232674613264622
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
