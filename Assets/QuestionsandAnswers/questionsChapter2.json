@@ -12,25 +12,25 @@
             "type": "Image-based",
             "prompt": "This type of yarn is made by twisting yarns together to improve strength​​",
             "correctAnswer": "Ply yarn​",
-            "otherOptions":["Staple yarn​", "Filament yarn​", "Placeholder"]
+            "otherOptions":["Staple yarn​", "Filament yarn​", "Textured yarn​"]
         },
         {
-            "type": "True or False",
-            "prompt": "Filament yarns are long, continuous fibres​​",
-            "correctAnswer": "True"
+            "type": "Multiple Choice",
+            "prompt": "Filament yarns are:​​",
+            "correctAnswer": "Long, continuous fibres​",
+            "otherOptions":["Short and fuzzy fibres​", "Always thick and bulky​", "Made only from cotton​"]
+        },
+        {
+            "type":"Multiple Choice",
+            "prompt": "Which type of yarn is usually smoother in appearance?​",
+            "correctAnswer": "Staple yarn​",
+            "otherOptions": ["Ply yarn", "Filament yarn​", "Fancy yarn​"]
         },
         {
             "type": "Multiple Choice",
             "prompt": "Staple fibres must be:​​",
             "correctAnswer": "Twisted to form yarn​",
             "otherOptions": ["Melted","Printed","Plated"]
-        },
-
-        {
-            "type": "Multiple Choice",
-            "prompt": "Which yarn is smoother?​​​",
-            "correctAnswer": "Filament yarn​​",
-            "otherOptions": ["Staple yarn​","Placeholder","Testß"]   
         },
         {
             "type": "Multiple Choice",
@@ -45,22 +45,24 @@
             "correctAnswer": "Thickness",
             "otherOptions": ["Colour", "Stretch", "Price"]
         },
-          {
-            "type":"True or False",
-            "prompt": "Placeholder1​",
-            "correctAnswer": "False"
+        {
+            "type":"Multiple Choice",
+            "prompt":"What process is mainly used to make fibres into yarn?​",
+            "correctAnswer":"Twisting",
+            "otherOptions": ["Dyeing", "Printing", "Finishing"]
         }
         ,
-          {
-            "type":"True or False",
-            "prompt": "Placeholder2",
-            "correctAnswer": "True"
+        {
+            "type":"Multiple Choice",
+            "prompt":"Staple yarns are usually made from:​",
+            "correctAnswer": "Short fibres",
+            "otherOptions":["Fabric rolls​","Plastic sheets​","Metal wires​"]
         },
-          {
-            "type":"True or False",
-            "prompt": "Placeholder3",
-            "correctAnswer": "False"
+        {
+            "type":"Multiple Choice",
+            "prompt":"A thick yarn is most likely to produce a fabric that is:​",
+            "correctAnswer":"Heavier and warmer​",
+            "otherOptions":["Very transparent​","Waterproof","Glossy and shiny​"]
         }
-
     ]
 }
