@@ -37,10 +37,9 @@
             "correctAnswer":"True"
         }, 
         {
-            "type":"2Options",
+            "type":"True or False",
             "prompt": "Is the following suitable for Sportswear​:Moisture-wicking polyester​​",
-            "correctAnswer": "Yes",
-            "otherOptions":["No​"]
+            "correctAnswer": "True"
         },
           {
             "type":"Multiple Choice",

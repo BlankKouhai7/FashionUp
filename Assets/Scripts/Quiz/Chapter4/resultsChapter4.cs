@@ -40,6 +40,9 @@ public class resultsChapter4 : MonoBehaviour
         }
 
         feedback.text = addFeedback(progressTrackerChapter4.currentScore);
+
+        // Add score to level 4 standard quiz history
+        HistoryManager.SaveNewEntry("Level4ScoreHistory", progressTrackerChapter4.currentScore);
     }
 
     public string addFeedback(int score)
