@@ -24,7 +24,9 @@ public class TTResultsLevel1 : MonoBehaviour
         //score.text = "You Scored: " + progressTracker.currentScore.ToString();
         //highScore.text = "Your best score is: " ; 
         //Debug.Log(stopwatch.GetTime());
-        fastestTime.text = "Your fastest time is: " ;
+        updateTime();
+        fastestTime.text = "Your fastest time is: " + GetFormattedTime(PlayerPrefs.GetFloat("Level1BestTime"));
+
         if(timerTT.currentTime <= 15f)
         {
            medalFromScore.sprite = Resources.Load<Sprite>("Medals/Diamond");  
@@ -50,6 +52,9 @@ public class TTResultsLevel1 : MonoBehaviour
 
         feedback.text = getTimeFeedback(timerTT.currentTime);
         timeTaken.text = "Your time is: " + GetFormattedTime(timerTT.currentTime);
+
+        // Add time to level 1 time trial history
+        HistoryManager.SaveNewEntry("Level1TimeHistory", timerTT.currentTime);
         
     }
 
@@ -81,5 +86,21 @@ public class TTResultsLevel1 : MonoBehaviour
         int minutes = Mathf.FloorToInt(time / 60);
         int seconds = Mathf.FloorToInt(time % 60);
         return $"{minutes:00}:{seconds:00}";
+    }
+
+    public void updateTime()
+    {
+        if (!PlayerPrefs.HasKey("Level1BestTime"))
+        {
+            PlayerPrefs.SetFloat("Level1BestTime", timerTT.currentTime);
+        }
+        else
+        {
+            if (timerTT.currentTime < PlayerPrefs.GetFloat("Level1BestTime"))
+            {
+                PlayerPrefs.SetFloat("Level1BestTime", timerTT.currentTime);
+            } 
+        }
+        
     }
 }

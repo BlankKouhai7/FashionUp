@@ -17,9 +17,10 @@ public class resultsLevel3 : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        updateScore(); 
         score.text = "You Scored: " + progressTrackerLevel3.currentScore.ToString();
-        highScore.text = "Your best score is: " ; 
-        
+        highScore.text = "Your best score is: " + PlayerPrefs.GetInt("Level3BestScore"); 
+
         if(progressTrackerLevel3.currentScore == 10)
         {
            medalFromScore.sprite = Resources.Load<Sprite>("Medals/Diamond");  
@@ -45,6 +46,9 @@ public class resultsLevel3 : MonoBehaviour
         updateScore();
 
         feedback.text = addFeedback(progressTrackerLevel3.currentScore);
+
+        // Add score to level 3 standard quiz history
+        HistoryManager.SaveNewEntry("Level3ScoreHistory", progressTrackerLevel3.currentScore);
     }
 
     // Update is called once per frame
@@ -71,7 +75,7 @@ public class resultsLevel3 : MonoBehaviour
     {
         if(progressTrackerLevel3.currentScore >= PlayerPrefs.GetInt("Level3BestScore"))
         {
-            PlayerPrefs.SetInt("Level1BestScore",progressTrackerLevel3.currentScore);
+            PlayerPrefs.SetInt("Level3BestScore",progressTrackerLevel3.currentScore);
         }
     }
 }

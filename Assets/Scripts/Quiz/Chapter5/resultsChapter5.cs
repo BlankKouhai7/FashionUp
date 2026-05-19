@@ -17,8 +17,10 @@ public class resultsChapter5 : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        updateScore();
         score.text = "You Scored: " + progressTrackerChapter5.currentScore.ToString();
-        highScore.text = "Your best score is: " ; 
+        highScore.text = "Your best score is: " + PlayerPrefs.GetInt("Level5BestScore"); 
+
         
         if(progressTrackerChapter5.currentScore == 10)
         {
@@ -44,6 +46,9 @@ public class resultsChapter5 : MonoBehaviour
         }
 
         feedback.text = addFeedback(progressTrackerChapter5.currentScore);
+
+        // Add score to level 5 standard quiz history
+        HistoryManager.SaveNewEntry("Level5ScoreHistory", progressTrackerChapter5.currentScore);
     }
 
     // Update is called once per frame
@@ -64,5 +69,13 @@ public class resultsChapter5 : MonoBehaviour
             _ => "Good Effort! But your chemistry is a little rusty."
         };
         return feedbackSummary;
+    }
+
+    public void updateScore()
+    {
+        if (progressTrackerChapter5.currentScore >= PlayerPrefs.GetInt("Level5BestScore"))
+        {
+            PlayerPrefs.SetInt("Level5BestScore", progressTrackerChapter5.currentScore);
+        }
     }
 }
