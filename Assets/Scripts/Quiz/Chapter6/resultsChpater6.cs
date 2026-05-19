@@ -20,7 +20,7 @@ public class resultsChapter6 : MonoBehaviour
         score.text = "You Scored: " + progressTrackerChapter6.currentScore.ToString();
         highScore.text = "Your best score is: " ; 
         
-        if(progressTracker.currentScore == 10)
+        if(progressTrackerChapter6.currentScore == 10)
         {
            medalFromScore.sprite = Resources.Load<Sprite>("Diamond");  
            //feedback.text = 
