@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 8657475ea7b9ff941ba4e9886936b2d9
+guid: c305668ea4f5bc74b935888abe700e6f
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -8181069941672061053
-    second: lvl6_0
+      213: -7096225992495518200
+    second: image22_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -109,17 +109,30 @@ TextureImporter:
     ignorePlatformSupport: 0
     androidETC2FallbackOverride: 0
     forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
   spriteSheet:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: lvl6_0
+      name: image22_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 387
-        height: 302
+        width: 1536
+        height: 1024
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +141,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 387d204bb30077e80800000000000000
-      internalID: -8181069941672061053
+      spriteID: 80e2967ae04258d90800000000000000
+      internalID: -7096225992495518200
       vertices: []
       indices: 
       edges: []
@@ -148,7 +161,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      lvl6_0: -8181069941672061053
+      image22_0: -7096225992495518200
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
