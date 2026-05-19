@@ -13,7 +13,7 @@
             "prompt": "Identify if this is dyeing or printing:​",
             "correctAnswer": "Printing",
             "otherOptions": ["Dyeing"],
-            "image": ""
+            "image": "level4Pictures/l4p1"
         },
         {
             "type": "True or False",
@@ -44,7 +44,7 @@
             "prompt": "Identify if this is dyeing or printing:​",
             "correctAnswer": "Printing",
             "otherOptions":["Dyeing"],
-            "image": ""
+            "image": "level4Pictures/l4p2"
         },
           {
             "type":"True or False",
