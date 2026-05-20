@@ -81,7 +81,7 @@ public class TTquestionManagerLevel2 : MonoBehaviour
             {
                 ImageBasedField.SetActive(true);
                 ImageBasedQuestion.text = quizQuestions.QuizQuestions[TTprogressTrackerLevel2.currentIndex].prompt;
-                imagePlaceholder.sprite = Resources.Load<Sprite>(quizQuestions.QuizQuestions[TTprogressTrackerLevel2.currentIndex].image);
+                imagePlaceholder.sprite = Resources.Load<Sprite>("level2Pictures/" +quizQuestions.QuizQuestions[TTprogressTrackerLevel2.currentIndex].image);
             }
             MCQField.SetActive(true);
              //Add correct value in list

@@ -53,16 +53,18 @@
             "prompt": "Wool fibres come from animal sources​.",
             "correctAnswer": "True"
         },
-        {
-            "type":"True or False",
-            "prompt": "Placeholder1​",
-            "correctAnswer": "False"
+          {
+            "type":"Multiple Choice",
+            "prompt": "Which fibre is commonly known for being strong, wrinkle-resistant, and quick drying?​",
+            "correctAnswer": "Polyester",
+            "otherOptions":["Wool", "Linen", "Silk"]
         }
         ,
-        {
-            "type":"True or False",
-            "prompt": "Placeholder2",
-            "correctAnswer": "True"
+          {
+            "type":"Multiple Choice",
+            "prompt": "Which of the following is a regenerated fibre?​",
+            "correctAnswer": "Viscose",
+            "otherOptions": ["Cotton","Silk","Nylon"]
         }
     ]
 }

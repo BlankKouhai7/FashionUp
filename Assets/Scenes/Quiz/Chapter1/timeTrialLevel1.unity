@@ -1070,11 +1070,9 @@ GameObject:
   - component: {fileID: 489103827}
   - component: {fileID: 489103826}
   - component: {fileID: 489103825}
-  - component: {fileID: 489103830}
   - component: {fileID: 489103831}
-  - component: {fileID: 489103832}
-  - component: {fileID: 489103833}
   - component: {fileID: 489103834}
+  - component: {fileID: 489103835}
   m_Layer: 5
   m_Name: Main
   m_TagString: Untagged
@@ -1170,18 +1168,6 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
---- !u!114 &489103830
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 489103824}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e4720bf30e5a04726a488c5e91cdf7b3, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Runtime::helpPanelManager
 --- !u!114 &489103831
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1197,31 +1183,6 @@ MonoBehaviour:
   progressStatus: {fileID: 1418183424}
   quizPage: {fileID: 1923546784}
   resultsPage: {fileID: 660204481}
---- !u!114 &489103832
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 489103824}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b2a3b257de03a4f3eb8ec03c9b144922, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Runtime::timer
---- !u!114 &489103833
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 489103824}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7c5d4c4011ff648c88966a91f0b2944c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Runtime::timerTT
-  timerText: {fileID: 0}
 --- !u!114 &489103834
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1234,6 +1195,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e48c43c3439f34c9c9d1420ba23a2b86, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Runtime::Navigation
+--- !u!114 &489103835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 489103824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ce22207780d642b49cff7c4318aa321, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Runtime::timerTT
+  timerText: {fileID: 2103887712}
 --- !u!1 &518350190
 GameObject:
   m_ObjectHideFlags: 0
@@ -5195,7 +5169,6 @@ MonoBehaviour:
   option3: {fileID: 1464752353}
   option4: {fileID: 881588875}
   nextButton: {fileID: 1050229984}
-  scoreStatus: {fileID: 2103887712}
   TorFalse: {fileID: 56285663}
   trueButton: {fileID: 1003114299}
   falseButton: {fileID: 1444683609}
@@ -5686,7 +5659,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 489103830}
+      - m_Target: {fileID: 0}
         m_TargetAssemblyTypeName: helpPanelManager, Runtime
         m_MethodName: showPanel
         m_Mode: 1
