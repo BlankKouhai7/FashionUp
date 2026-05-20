@@ -32,12 +32,24 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/UnderstandingMaterials.unity
     guid: 8a495155a3789e849a2326affa6b3d4f
+  - enabled: 1
+    path: Assets/Scenes/Quiz/Chapter1/TTLevel1.unity
+    guid: 079fd2bb6d96d4b93bb009c8211e594d
   - enabled: 0
     path: Assets/Scenes/FibrestoFabrics.unity
     guid: f6241224ef09abd41a6bc86a46c6f41d
   - enabled: 1
-    path: Assets/Scenes/Quiz/Chapter3/Level3Quiz.unity
+    path: Assets/Scenes/Quiz/Chapter3/level3Quiz.unity
     guid: 2b1be5af0e5a8497daa7ddb99a1c62ec
+  - enabled: 1
+    path: Assets/Scenes/Quiz/Chapter4/level4Quiz.unity
+    guid: 3122e587c2afabe4dabd4444ecdd8c4c
+  - enabled: 1
+    path: Assets/Scenes/Quiz/Chapter5/level5Quiz.unity
+    guid: 4c7e5287f528977448bd8cf8719d5d7f
+  - enabled: 1
+    path: Assets/Scenes/Quiz/Chapter6/level6Quiz.unity
+    guid: 2545c3b7180253b48bb6ebf53ecc69ed
   - enabled: 0
     path: Assets/Scenes/Old modePage/chapter2ModePage.unity
     guid: 10cf9601e00f04540aec5794ac07df2b
@@ -54,8 +66,14 @@ EditorBuildSettings:
     path: Assets/Scenes/Old modePage/chapter5ModePage.unity
     guid: c2f6130e32a394689bd6337f37c16b75
   - enabled: 1
+    path: Assets/Scenes/Quiz/Chapter2/TTLevel2.unity
+    guid: 4f72aa9bb171a4e26a3f9a134398221f
+  - enabled: 1
     path: Assets/Scenes/Level1Info.unity
     guid: 71d9fadadf0ff884d8748d96e253103b
+  - enabled: 1
+    path: Assets/Scenes/Quiz/Chapter3/TTLevel3.unity
+    guid: 462c56b7f17d44bf5b491bc93efcaa52
   - enabled: 1
     path: Assets/Scenes/Level2Info.unity
     guid: b61c1599f2ea4b34f84734a8cdef0f39
