@@ -131,6 +131,46 @@ PrefabInstance:
       propertyPath: m_Name
       value: HomePage
       objectReference: {fileID: 0}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.size
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Mode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
+      value: 
+      objectReference: {fileID: 612473220}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 612473218}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_CallState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_MethodName
+      value: gotoHomePage
+      objectReference: {fileID: 0}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: quitQuiz
+      objectReference: {fileID: 0}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
+      value: Navigation, Runtime
+      objectReference: {fileID: 0}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_TargetAssemblyTypeName
+      value: TTprogressTrackerLevel3, Runtime
+      objectReference: {fileID: 0}
+    - target: {fileID: 5025843615894307672, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Arguments.m_ObjectArgumentAssemblyTypeName
+      value: UnityEngine.Object, UnityEngine
+      objectReference: {fileID: 0}
     - target: {fileID: 5520279840182732294, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_Color.b
       value: 1
@@ -1326,6 +1366,7 @@ GameObject:
   - component: {fileID: 612473213}
   - component: {fileID: 612473218}
   - component: {fileID: 612473219}
+  - component: {fileID: 612473220}
   m_Layer: 5
   m_Name: Main
   m_TagString: Untagged
@@ -1450,6 +1491,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Runtime::timerTT
   timerText: {fileID: 1720139519}
+--- !u!114 &612473220
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 612473211}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e48c43c3439f34c9c9d1420ba23a2b86, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Runtime::Navigation
 --- !u!1 &653731938
 GameObject:
   m_ObjectHideFlags: 0

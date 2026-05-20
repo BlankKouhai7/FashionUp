@@ -67,6 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "FashionUp.slnx",
+    "dotnet.defaultSolution": "FashionUpP000368SE.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }
