@@ -16,7 +16,6 @@ public class TTcheckAnswer : MonoBehaviour
     public Button option3;
     public Button option4;
     public Button nextButton;
-    public TextMeshProUGUI scoreStatus; 
     public GameObject TorFalse;
     public Button trueButton;
     public Button falseButton;
@@ -126,9 +125,7 @@ public class TTcheckAnswer : MonoBehaviour
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
-    {
-        scoreStatus.text = "Score: " + progressTracker.currentScore.ToString(); 
-   
+    {   
     }
 
     // Update is called once per frame
@@ -139,7 +136,6 @@ public class TTcheckAnswer : MonoBehaviour
 
     void FixedUpdate()
     {
-        scoreStatus.text = "Score: " + progressTracker.currentScore.ToString(); 
     }
 
      public string determineType(string type)
