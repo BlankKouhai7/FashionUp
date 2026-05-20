@@ -84,7 +84,7 @@ public class randomizeFeatureChapter2 : MonoBehaviour
             {
                 ImageBasedField.SetActive(true);
                 ImageBasedQuestion.text = quizQuestions.QuizQuestions[progressTrackerChapter2.currentIndex].prompt;
-                imagePlaceholder.sprite = Resources.Load<Sprite>(quizQuestions.QuizQuestions[progressTrackerChapter2.currentIndex].image);
+                imagePlaceholder.sprite = Resources.Load<Sprite>("level2Pictures/" +quizQuestions.QuizQuestions[progressTrackerChapter2.currentIndex].image);
             }
             MCQField.SetActive(true);
              //Add correct value in list

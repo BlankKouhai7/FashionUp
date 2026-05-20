@@ -12,7 +12,8 @@
             "type": "Image-based",
             "prompt": "This type of yarn is made by twisting yarns together to improve strength​​",
             "correctAnswer": "Ply yarn​",
-            "otherOptions":["Staple yarn​", "Filament yarn​", "Textured yarn​"]
+            "otherOptions":["Staple yarn​", "Filament yarn​", "Textured yarn​"],
+            "image":"c2q2"
         },
         {
             "type": "Multiple Choice",
