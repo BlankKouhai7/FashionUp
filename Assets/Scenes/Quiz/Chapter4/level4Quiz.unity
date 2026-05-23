@@ -567,8 +567,8 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: progressTracker, Assembly-CSharp
+      - m_Target: {fileID: 489103831}
+        m_TargetAssemblyTypeName: progressTrackerChapter4, Runtime
         m_MethodName: redoQuiz
         m_Mode: 1
         m_Arguments:
@@ -3047,8 +3047,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -3.7191, y: 6.5999}
-  m_SizeDelta: {x: 373.1556, y: 72.9314}
+  m_AnchoredPosition: {x: -5.583705, y: 6.5999}
+  m_SizeDelta: {x: 354.5096, y: 72.9314}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1294088385
 GameObject:
@@ -4211,7 +4211,7 @@ MonoBehaviour:
   m_fontColor32:
     serializedVersion: 2
     rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
