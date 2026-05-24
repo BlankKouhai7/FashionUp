@@ -6,9 +6,10 @@ using TMPro;
 using UnityEngine.TestTools;
 using System.Reflection;
 
-public class CheckAnswerTests
+[Category("Level 5 Standard Quiz Tests")]
+public class CheckAnswerLevel5Tests
 {
-    private checkAnswer mockCheckAnswer;
+    private checkAnswerChapter5 mockCheckAnswer;
     private progressTracker progressTracker;
     private GameObject checkAnswerGO;
     private GameObject submitAnswerGO;
@@ -42,7 +43,7 @@ public class CheckAnswerTests
     public void Setup()
     {
         checkAnswerGO = new GameObject("checkAnswer");
-        mockCheckAnswer = checkAnswerGO.AddComponent<checkAnswer>();
+        mockCheckAnswer = checkAnswerGO.AddComponent<checkAnswerChapter5>();
 
         // mock GameObjects passed into checkAnswer's serialized fields + some child game objs
         submitAnswerGO = new GameObject("Submit");
@@ -93,7 +94,8 @@ public class CheckAnswerTests
         mockCheckAnswer.trueButton = trueButtonGO.AddComponent<Button>();
 
         trueButtonTextGO = new GameObject("trueText");
-        trueButtonTextGO.AddComponent<TextMeshProUGUI>();
+        var trueText = trueButtonTextGO.AddComponent<TextMeshProUGUI>();
+        trueText.text = "True";
         trueButtonTextGO.transform.SetParent(trueButtonGO.transform); 
 
         falseButtonGO = new GameObject("False");
@@ -101,13 +103,14 @@ public class CheckAnswerTests
         mockCheckAnswer.falseButton = falseButtonGO.AddComponent<Button>();
 
         falseButtonTextGO = new GameObject("falseText");
-        falseButtonTextGO.AddComponent<TextMeshProUGUI>();
+        var falseText = falseButtonTextGO.AddComponent<TextMeshProUGUI>();
+        falseText.text = "False";
         falseButtonTextGO.transform.SetParent(falseButtonGO.transform); 
 
         // initialise static variables
-        checkAnswer.selectedButton = null;
-        checkAnswer.questionIndex = 0;
-        checkAnswer.userAnswer = "";
+        checkAnswerChapter5.selectedButton = null;
+        checkAnswerChapter5.questionIndex = 0;
+        checkAnswerChapter5.userAnswer = "";
 
         // initialise sprites
         correctButtonSprite = Resources.Load<Sprite>("correctButton");
@@ -137,10 +140,10 @@ public class CheckAnswerTests
         GameObject.DestroyImmediate(falseButtonTextGO);
 
         // reset affected static variables
-        checkAnswer.selectedButton = null;
-        checkAnswer.questionIndex = 0;
-        checkAnswer.userAnswer = "";
-        progressTracker.currentScore = 0;
+        checkAnswerChapter5.selectedButton = null;
+        checkAnswerChapter5.questionIndex = 0;
+        checkAnswerChapter5.userAnswer = "";
+        progressTrackerChapter5.currentScore = 0;
     }
 
     [Test]
@@ -150,8 +153,8 @@ public class CheckAnswerTests
         string testQuestionData = "{\"QuizQuestions\": [{ \"type\": \"Multiple Choice\", \"prompt\": \"Test Question​\", \"correctAnswer\": \"Option 2\", \"otherOptions\": [\"Option 1​\", \"Option 2\", \"Option 3\"]}]}";
         mockCheckAnswer.textJSON = new TextAsset(testQuestionData);
 
-        checkAnswer.userAnswer = "";
-        checkAnswer.selectedButton = option1GO.GetComponent<Button>();
+        checkAnswerChapter5.userAnswer = "";
+        checkAnswerChapter5.selectedButton = option1GO.GetComponent<Button>();
 
         // Act
         mockCheckAnswer.checkAnswers();
@@ -169,14 +172,14 @@ public class CheckAnswerTests
         mockCheckAnswer.textJSON = new TextAsset(testQuestionData);
 
         // Correct answer
-        checkAnswer.userAnswer = "Option 2";
-        checkAnswer.selectedButton = mockCheckAnswer.option2; 
+        checkAnswerChapter5.userAnswer = "Option 2";
+        checkAnswerChapter5.selectedButton = mockCheckAnswer.option2; 
 
         // Act
         mockCheckAnswer.checkAnswers();
 
         // Assert
-        Assert.AreEqual(correctButtonSprite, checkAnswer.selectedButton.image.sprite);
+        Assert.AreEqual(correctButtonSprite, checkAnswerChapter5.selectedButton.image.sprite);
 
     }
 
@@ -191,8 +194,8 @@ public class CheckAnswerTests
         mockCheckAnswer.textJSON = new TextAsset(testQuestionData);
 
         // Correct answer
-        checkAnswer.userAnswer = "Option 2";
-        checkAnswer.selectedButton = mockCheckAnswer.option2; 
+        checkAnswerChapter5.userAnswer = "Option 2";
+        checkAnswerChapter5.selectedButton = mockCheckAnswer.option2; 
 
         // Act
         mockCheckAnswer.checkAnswers();
@@ -214,8 +217,8 @@ public class CheckAnswerTests
         mockCheckAnswer.textJSON = new TextAsset(testQuestionData);
 
         // Correct answer
-        checkAnswer.userAnswer = "Option 2";
-        checkAnswer.selectedButton = mockCheckAnswer.option2; 
+        checkAnswerChapter5.userAnswer = "Option 2";
+        checkAnswerChapter5.selectedButton = mockCheckAnswer.option2; 
 
         // Act
         mockCheckAnswer.checkAnswers();
@@ -235,8 +238,8 @@ public class CheckAnswerTests
 
         mockCheckAnswer.textJSON = new TextAsset(testQuestionData);
 
-        checkAnswer.userAnswer = "False";
-        checkAnswer.selectedButton = mockCheckAnswer.falseButton; 
+        checkAnswerChapter5.userAnswer = "False";
+        checkAnswerChapter5.selectedButton = mockCheckAnswer.falseButton; 
 
         // Act
         mockCheckAnswer.checkAnswers();
@@ -262,14 +265,14 @@ public class CheckAnswerTests
         option3TextGO.GetComponent<TextMeshProUGUI>().text = "Option 3";
         option4TextGO.GetComponent<TextMeshProUGUI>().text = "Option 4";
 
-        checkAnswer.userAnswer = "Option 1";
-        checkAnswer.selectedButton = mockCheckAnswer.option1; 
+        checkAnswerChapter5.userAnswer = "Option 1";
+        checkAnswerChapter5.selectedButton = mockCheckAnswer.option1; 
 
         // Act
         mockCheckAnswer.checkAnswers();
 
         // Assert
-        Assert.AreEqual(wrongButtonSprite, checkAnswer.selectedButton.image.sprite);
+        Assert.AreEqual(wrongButtonSprite, checkAnswerChapter5.selectedButton.image.sprite);
         Assert.AreEqual(correctButtonSprite, mockCheckAnswer.option2.image.sprite);
     }
 
@@ -289,14 +292,14 @@ public class CheckAnswerTests
         option3TextGO.GetComponent<TextMeshProUGUI>().text = "Option 3";
         option4TextGO.GetComponent<TextMeshProUGUI>().text = "Option 4";
 
-        checkAnswer.userAnswer = "Option 1";
-        checkAnswer.selectedButton = mockCheckAnswer.option1; 
+        checkAnswerChapter5.userAnswer = "Option 1";
+        checkAnswerChapter5.selectedButton = mockCheckAnswer.option1; 
 
         // Act
         mockCheckAnswer.checkAnswers();
 
         // Assert
-        Assert.AreEqual(wrongButtonSprite, checkAnswer.selectedButton.image.sprite);
+        Assert.AreEqual(wrongButtonSprite, checkAnswerChapter5.selectedButton.image.sprite);
         Assert.AreEqual(correctButtonSprite, mockCheckAnswer.option2.image.sprite);
     }
 
@@ -309,14 +312,14 @@ public class CheckAnswerTests
         mockCheckAnswer.textJSON = new TextAsset(testQuestionData);
 
         // Correct answer
-        checkAnswer.userAnswer = "Option 2";
-        checkAnswer.selectedButton = mockCheckAnswer.option2; 
+        checkAnswerChapter5.userAnswer = "Option 2";
+        checkAnswerChapter5.selectedButton = mockCheckAnswer.option2; 
 
         // Act
         mockCheckAnswer.checkAnswers();
 
         // Assert
-        Assert.AreEqual(1, progressTracker.currentScore);
+        Assert.AreEqual(1, progressTrackerChapter5.currentScore);
     }
 
 }

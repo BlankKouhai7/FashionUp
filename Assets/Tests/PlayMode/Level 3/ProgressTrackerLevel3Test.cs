@@ -4,6 +4,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.TestTools;
 
+[Category("Level 3 Standard Quiz Tests")]
 public class ProgressTrackerLevel3Test
 {
     private progressTrackerLevel3 mockProgressTrackerLevel3;

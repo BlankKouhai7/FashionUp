@@ -5,6 +5,7 @@ using UnityEngine.TestTools;
 using TMPro;
 using System.Collections;
 
+[Category("Level 3 Standard Quiz Tests")]
 public class Level3ManagerTest
 {
     private Level3Manager mockLevel3Manager;

@@ -8,10 +8,11 @@ using UnityEngine.TestTools;
 using System.Reflection;
 using System.Linq;
 
-public class ResultsTests
+[Category("Level 2 Standard Quiz Tests")]
+public class ResultsLevel2Tests
 {
     
-    private results mockResults;
+    private resultsChapter2 mockResults;
     
     private GameObject resultsGO;
 
@@ -49,7 +50,7 @@ public class ResultsTests
         }
 
         resultsGO = new GameObject("results");
-        mockResults = resultsGO.AddComponent<results>();
+        mockResults = resultsGO.AddComponent<resultsChapter2>();
 
         // mock gameobjs passed into results serialized fields
         scoreGO = new GameObject("score");
@@ -67,7 +68,7 @@ public class ResultsTests
         restartLevelGO = new GameObject("restartLevel");
         mockResults.restartLevel = restartLevelGO.AddComponent<Button>();
 
-        progressTracker.currentScore = 0;
+        progressTrackerChapter2.currentScore = 0;
         
         diamondSprite = Resources.Load<Sprite>("Medals/Diamond");
         goldSprite = Resources.Load<Sprite>("Medals/Gold");
@@ -91,7 +92,7 @@ public class ResultsTests
         GameObject.DestroyImmediate(restartLevelGO);
 
         // reset progressTracker static vars
-        progressTracker.currentScore = 0;
+        progressTrackerChapter2.currentScore = 0;
 
     }
 
@@ -141,7 +142,7 @@ public class ResultsTests
             SetUp();
         }
 
-        progressTracker.currentScore = 10;
+        progressTrackerChapter2.currentScore = 10;
 
         // Act
         mockResults.gameObject.SetActive(true);
@@ -165,7 +166,7 @@ public class ResultsTests
             SetUp();
         }
 
-        progressTracker.currentScore = 9;
+        progressTrackerChapter2.currentScore = 9;
 
         // Act
         mockResults.gameObject.SetActive(true);
@@ -189,7 +190,7 @@ public class ResultsTests
             SetUp();
         }
 
-        progressTracker.currentScore = 7;
+        progressTrackerChapter2.currentScore = 7;
 
         // Act
         mockResults.gameObject.SetActive(true);
@@ -212,7 +213,7 @@ public class ResultsTests
             SetUp();
         }
 
-        progressTracker.currentScore = 5;
+        progressTrackerChapter2.currentScore = 5;
 
         // Act
         mockResults.gameObject.SetActive(true);
@@ -235,7 +236,7 @@ public class ResultsTests
             SetUp();
         }
 
-        progressTracker.currentScore = 4;
+        progressTrackerChapter2.currentScore = 4;
 
         // Act
         mockResults.gameObject.SetActive(true);
