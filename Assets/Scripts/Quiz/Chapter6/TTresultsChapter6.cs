@@ -1,71 +1,56 @@
-using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class TTresultsChapter6 : MonoBehaviour
+public class TTresultsLevel6 : MonoBehaviour
 {
+ // Start is called once before the first execution of Update after the MonoBehaviour is created
     // initializing fields for displaying the results 
-    public TextMeshProUGUI score;
+    public TextMeshProUGUI timeTaken;
     public TextMeshProUGUI feedback;
-    public Image medalFromScore;
-    public TextMeshProUGUI highScore;
-    private String summaryText;
 
-    // Time Trial timer text
-    public TextMeshProUGUI timerScore;
+    public TextMeshProUGUI fastestTime;
+    public Image medalFromScore;
+    //public TextMeshProUGUI highScore;
+    //private String summaryText;
+    //private timerTT stopwatch;
+
 
     public Button restartLevel; 
-
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        // stop timer
-        timerTT.isRunning = false;
+        updateTime();
+        fastestTime.text = "Your fastest time is: " + GetFormattedTime(PlayerPrefs.GetFloat("Level6BestTime"));
 
-        updateScore();
-
-        // Original score text
-        score.text = "You Scored: " + progressTrackerChapter6.currentScore.ToString();
-
-        // Time Trial final time
-        int minutes = Mathf.FloorToInt(timerTT.currentTime / 60);
-        int seconds = Mathf.FloorToInt(timerTT.currentTime % 60);
-
-        if(timerScore != null)
+        if(timerTT.currentTime <= 15f)
         {
-            timerScore.text = "Final Time: " + minutes.ToString("00") + ":" + seconds.ToString("00");
-        }
-
-        highScore.text = "Your best score is: " + PlayerPrefs.GetInt("Level6BestScore"); 
-
-        if(progressTrackerChapter6.currentScore == 10)
-        {
-           medalFromScore.sprite = Resources.Load<Sprite>("Diamond");  
+           medalFromScore.sprite = Resources.Load<Sprite>("Medals/Diamond");  
            //feedback.text = 
         }
-        else if(progressTrackerChapter6.currentScore >= 9)
+        else if(timerTT.currentTime <= 20f)
         {
-            medalFromScore.sprite = Resources.Load<Sprite>("Gold");
+            medalFromScore.sprite = Resources.Load<Sprite>("Medals/Gold");
         }
-        else if(progressTrackerChapter6.currentScore >= 7)
+        else if(timerTT.currentTime <= 25f)
         {
-            medalFromScore.sprite = Resources.Load<Sprite>("Silver");
+            medalFromScore.sprite = Resources.Load<Sprite>("Medals/Silver");
         }
-        else if(progressTrackerChapter6.currentScore >= 5)
+        else if(timerTT.currentTime <= 30f)
         {
-            medalFromScore.sprite = Resources.Load<Sprite>("Bronze");
+            medalFromScore.sprite = Resources.Load<Sprite>("Medals/Bronze");
         }
         else
         {
-            medalFromScore.sprite = Resources.Load<Sprite>("Rust");
+            medalFromScore.sprite = Resources.Load<Sprite>("Medals/Rust");
 
         }
 
-        feedback.text = addFeedback(progressTrackerChapter6.currentScore);
+        feedback.text = getTimeFeedback(timerTT.currentTime);
+        timeTaken.text = "Your time is: " + GetFormattedTime(timerTT.currentTime);
 
-        // Add score to level 6 standard quiz history
-        HistoryManager.SaveNewEntry("Level6ScoreHistory", progressTrackerChapter6.currentScore);
+        // Add time to level 6 time trial history
+        HistoryManager.SaveNewEntry("Level6TimeHistory", timerTT.currentTime);
+        
     }
 
     // Update is called once per frame
@@ -74,26 +59,43 @@ public class TTresultsChapter6 : MonoBehaviour
         
     }
 
-    public string addFeedback(int score)
+    public string getTimeFeedback(float time)
     {
-        string feedbackSummary = score switch
-        {
-            
-            10 => "A perfect score! Your knowledge is obviously crystal clear.", 
-            >= 9 => "Well done! Your chemistry prowess is gold standard.", 
-            >= 7 => "Great work with sterling effort!", 
-            >= 5 => "Nice try! You joined tin and copper.",
-            _ => "Good Effort! But your chemistry is a little rusty."
-        };
-
-        return feedbackSummary;
+        if (time <= 15f) return "Blazing fast! A diamond-worthy performance!";
+        else if (time <= 20f) return "Great job! Gold level chemistry ninja!";
+        else if (time <= 25f) return "Solid speed, silver for your skill.";
+        else if (time <= 30f) return "Just in time! Bronze medal earned!";
+        else return "You're persistent! Rust but respect.";
     }
 
-    public void updateScore()
+
+    public string GetFormattedTime(float time)
     {
-        if (progressTrackerChapter6.currentScore >= PlayerPrefs.GetInt("Level6BestScore"))
+        int minutes = Mathf.FloorToInt(time / 60);
+        int seconds = Mathf.FloorToInt(time % 60);
+        return $"{minutes:00}:{seconds:00}";
+    }
+
+    public static string FormatTime(float time)
+    {
+        int minutes = Mathf.FloorToInt(time / 60);
+        int seconds = Mathf.FloorToInt(time % 60);
+        return $"{minutes:00}:{seconds:00}";
+    }
+
+    public void updateTime()
+    {
+        if (!PlayerPrefs.HasKey("Level6BestTime"))
         {
-            PlayerPrefs.SetInt("Level6BestScore", progressTrackerChapter6.currentScore);
+            PlayerPrefs.SetFloat("Level6BestTime", timerTT.currentTime);
         }
+        else
+        {
+            if (timerTT.currentTime < PlayerPrefs.GetFloat("Level6BestTime"))
+            {
+                PlayerPrefs.SetFloat("Level6BestTime", timerTT.currentTime);
+            } 
+        }
+        
     }
 }

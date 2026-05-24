@@ -52,6 +52,7 @@ public class TTProgressTrackerChapter6 : MonoBehaviour
         {
             quizPage.SetActive(false);
             resultsPage.SetActive(true);
+            timerTT.isRunning = false;
         }
         else
         {
@@ -65,6 +66,7 @@ public class TTProgressTrackerChapter6 : MonoBehaviour
         currentScore = 0;
         progress = 1;
         currentIndex= 0;
+        timerTT.currentTime = 0f;
 
         // reset TT logic
         TTcheckAnswerChapter6.answeredCorrectly = false;

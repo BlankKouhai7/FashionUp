@@ -69,6 +69,7 @@ public class TTProgressTrackerLevel6Tests
     {
         // Arrange
         TTProgressTrackerChapter6.progress = 11;
+        TTcheckAnswerChapter6.answeredCorrectly = true;
 
         // Act 
         mockProgressTracker.nextQuestion();

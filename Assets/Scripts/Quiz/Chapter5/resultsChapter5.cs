@@ -24,24 +24,24 @@ public class resultsChapter5 : MonoBehaviour
         
         if(progressTrackerChapter5.currentScore == 10)
         {
-           medalFromScore.sprite = Resources.Load<Sprite>("Diamond");  
+           medalFromScore.sprite = Resources.Load<Sprite>("Medals/Diamond");  
            //feedback.text = 
         }
         else if(progressTrackerChapter5.currentScore >= 9)
         {
-            medalFromScore.sprite = Resources.Load<Sprite>("Gold");
+            medalFromScore.sprite = Resources.Load<Sprite>("Medals/Gold");
         }
         else if(progressTrackerChapter5.currentScore >= 7)
         {
-            medalFromScore.sprite = Resources.Load<Sprite>("Silver");
+            medalFromScore.sprite = Resources.Load<Sprite>("Medals/Silver");
         }
         else if(progressTrackerChapter5.currentScore >= 5)
         {
-            medalFromScore.sprite = Resources.Load<Sprite>("Bronze");
+            medalFromScore.sprite = Resources.Load<Sprite>("Medals/Bronze");
         }
         else
         {
-            medalFromScore.sprite = Resources.Load<Sprite>("Rust");
+            medalFromScore.sprite = Resources.Load<Sprite>("Medals/Rust");
 
         }
 

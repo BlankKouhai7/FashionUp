@@ -118,15 +118,26 @@ public class ProgressTrackerLevel4Tests
     }
 
 
-    [Test]
-    public void redoQuiz_DisplaysQuizPage_AndHidesResultsPage()
+    [UnityTest]
+    public IEnumerator Start_DisplaysQuizPage_AndHidesResultsPage()
     {
         // Arrange
         mockProgressTracker.resultsPage.SetActive(true);
         mockProgressTracker.quizPage.SetActive(false);
 
+        // its possible the game objs are still destroyed when this test runs
+        // since it is a coroutine, resulting in error. If game objs are still
+        // destroyed, rerun setup 
+        if (mockProgressTracker == null)
+        {
+            SetUp();
+        }
+
         // Act
-        mockProgressTracker.redoQuiz();
+        mockProgressTracker.gameObject.SetActive(true);
+
+        // waits for one frame to allow Start() to run
+        yield return null;
 
         // Assert
         Assert.True(mockProgressTracker.quizPage.activeSelf);

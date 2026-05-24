@@ -87,15 +87,19 @@ public class TTQuestionManagerLevel6Tests
         mockQuestionManager.ToFQuestion = ToFQuestionGO.AddComponent<TextMeshProUGUI>();
 
         option1GO = new GameObject("Option1");
+        option1GO.AddComponent<Image>();
         mockQuestionManager.option1 = option1GO.AddComponent<Button>();
 
         option2GO = new GameObject("Option2");
+        option2GO.AddComponent<Image>();
         mockQuestionManager.option2 = option2GO.AddComponent<Button>();
 
         option3GO = new GameObject("Option3");
+        option3GO.AddComponent<Image>();
         mockQuestionManager.option3 = option3GO.AddComponent<Button>();
 
         option4GO = new GameObject("Option4");
+        option4GO.AddComponent<Image>();
         mockQuestionManager.option4 = option4GO.AddComponent<Button>();
 
         mockQuestionManager.MCQField = new GameObject("MCQField");

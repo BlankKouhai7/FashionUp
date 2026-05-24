@@ -87,15 +87,19 @@ public class TTQuestionManagerLevel4Tests
         mockQuestionManager.ToFQuestion = ToFQuestionGO.AddComponent<TextMeshProUGUI>();
 
         option1GO = new GameObject("Option1");
+        option1GO.AddComponent<Image>();
         mockQuestionManager.option1 = option1GO.AddComponent<Button>();
 
         option2GO = new GameObject("Option2");
+        option2GO.AddComponent<Image>();
         mockQuestionManager.option2 = option2GO.AddComponent<Button>();
 
         option3GO = new GameObject("Option3");
+        option3GO.AddComponent<Image>();
         mockQuestionManager.option3 = option3GO.AddComponent<Button>();
 
         option4GO = new GameObject("Option4");
+        option4GO.AddComponent<Image>();
         mockQuestionManager.option4 = option4GO.AddComponent<Button>();
 
         mockQuestionManager.MCQField = new GameObject("MCQField");
@@ -201,7 +205,7 @@ public class TTQuestionManagerLevel4Tests
             SetUp();
         }
 
-        string testQuestionData = "{\"QuizQuestions\": [{ \"type\": \"Image-based\", \"prompt\": \"Test Image Question​\", \"correctAnswer\": \"Option 2\", \"otherOptions\": [\"Option 1​\", \"Option 3\", \"Option 4\"], \"image\": \"level4Pictures/l4p1\"}]}";
+        string testQuestionData = "{\"QuizQuestions\": [{ \"type\": \"2OptionsImage\", \"prompt\": \"Test Image Question​\", \"correctAnswer\": \"Option 2\", \"otherOptions\": [\"Option 1​\"], \"image\": \"level4Pictures/l4p1\"}]}";
         mockQuestionManager.textJSON = new TextAsset(testQuestionData);
 
         testSprite = Resources.Load<Sprite>("level4Pictures/l4p1");
@@ -222,20 +226,15 @@ public class TTQuestionManagerLevel4Tests
         // checks amongst the randomised options that all of the possible options managed to be displayed
         options.Add(mockQuestionManager.q1.text);
         options.Add(mockQuestionManager.q2.text);
-        options.Add(mockQuestionManager.q3.text);
-        options.Add(mockQuestionManager.q4.text);
 
         // had to check if it contained "Option x" as a substring instead of just using options.Contains("Option x")
         // because it was failing even though they contained the exact texts  
         Assert.True(options.Any(o => o.Contains("Option 1")));
         Assert.True(options.Any(o => o.Contains("Option 2")));
-        Assert.True(options.Any(o => o.Contains("Option 3")));
-        Assert.True(options.Any(o => o.Contains("Option 4")));
 
         // tests whether question prompt is displayed  
         // could not use AreEquals because for some reason it failed even though the prompt/ImageBasedQuestion text was "Test Image Question" 
         Assert.True(mockQuestionManager.ImageBasedQuestion.text.Contains("Test Image Question"));
-        Assert.True(mockQuestionManager.prompt.text.Contains("Test Image Question"));
 
     }
 

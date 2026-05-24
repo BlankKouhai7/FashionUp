@@ -158,7 +158,7 @@ public class TTCheckAnswerLevel4Tests
         mockCheckAnswer.checkAnswers();
 
         // Assert
-        LogAssert.Expect(LogType.Log, "No Answer is Displayed");
+        LogAssert.Expect(LogType.Log, "No Answer is Selected");
     }
 
 

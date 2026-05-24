@@ -160,7 +160,7 @@ public class CheckAnswerLevel4Tests
         mockCheckAnswer.checkAnswers();
 
         // Assert
-        LogAssert.Expect(LogType.Log, "No Answer is Displayed");
+        LogAssert.Expect(LogType.Log, "No Answer is Selected");
     }
 
 
@@ -319,7 +319,7 @@ public class CheckAnswerLevel4Tests
         mockCheckAnswer.checkAnswers();
 
         // Assert
-        Assert.AreEqual(1, progressTrackerChapter2.currentScore);
+        Assert.AreEqual(1, progressTrackerChapter4.currentScore);
     }
 
 }
