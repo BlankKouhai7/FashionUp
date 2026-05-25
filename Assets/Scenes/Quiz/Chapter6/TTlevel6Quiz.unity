@@ -2486,6 +2486,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4419882682144275482, guid: 527d5f9b51dce4436bfc42a2abd6f29c, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 6394771140892814663, guid: 6b95a8b9248b03a43b80ade2e254c508, type: 3}
     - target: {fileID: 6126808525956794310, guid: 527d5f9b51dce4436bfc42a2abd6f29c, type: 3}
       propertyPath: m_Name
       value: Background
@@ -3471,7 +3475,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -18, y: 37}
+  m_AnchoredPosition: {x: -3.6, y: -27.6}
   m_SizeDelta: {x: 385.2219, y: 338.32}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1473145157
@@ -4502,7 +4506,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.53429145}
-  m_AnchoredPosition: {x: -205.5, y: -23.88}
+  m_AnchoredPosition: {x: -205, y: -46.28}
   m_SizeDelta: {x: 482.12, y: 428.96}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1943603498
