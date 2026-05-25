@@ -64,7 +64,7 @@ public class TTResultsLevel1 : MonoBehaviour
         
     }
 
-    private string getTimeFeedback(float time)
+    public string getTimeFeedback(float time)
     {
         if (time <= 15f) return "Blazing fast! A diamond-worthy performance!";
         else if (time <= 20f) return "Great job! Gold level chemistry ninja!";
