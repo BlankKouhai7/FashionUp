@@ -39,7 +39,7 @@ EditorBuildSettings:
     path: Assets/Scenes/FibrestoFabrics.unity
     guid: f6241224ef09abd41a6bc86a46c6f41d
   - enabled: 1
-    path: Assets/Scenes/Quiz/Chapter3/level3Quiz.unity
+    path: Assets/Scenes/Quiz/Chapter3/Level3Quiz.unity
     guid: 2b1be5af0e5a8497daa7ddb99a1c62ec
   - enabled: 1
     path: Assets/Scenes/Quiz/Chapter4/level4Quiz.unity
