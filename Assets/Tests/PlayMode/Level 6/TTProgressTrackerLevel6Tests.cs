@@ -8,9 +8,10 @@ using UnityEngine.TestTools;
 using System.Reflection;
 using System.Linq;
 
-public class ProgressTrackerTests
+[Category("Level 6 Time Trial Tests")]
+public class TTProgressTrackerLevel6Tests
 {
-    private progressTracker mockProgressTracker;
+    private TTProgressTrackerChapter6 mockProgressTracker;
 
     private GameObject progressTrackerGO;
 
@@ -29,7 +30,7 @@ public class ProgressTrackerTests
         }
 
         progressTrackerGO = new GameObject("progressTracker");
-        mockProgressTracker = progressTrackerGO.AddComponent<progressTracker>();
+        mockProgressTracker = progressTrackerGO.AddComponent<TTProgressTrackerChapter6>();
 
         // mock gameobjs passed into progressTracker serialized fields
         progressStatusGO = new GameObject("progressStatus");
@@ -38,15 +39,12 @@ public class ProgressTrackerTests
         mockProgressTracker.quizPage = new GameObject("quizPage");
         mockProgressTracker.resultsPage = new GameObject("resultsPage");
 
-        checkAnswer.userAnswer = "";
-
         mockProgressTracker.gameObject.SetActive(false);
 
         // reset progressTracker static vars
-        progressTracker.progress = 1;
-        progressTracker.currentScore = 0;
-        progressTracker.currentIndex = 0;
-        checkAnswer.userAnswer = "";
+        TTProgressTrackerChapter6.progress = 1;
+        TTProgressTrackerChapter6.currentIndex = 0;
+        TTcheckAnswerChapter6.userAnswer = "";
     }
 
     // runs at the end, after all tests have run
@@ -59,34 +57,19 @@ public class ProgressTrackerTests
         GameObject.DestroyImmediate(mockProgressTracker.resultsPage);
 
         // reset progressTracker static vars
-        progressTracker.progress = 1;
-        progressTracker.currentScore = 0;
-        progressTracker.currentIndex = 0;
-        checkAnswer.userAnswer = "";
+        TTProgressTrackerChapter6.progress = 1;
+        TTProgressTrackerChapter6.currentIndex = 0;
+        TTcheckAnswerChapter6.userAnswer = "";
 
     }
 
 
     [Test]
-    public void nextQuestion_IncrementsQuestion_WhileProgressLessThan10()
-    {
-        // Arrange - no need to arrange data, as this tests the modification of 
-        // initial values of progressTracker static vars after calling nextQuestion() 
-
-        // Act 
-        mockProgressTracker.nextQuestion();
-
-        // Assert 
-        Assert.AreEqual(2, progressTracker.progress);
-        Assert.AreEqual(1, progressTracker.currentIndex);
-
-    }
-
-    [Test]
-    public void nextQuestion_DisplaysResultsPage_WhenProgressIs10()
+    public void nextQuestion_DisplaysResultsPage_AndStopsTimer_WhenProgressIs10()
     {
         // Arrange
-        progressTracker.progress = 10;
+        TTProgressTrackerChapter6.progress = 11;
+        TTcheckAnswerChapter6.answeredCorrectly = true;
 
         // Act 
         mockProgressTracker.nextQuestion();
@@ -94,25 +77,27 @@ public class ProgressTrackerTests
         // Assert 
         Assert.True(mockProgressTracker.resultsPage.activeSelf);
         Assert.False(mockProgressTracker.quizPage.activeSelf);
+        Assert.False(timerTT.isRunning);
         
     }
 
 
     [Test]
-    public void redoQuiz_ResetsProgress()
+    public void redoQuiz_ResetsProgressAndTimer()
     {
         // Arrange
-        progressTracker.progress = 10;
-        progressTracker.currentIndex = 9;
-        progressTracker.currentScore = 5;
+        TTProgressTrackerChapter6.progress = 10;
+        TTProgressTrackerChapter6.currentIndex = 9;
+
+        timerTT.currentTime = 10f;
 
         // Act
         mockProgressTracker.redoQuiz();
 
         // Assert
-        Assert.AreEqual(1, progressTracker.progress);
-        Assert.AreEqual(0, progressTracker.currentIndex);
-        Assert.AreEqual(0, progressTracker.currentScore);
+        Assert.AreEqual(1, TTProgressTrackerChapter6.progress);
+        Assert.AreEqual(0, TTProgressTrackerChapter6.currentIndex);
+        Assert.AreEqual(0f, timerTT.currentTime);
 
     }
 
@@ -134,10 +119,10 @@ public class ProgressTrackerTests
     }
 
     [UnityTest]
-    public IEnumerator Start_UpdatesProgressTextAndUserAnswer_AfterCallingNextQuestion()
+    public IEnumerator Start_DisplaysCorrectProgressTextAndResetsUserAnswer_AfterCallingNextQuestion()
     {
         // Arrange
-        checkAnswer.userAnswer = "A selected answer";
+        TTcheckAnswerChapter6.userAnswer = "A selected answer";
 
         // its possible the game objs are still destroyed when this test runs
         // since it is a coroutine, resulting in error. If game objs are still
@@ -155,11 +140,11 @@ public class ProgressTrackerTests
 
         // Assert
 
-        // checkAnswer.userAnswer = "";
-        Assert.AreEqual("", checkAnswer.userAnswer);
+        // TTcheckAnswer.userAnswer = "";
+        Assert.AreEqual("", TTcheckAnswerChapter6.userAnswer);
 
         // progressStatus.text = "Question: " + progress.ToString() + "/10";  
-        Assert.AreEqual("Question: 2/10", mockProgressTracker.progressStatus.text);
+        Assert.AreEqual("Question: 1/10", mockProgressTracker.progressStatus.text);
 
     }
 
@@ -183,8 +168,8 @@ public class ProgressTrackerTests
 
         // Assert
 
-        // checkAnswer.userAnswer = "";
-        Assert.AreEqual("", checkAnswer.userAnswer);
+        // TTcheckAnswer.userAnswer = "";
+        Assert.AreEqual("", TTcheckAnswerChapter6.userAnswer);
 
         // progressStatus.text = "Question: " + progress.ToString() + "/10";  
         Assert.AreEqual("Question: 1/10", mockProgressTracker.progressStatus.text);

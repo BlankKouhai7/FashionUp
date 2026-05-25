@@ -41,7 +41,7 @@ public class TTResultsChapter4 : MonoBehaviour
         HistoryManager.SaveNewEntry("Level4TimeHistory", timerTT.currentTime);
     }
 
-    private string getTimeFeedback(float time)
+    public string getTimeFeedback(float time)
     {
         if (time <= 15f) return "Blazing fast! A diamond-worthy performance!";
         else if (time <= 20f) return "Great job! Gold level chemistry ninja!";

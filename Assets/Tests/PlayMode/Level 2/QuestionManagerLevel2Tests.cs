@@ -9,9 +9,10 @@ using System.Reflection;
 using System.Linq;
 using System.Security.Permissions;
 
-public class QuestionManagerTests
+[Category("Level 2 Standard Quiz Tests")]
+public class QuestionManagerLevel2Tests
 {
-    private randomizeFeature mockQuestionManager;
+    private randomizeFeatureChapter2 mockQuestionManager;
 
     private GameObject questionManagerGO;
 
@@ -62,7 +63,7 @@ public class QuestionManagerTests
         }
 
         questionManagerGO = new GameObject("questionManager");
-        mockQuestionManager = questionManagerGO.AddComponent<randomizeFeature>();
+        mockQuestionManager = questionManagerGO.AddComponent<randomizeFeatureChapter2>();
 
         imageBasedQuestionGO = new GameObject("imageBasedQuestion");
         mockQuestionManager.ImageBasedQuestion = imageBasedQuestionGO.AddComponent<TextMeshProUGUI>();
@@ -113,8 +114,8 @@ public class QuestionManagerTests
         mockQuestionManager.gameObject.SetActive(false);
 
         // reset affected static vars
-        checkAnswer.questionIndex = 0;
-        progressTracker.currentIndex = 0;
+        checkAnswerChapter2.questionIndex = 0;
+        progressTrackerChapter2.currentIndex = 0;
     }
 
 
@@ -136,8 +137,8 @@ public class QuestionManagerTests
         GameObject.DestroyImmediate(imagePlaceholderGO);
 
         // reset affected static vars
-        checkAnswer.questionIndex = 0;
-        progressTracker.currentIndex = 0;
+        checkAnswerChapter2.questionIndex = 0;
+        progressTrackerChapter2.currentIndex = 0;
     }
 
     [UnityTest]
@@ -199,10 +200,10 @@ public class QuestionManagerTests
             SetUp();
         }
 
-        string testQuestionData = "{\"QuizQuestions\": [{ \"type\": \"Image-based\", \"prompt\": \"Test Image Question​\", \"correctAnswer\": \"Option 2\", \"otherOptions\": [\"Option 1​\", \"Option 3\", \"Option 4\"], \"image\": \"cotton\"}]}";
+        string testQuestionData = "{\"QuizQuestions\": [{ \"type\": \"Image-based\", \"prompt\": \"Test Image Question​\", \"correctAnswer\": \"Option 2\", \"otherOptions\": [\"Option 1​\", \"Option 3\", \"Option 4\"], \"image\": \"c2q2\"}]}";
         mockQuestionManager.textJSON = new TextAsset(testQuestionData);
 
-        testSprite = Resources.Load<Sprite>("level1Pictures/cotton");
+        testSprite = Resources.Load<Sprite>("level2Pictures/c2q2");
 
         List<string> options = new List<string>();
 

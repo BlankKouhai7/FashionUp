@@ -5,6 +5,7 @@ using UnityEngine.UI;
 using TMPro;
 using UnityEngine.TestTools;
 
+[Category("Level 3 Standard Quiz Tests")]
 public class ResultsLevel3Tests
 {
     
