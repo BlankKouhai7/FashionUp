@@ -10,7 +10,7 @@
         },
         {
             "type": "2OptionsImage",
-            "prompt": "Identify if this is dyeing or printing:​",
+            "prompt": "If this is dyeing or printing:​",
             "correctAnswer": "Printing",
             "otherOptions": ["Dyeing"],
             "image": "level4Pictures/l4p1"
@@ -41,7 +41,7 @@
         , 
         {
             "type":"2OptionsImage",
-            "prompt": "Identify if this is dyeing or printing:​",
+            "prompt": "If this is dyeing or printing:​",
             "correctAnswer": "Printing",
             "otherOptions":["Dyeing"],
             "image": "level4Pictures/l4p2"
@@ -59,9 +59,10 @@
             "otherOptions": ["Cold Wash","Felting","Combing"]
         },
         {
-            "type":"True or False",
-            "prompt": "Placeholder1​",
-            "correctAnswer": "False"
+           "type":"Multiple Choice",
+            "prompt": "Which step usually happens first in screen printing?​",
+            "correctAnswer": "Design",
+            "otherOptions": ["Drying","Packing","Printing"]
         }
     ]
 }

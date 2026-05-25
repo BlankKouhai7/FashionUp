@@ -23,7 +23,7 @@ public class TTresultsLevel2 : MonoBehaviour
         //highScore.text = "Your best score is: " ; 
         //Debug.Log(stopwatch.GetTime());
         updateTime();
-        fastestTime.text = "Your fastest time is: " + GetFormattedTime(PlayerPrefs.GetFloat("Level1BestTime"));
+        fastestTime.text = "Your fastest time is: " + GetFormattedTime(PlayerPrefs.GetFloat("Level2BestTime"));
 
         if(timerTT.currentTime <= 15f)
         {
@@ -51,8 +51,8 @@ public class TTresultsLevel2 : MonoBehaviour
         feedback.text = getTimeFeedback(timerTT.currentTime);
         timeTaken.text = "Your time is: " + GetFormattedTime(timerTT.currentTime);
 
-        // Add time to level 1 time trial history
-        HistoryManager.SaveNewEntry("Level1TimeHistory", timerTT.currentTime);
+        // Add time to level 2 time trial history
+        HistoryManager.SaveNewEntry("Level2TimeHistory", timerTT.currentTime);
         
     }
 
@@ -62,7 +62,7 @@ public class TTresultsLevel2 : MonoBehaviour
         
     }
 
-    private string getTimeFeedback(float time)
+    public string getTimeFeedback(float time)
     {
         if (time <= 15f) return "Blazing fast! A diamond-worthy performance!";
         else if (time <= 20f) return "Great job! Gold level chemistry ninja!";
@@ -88,15 +88,15 @@ public class TTresultsLevel2 : MonoBehaviour
 
     public void updateTime()
     {
-        if (!PlayerPrefs.HasKey("Level1BestTime"))
+        if (!PlayerPrefs.HasKey("Level2BestTime"))
         {
-            PlayerPrefs.SetFloat("Level1BestTime", timerTT.currentTime);
+            PlayerPrefs.SetFloat("Level2BestTime", timerTT.currentTime);
         }
         else
         {
-            if (timerTT.currentTime < PlayerPrefs.GetFloat("Level1BestTime"))
+            if (timerTT.currentTime < PlayerPrefs.GetFloat("Level2BestTime"))
             {
-                PlayerPrefs.SetFloat("Level1BestTime", timerTT.currentTime);
+                PlayerPrefs.SetFloat("Level2BestTime", timerTT.currentTime);
             } 
         }
         
