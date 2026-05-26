@@ -1,10 +1,13 @@
 fileFormatVersion: 2
-guid: 2a02f7dfb8f15e44ebedcfb1d011d2fe
+guid: 08b4d19e888efbb448a5708c2d74a2a8
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 3244622203517571467
-    second: Diamond_0
+      213: -6533277150573172202
+    second: Platinum_0
+  - first:
+      213: -1514904141932679232
+    second: Platinum_1
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,7 +49,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -126,13 +129,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Diamond_0
+      name: Platinum_0
       rect:
         serializedVersion: 2
-        x: 11
-        y: 37
-        width: 490
-        height: 438
+        x: 3
+        y: 129
+        width: 505
+        height: 230
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -141,8 +144,30 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: b81920f04b6370d20800000000000000
-      internalID: 3244622203517571467
+      spriteID: 61ae8ecdb032555a0800000000000000
+      internalID: -6533277150573172202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Platinum_1
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 109
+        width: 26
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cfa55f85baf9fae0800000000000000
+      internalID: -1514904141932679232
       vertices: []
       indices: 
       edges: []
@@ -151,7 +176,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -161,7 +186,8 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Diamond_0: 3244622203517571467
+      Platinum_0: -6533277150573172202
+      Platinum_1: -1514904141932679232
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

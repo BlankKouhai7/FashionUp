@@ -475,16 +475,16 @@ MonoBehaviour:
     your textile fundamentals.\u200B\n\n<size=42><b><color=#2f6264><align=\"center\">Acknowledgements
     / Credits</align></color></b></size>\n\n<align=\"center\"><color=#2f6264><i><b>Authors,
     Designers, Writers and Concept Creators:</b></i></color>  \nMichelle Spencer 
-    \nMaria Spichkova  \nOliver Jones</align>\n\n<align=\"center\"><color=#2f6264><i><b>Software
-    Engineering Team:</b></i></color>  \nYujie Liao  \nAadil Adheesh Akbar  \nEray
-    Cekic  \nRahal De Silva  \nSung Gyu Lee  \nFinal Semester Capstone Project (Masters
-    of Software Engineering, RMIT University)</align>\n\n<align=\"center\"><color=#2f6264><i><b>Chemistry
-    Content:</b></i></color>  \nMichelle Spencer</align>\n\n<align=\"center\"><color=#2f6264><i><b>Photography:</b></i></color> 
-    \nAadil Adheesh Akbar</align>\n\n<align=\"center\"><color=#2f6264><i><b>Artwork:</b></i></color> 
-    \nYujie Liao</align>\n\n<align=\"center\"><color=#2f6264><i><b>Audio:</b></i></color> 
-    \nMind Bender, www.soundimage.org & Mind Bender Lofi, www.soundimage.org</align>\n\n<align=\"center\">Thanks
-    to the following people for their thoughts, feedback and support on the development
-    of the app: Jack Belcher, Jeff Hughes, Kevin Tran</align>"
+    \nMaria Spichkova \nRashmita Bardalai\nNauman Choudhry\nCarolina Quintero Rodriguez\n</align>\n\n<align=\"center\"><color=#2f6264><i><b>Software
+    Engineering Team:</b></i></color>  \nJonathan Christopher Wenan  \nJulia Feliz
+    Calpito  \nBhavitha Solipuram  \nKrishna Singh  \nHitarth Sanjaybhai Khakhar 
+    \nSoftware Engineering Capstone Project | Semester 1 2026</align>\n\n<align=\"center\"><color=#2f6264><i><b>Fashion
+    & Textiles Content:</b></i></color>  \nRashmita Bardalai\nNauman Choudhry\nCarolina
+    Quintero Rodriguez</align>\n\n<align=\"center\"><color=#2f6264><i><b>Artwork:</b></i></color> 
+    \nRashmita Bardalai</align>\n\n<align=\"center\"><color=#2f6264><i><b>Audio:</b></i></color> 
+    \n\u201CFashion Beauty House Music\u201D by INPLUSMUSIC, under a Royalty-Free
+    Content License via Pixabay, https://pixabay.com/music/upbeat-fashion-beauty-house-music-330821/
+    </align>\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1303,11 +1303,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 2406.224
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 640
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1339,11 +1339,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 886
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 320
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x

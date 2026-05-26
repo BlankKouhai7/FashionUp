@@ -29993,11 +29993,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   rotatingMedals: []
-  diamondMedalSprite: {fileID: 3244622203517571467, guid: 2a02f7dfb8f15e44ebedcfb1d011d2fe, type: 3}
-  goldMedalSprite: {fileID: -3988769855312385993, guid: 8ae05ea39ed08294b9a9e0ecbec35524, type: 3}
-  silverMedalSprite: {fileID: -8584647517806083662, guid: f0d42768caa24ba43bca734c529c03de, type: 3}
-  bronzeMedalSprite: {fileID: 283712890811582696, guid: 9ee65f0bb5fdb42499e0eb4526c899c7, type: 3}
-  rustyMedalSprite: {fileID: -3850219862764381112, guid: 2c73caedee1a1e44c845960f2d05bcd3, type: 3}
+  diamondMedalSprite: {fileID: 21300000, guid: 08b4d19e888efbb448a5708c2d74a2a8, type: 3}
+  goldMedalSprite: {fileID: 21300000, guid: 8ae05ea39ed08294b9a9e0ecbec35524, type: 3}
+  silverMedalSprite: {fileID: 21300000, guid: f0d42768caa24ba43bca734c529c03de, type: 3}
+  bronzeMedalSprite: {fileID: 21300000, guid: 4bf8441cc4d049445bb27072d74cab91, type: 3}
+  rustyMedalSprite: {fileID: 21300000, guid: 208f6010bd6a33d4396ea92109b29394, type: 3}
   rotationSpeed: 0.5
 --- !u!4 &1827139597
 Transform:

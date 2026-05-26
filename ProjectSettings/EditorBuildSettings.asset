@@ -107,10 +107,16 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/level6ModePage.unity
     guid: 027157c38cc07724c8333feb3ba46d3d
+  - enabled: 1
+    path: Assets/Scenes/Quiz/Chapter4/TTLevel4.unity
+    guid: 2e254444b7aefa243af4c8139b1fa9f1
+  - enabled: 1
+    path: Assets/Scenes/Quiz/Chapter6/TTLevel6.unity
+    guid: acb7de12f376ff049ba9501062d54ab0
   - enabled: 0
     path: Assets/Scenes/Old modePage/chapter6ModePage.unity
     guid: 1a663d11fe7f5459b80544194d532e8c
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/InfoPage.unity
     guid: f57b9b7f5f1de7f4197664fee0cb8332
   m_configObjects:
