@@ -33,7 +33,6 @@ public class TTProgressTrackerChapter4 : MonoBehaviour
         {
             if (quizPage != null) quizPage.SetActive(false);
             if (resultsPage != null) resultsPage.SetActive(true);
-            timerTT.isRunning = false;
             return;
         }
 
@@ -44,7 +43,6 @@ public class TTProgressTrackerChapter4 : MonoBehaviour
     {
         progress = 1;
         currentIndex = 0;
-        timerTT.currentTime = 0f;
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
 
