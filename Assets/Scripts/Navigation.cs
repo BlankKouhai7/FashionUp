@@ -143,4 +143,19 @@ public class Navigation : MonoBehaviour
     {
         SceneManager.LoadScene("TTLevel3");
     }
+
+    public void gotoLevel4TT()
+    {
+        SceneManager.LoadScene("TTLevel4");
+    }
+
+    // public void gotoLevel5TT()
+    // {
+    //     SceneManager.LoadScene("TTLevel5");
+    // }
+
+    public void gotoLevel6TT()
+    {
+        SceneManager.LoadScene("TTLevel6");
+    }
 }
