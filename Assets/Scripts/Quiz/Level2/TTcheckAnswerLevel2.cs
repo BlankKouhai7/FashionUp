@@ -76,12 +76,12 @@ public class TTcheckAnswerLevel2 : MonoBehaviour
                     if(userAnswer == falseButton.GetComponentInChildren<TextMeshProUGUI>().text)
                     {
                         falseButton.image.sprite = Resources.Load<Sprite>("wrongButton");
-                        trueButton.image.sprite = Resources.Load<Sprite>("correctButton");
+                        //trueButton.image.sprite = Resources.Load<Sprite>("correctButton");
                     }
                     else
                     {
                         trueButton.image.sprite = Resources.Load<Sprite>("wrongButton");
-                        falseButton.image.sprite = Resources.Load<Sprite>("correctButton");   
+                        //falseButton.image.sprite = Resources.Load<Sprite>("correctButton");   
                     }
                     trueButton.interactable = false;
                     falseButton.interactable = false;
