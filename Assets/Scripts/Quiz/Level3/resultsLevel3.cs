@@ -62,11 +62,11 @@ public class resultsLevel3 : MonoBehaviour
         string feedbackSummary = score switch
         {
             
-            10 => "A perfect score! Your knowledge is obviously crystal clear.", 
-            >= 9 => "Well done! Your chemistry prowess is gold standard.", 
-            >= 7 => "Great work with sterling effort!", 
-            >= 5 => "Nice try! You joined tin and copper.",
-            _ => "Good Effort! But your chemistry is a little rusty."
+            10 => "A perfect score! You have earned the Platinum Grad Hat : your textile knowledge is polished and ready to lead.", 
+            >= 9 => "Well done! You have earned the Gold T-shirt : your understanding of yarns, fabrics and structures is shining.", 
+            >= 7 => "Great work! You have earned the Silver Cap : your textile thinking is taking shape with style.", 
+            >= 5 => "Nice try! You have earned the Bronze Bag : you are carrying a strong foundation in textile knowledge.",
+            _ => "Good effort! You have earned the Yarn icon : keep spinning your textile knowledge into something stronger."
         };
         return feedbackSummary;
     }

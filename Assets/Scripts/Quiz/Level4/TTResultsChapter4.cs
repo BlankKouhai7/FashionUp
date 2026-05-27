@@ -42,11 +42,11 @@ public class TTResultsChapter4 : MonoBehaviour
 
     public string getTimeFeedback(float time)
     {
-        if (time <= 15f) return "Blazing fast! A diamond-worthy performance!";
-        if (time <= 20f) return "Great job! Gold level chemistry ninja!";
-        if (time <= 25f) return "Solid speed, silver for your skill.";
-        if (time <= 30f) return "Just in time! Bronze medal earned!";
-        return "You're persistent! Rust but respect.";
+        if (time <= 15f) return "Blazing fast! The Platinum Grad Hat is yours : sharp, confident and textile-smart.";
+        if (time <= 20f) return "Great job! You have earned the Gold T-shirt : a fast and well-structured performance.";
+        if (time <= 25f) return "Solid speed! You have earned the Silver Cap : your textile skills are coming together.";
+        if (time <= 30f) return "Just in time! You have earned the Bronze Bag : a steady step forward in Fashion Up.";
+        return "You stayed with it! The Yarn icon is yours : every thread of knowledge counts.";
     }
 
     public string GetFormattedTime(float time)

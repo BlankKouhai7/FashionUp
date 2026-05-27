@@ -1,15 +1,15 @@
-using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
-public class TTresultsLevel3 : MonoBehaviour
+public class TTresultsLevel6 : MonoBehaviour
 {
-     // Start is called once before the first execution of Update after the MonoBehaviour is created
+ // Start is called once before the first execution of Update after the MonoBehaviour is created
     // initializing fields for displaying the results 
     public TextMeshProUGUI timeTaken;
     public TextMeshProUGUI feedback;
-    public TextMeshProUGUI fastestTime; 
+
+    public TextMeshProUGUI fastestTime;
     public Image medalFromScore;
     //public TextMeshProUGUI highScore;
     //private String summaryText;
@@ -19,27 +19,23 @@ public class TTresultsLevel3 : MonoBehaviour
     public Button restartLevel; 
     void Start()
     {
-        //score.text = "You Scored: " + progressTracker.currentScore.ToString();
-        //highScore.text = "Your best score is: " ; 
-        //Debug.Log(stopwatch.GetTime());
-
         updateTime();
-        fastestTime.text = "Your fastest time is: " + GetFormattedTime(PlayerPrefs.GetFloat("Level3BestTime"));
+        fastestTime.text = "Your fastest time is: " + GetFormattedTime(PlayerPrefs.GetFloat("Level6BestTime"));
 
-        if(timerTT.currentTime <= 80f)
+        if(timerTT.currentTime <= 15f)
         {
            medalFromScore.sprite = Resources.Load<Sprite>("Medals/Diamond");  
            //feedback.text = 
         }
-        else if(timerTT.currentTime <= 90f)
+        else if(timerTT.currentTime <= 20f)
         {
             medalFromScore.sprite = Resources.Load<Sprite>("Medals/Gold");
         }
-        else if(timerTT.currentTime <= 100f)
+        else if(timerTT.currentTime <= 25f)
         {
             medalFromScore.sprite = Resources.Load<Sprite>("Medals/Silver");
         }
-        else if(timerTT.currentTime <= 110f)
+        else if(timerTT.currentTime <= 30f)
         {
             medalFromScore.sprite = Resources.Load<Sprite>("Medals/Bronze");
         }
@@ -52,8 +48,8 @@ public class TTresultsLevel3 : MonoBehaviour
         feedback.text = getTimeFeedback(timerTT.currentTime);
         timeTaken.text = "Your time is: " + GetFormattedTime(timerTT.currentTime);
 
-        // Add time to level 3 time trial history
-        HistoryManager.SaveNewEntry("Level3TimeHistory", timerTT.currentTime);
+        // Add time to level 6 time trial history
+        HistoryManager.SaveNewEntry("Level6TimeHistory", timerTT.currentTime);
         
     }
 
@@ -63,13 +59,13 @@ public class TTresultsLevel3 : MonoBehaviour
         
     }
 
-    private string getTimeFeedback(float time)
+    public string getTimeFeedback(float time)
     {
-        if (time <= 80f) return "Blazing fast! A diamond-worthy performance!";
-        else if (time <= 90f) return "Great job! Gold level chemistry ninja!";
-        else if (time <= 100f) return "Solid speed, silver for your skill.";
-        else if (time <= 110f) return "Just in time! Bronze medal earned!";
-        else return "You're persistent! Rust but respect.";
+        if (time <= 15f) return "Blazing fast! The Platinum Grad Hat is yours : sharp, confident and textile-smart.";
+        else if (time <= 20f) return "Great job! You have earned the Gold T-shirt : a fast and well-structured performance.";
+        else if (time <= 25f) return "Solid speed! You have earned the Silver Cap : your textile skills are coming together.";
+        else if (time <= 30f) return "Just in time! You have earned the Bronze Bag : a steady step forward in Fashion Up.";
+        else return "You stayed with it! The Yarn icon is yours : every thread of knowledge counts.";
     }
 
 
@@ -89,16 +85,15 @@ public class TTresultsLevel3 : MonoBehaviour
 
     public void updateTime()
     {
-        
-        if (!PlayerPrefs.HasKey("Level3BestTime"))
+        if (!PlayerPrefs.HasKey("Level6BestTime"))
         {
-            PlayerPrefs.SetFloat("Level3BestTime", timerTT.currentTime);
+            PlayerPrefs.SetFloat("Level6BestTime", timerTT.currentTime);
         }
         else
         {
-            if (timerTT.currentTime < PlayerPrefs.GetFloat("Level3BestTime"))
+            if (timerTT.currentTime < PlayerPrefs.GetFloat("Level6BestTime"))
             {
-                PlayerPrefs.SetFloat("Level3BestTime", timerTT.currentTime);
+                PlayerPrefs.SetFloat("Level6BestTime", timerTT.currentTime);
             } 
         }
         

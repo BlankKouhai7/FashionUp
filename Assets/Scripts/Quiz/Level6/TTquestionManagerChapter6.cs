@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
-using Mono.Cecil;
 using TMPro;
 using Unity.VisualScripting;
 using UnityEngine;
@@ -71,7 +70,7 @@ public class TTquestionManagerChapter6 : MonoBehaviour
 
     // rendering the questions from the Json file
     quiz quizQuestions = JsonUtility.FromJson<quiz>(textJSON.text);
-
+    
     // Randomize the options inserted to the quiz
     System.Random rnd = new System.Random();
 
