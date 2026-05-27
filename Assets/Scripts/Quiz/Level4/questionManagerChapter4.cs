@@ -29,6 +29,11 @@ public class questionManagerChapter4 : MonoBehaviour
     public Image imagePlaceholder;
     public GameObject submitButton;
 
+    private Vector3 option1StartPosition;
+    private Vector3 option2StartPosition;
+    private Vector3 option3StartPosition;
+    private Vector3 option4StartPosition;
+
     [System.Serializable]
     public class question
     {
@@ -44,6 +49,14 @@ public class questionManagerChapter4 : MonoBehaviour
     {
         public string chapter;
         public question[] QuizQuestions;
+    }
+
+    void Awake()
+    {
+        option1StartPosition = option1.transform.position;
+        option2StartPosition = option2.transform.position;
+        option3StartPosition = option3.transform.position;
+        option4StartPosition = option4.transform.position;
     }
 
     void Start()
@@ -85,7 +98,7 @@ public class questionManagerChapter4 : MonoBehaviour
         else if (type == "2Options")
         {
             ShowQuestionText(currentQuestion.prompt);
-            ShowOptions(currentQuestion, 2);
+            ShowTwoOptionsInOption2And3Positions(currentQuestion);
         }
         else if (type == "2OptionsImage")
         {
@@ -104,7 +117,7 @@ public class questionManagerChapter4 : MonoBehaviour
                 Debug.LogError("Image not found: " + currentQuestion.image);
             }
 
-            ShowOptions(currentQuestion, 2);
+            ShowTwoOptionsInOption2And3Positions(currentQuestion);
         }
         else if (type == "True or False")
         {
@@ -150,6 +163,30 @@ public class questionManagerChapter4 : MonoBehaviour
         if (optionCount >= 4) q4.text = shuffled[3];
     }
 
+    void ShowTwoOptionsInOption2And3Positions(question currentQuestion)
+    {
+        List<string> options = new List<string>();
+        options.Add(currentQuestion.correctAnswer);
+
+        if (currentQuestion.otherOptions != null)
+        {
+            options.AddRange(currentQuestion.otherOptions);
+        }
+
+        List<string> shuffled = options.OrderBy(x => Random.value).ToList();
+
+        option1.gameObject.SetActive(true);
+        option2.gameObject.SetActive(true);
+        option3.gameObject.SetActive(false);
+        option4.gameObject.SetActive(false);
+
+        option1.transform.position = option2StartPosition;
+        option2.transform.position = option3StartPosition;
+
+        q1.text = shuffled[0];
+        q2.text = shuffled[1];
+    }
+
     void HideAllSections()
     {
         MCQField.SetActive(false);
@@ -160,6 +197,11 @@ public class questionManagerChapter4 : MonoBehaviour
 
     void ResetButtons()
     {
+        option1.transform.position = option1StartPosition;
+        option2.transform.position = option2StartPosition;
+        option3.transform.position = option3StartPosition;
+        option4.transform.position = option4StartPosition;
+
         Button[] buttons = { option1, option2, option3, option4 };
 
         foreach (Button btn in buttons)

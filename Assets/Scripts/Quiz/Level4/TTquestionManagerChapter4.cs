@@ -29,6 +29,11 @@ public class TTquestionManagerChapter4 : MonoBehaviour
     public Image imagePlaceholder;
     public GameObject submitButton;
 
+    private Vector3 option1StartPosition;
+    private Vector3 option2StartPosition;
+    private Vector3 option3StartPosition;
+    private Vector3 option4StartPosition;
+
     [System.Serializable]
     public class question
     {
@@ -44,6 +49,14 @@ public class TTquestionManagerChapter4 : MonoBehaviour
     {
         public string chapter;
         public question[] QuizQuestions;
+    }
+
+    void Awake()
+    {
+        option1StartPosition = option1.transform.position;
+        option2StartPosition = option2.transform.position;
+        option3StartPosition = option3.transform.position;
+        option4StartPosition = option4.transform.position;
     }
 
     void Start()
@@ -66,15 +79,9 @@ public class TTquestionManagerChapter4 : MonoBehaviour
 
         quiz quizQuestions = JsonUtility.FromJson<quiz>(textJSON.text);
 
-        if (quizQuestions == null)
+        if (quizQuestions == null || quizQuestions.QuizQuestions == null)
         {
             Debug.LogError("Quiz JSON failed to load");
-            return;
-        }
-
-        if (quizQuestions.QuizQuestions == null)
-        {
-            Debug.LogError("QuizQuestions array is NULL");
             return;
         }
 
@@ -95,41 +102,27 @@ public class TTquestionManagerChapter4 : MonoBehaviour
 
         string type = currentQuestion.type.Trim().ToLower();
 
-        Debug.Log("QUESTION TYPE = [" + type + "]");
-        Debug.Log("QUESTION = " + currentQuestion.prompt);
-
-        // MULTIPLE CHOICE
         if (type == "multiple choice")
         {
             MCQQuestionField.SetActive(true);
             MCQField.SetActive(true);
-
             prompt.text = currentQuestion.prompt;
-
             ShowOptions(currentQuestion, 4);
         }
-
-        // 2 OPTIONS
         else if (type == "2options")
         {
             MCQQuestionField.SetActive(true);
             MCQField.SetActive(true);
-
             prompt.text = currentQuestion.prompt;
-
-            ShowOptions(currentQuestion, 2);
+            ShowTwoOptionsInOption2And3Positions(currentQuestion);
         }
-
-        // IMAGE + 2 OPTIONS
         else if (type == "2optionsimage")
         {
             ImageBasedField.SetActive(true);
             MCQField.SetActive(true);
-
             ImageBasedQuestion.text = currentQuestion.prompt;
 
             Sprite img = Resources.Load<Sprite>(currentQuestion.image);
-
             if (img != null)
             {
                 imagePlaceholder.sprite = img;
@@ -139,19 +132,15 @@ public class TTquestionManagerChapter4 : MonoBehaviour
                 Debug.LogError("Image not found: " + currentQuestion.image);
             }
 
-            ShowOptions(currentQuestion, 2);
+            ShowTwoOptionsInOption2And3Positions(currentQuestion);
         }
-
-        // IMAGE + 4 OPTIONS
         else if (type == "image-based")
         {
             ImageBasedField.SetActive(true);
             MCQField.SetActive(true);
-
             ImageBasedQuestion.text = currentQuestion.prompt;
 
             Sprite img = Resources.Load<Sprite>(currentQuestion.image);
-
             if (img != null)
             {
                 imagePlaceholder.sprite = img;
@@ -163,16 +152,12 @@ public class TTquestionManagerChapter4 : MonoBehaviour
 
             ShowOptions(currentQuestion, 4);
         }
-
-        // TRUE FALSE
         else if (type == "true or false")
         {
             MCQQuestionField.SetActive(true);
             ToFfield.SetActive(true);
-
             ToFQuestion.text = currentQuestion.prompt;
         }
-
         else
         {
             Debug.LogError("UNKNOWN QUESTION TYPE = [" + type + "]");
@@ -182,7 +167,6 @@ public class TTquestionManagerChapter4 : MonoBehaviour
     void ShowOptions(question currentQuestion, int optionCount)
     {
         List<string> options = new List<string>();
-
         options.Add(currentQuestion.correctAnswer);
 
         if (currentQuestion.otherOptions != null)
@@ -190,61 +174,60 @@ public class TTquestionManagerChapter4 : MonoBehaviour
             options.AddRange(currentQuestion.otherOptions);
         }
 
-        List<string> shuffled =
-            options.OrderBy(x => Random.value).ToList();
+        List<string> shuffled = options.OrderBy(x => Random.value).ToList();
 
         option1.gameObject.SetActive(true);
         option2.gameObject.SetActive(true);
-
         option3.gameObject.SetActive(optionCount >= 3);
         option4.gameObject.SetActive(optionCount >= 4);
 
         q1.text = shuffled[0];
         q2.text = shuffled[1];
 
-        if (optionCount >= 3)
+        if (optionCount >= 3) q3.text = shuffled[2];
+        if (optionCount >= 4) q4.text = shuffled[3];
+    }
+
+    void ShowTwoOptionsInOption2And3Positions(question currentQuestion)
+    {
+        List<string> options = new List<string>();
+        options.Add(currentQuestion.correctAnswer);
+
+        if (currentQuestion.otherOptions != null)
         {
-            q3.text = shuffled[2];
+            options.AddRange(currentQuestion.otherOptions);
         }
 
-        if (optionCount >= 4)
-        {
-            q4.text = shuffled[3];
-        }
+        List<string> shuffled = options.OrderBy(x => Random.value).ToList();
+
+        option1.gameObject.SetActive(true);
+        option2.gameObject.SetActive(true);
+        option3.gameObject.SetActive(false);
+        option4.gameObject.SetActive(false);
+
+        option1.transform.position = option2StartPosition;
+        option2.transform.position = option3StartPosition;
+
+        q1.text = shuffled[0];
+        q2.text = shuffled[1];
     }
 
     void HideAllSections()
     {
-        if (MCQField != null)
-        {
-            MCQField.SetActive(false);
-        }
-
-        if (ImageBasedField != null)
-        {
-            ImageBasedField.SetActive(false);
-        }
-
-        if (ToFfield != null)
-        {
-            ToFfield.SetActive(false);
-        }
-
-        if (MCQQuestionField != null)
-        {
-            MCQQuestionField.SetActive(false);
-        }
+        if (MCQField != null) MCQField.SetActive(false);
+        if (ImageBasedField != null) ImageBasedField.SetActive(false);
+        if (ToFfield != null) ToFfield.SetActive(false);
+        if (MCQQuestionField != null) MCQQuestionField.SetActive(false);
     }
 
     void ResetButtons()
     {
-        Button[] buttons =
-        {
-            option1,
-            option2,
-            option3,
-            option4
-        };
+        option1.transform.position = option1StartPosition;
+        option2.transform.position = option2StartPosition;
+        option3.transform.position = option3StartPosition;
+        option4.transform.position = option4StartPosition;
+
+        Button[] buttons = { option1, option2, option3, option4 };
 
         foreach (Button btn in buttons)
         {
@@ -252,9 +235,7 @@ public class TTquestionManagerChapter4 : MonoBehaviour
             {
                 btn.gameObject.SetActive(true);
                 btn.interactable = true;
-
-                btn.image.sprite =
-                    Resources.Load<Sprite>("normal_Button");
+                btn.image.sprite = Resources.Load<Sprite>("normal_Button");
             }
         }
     }

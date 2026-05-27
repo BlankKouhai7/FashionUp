@@ -56,9 +56,10 @@
             "otherOptions": ["Calendaring","Coating​","Mercerising​"]
         },
         {
-            "type":"True or False",
-            "prompt": "Placeholder2",
-            "correctAnswer": "True"
+            "type":"Multiple Choice",
+            "prompt": "Which finish is commonly added to sportswear to improve comfort during activity?",
+            "correctAnswer": "Moisture management finish",
+            "otherOptions": ["Brushing finish​","Anti-wrinkle finish​","Softening finish​"]
         }
     ]
 }
