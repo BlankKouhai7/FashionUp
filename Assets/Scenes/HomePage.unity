@@ -207,6 +207,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4381196527499020439, guid: 934e133a0f7284718803286550b2cb21, type: 3}
+      propertyPath: m_text
+      value: '1. Textile Fibres: The Building Blocks'
+      objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
