@@ -66,11 +66,11 @@ public class TTResultsLevel1 : MonoBehaviour
 
     public string getTimeFeedback(float time)
     {
-        if (time <= 15f) return "Blazing fast! A diamond-worthy performance!";
-        else if (time <= 20f) return "Great job! Gold level chemistry ninja!";
-        else if (time <= 25f) return "Solid speed, silver for your skill.";
-        else if (time <= 30f) return "Just in time! Bronze medal earned!";
-        else return "You're persistent! Rust but respect.";
+        if (time <= 15f) return "Blazing fast! The Platinum Grad Hat is yours : sharp, confident and textile-smart.";
+        else if (time <= 20f) return "Great job! You have earned the Gold T-shirt : a fast and well-structured performance.";
+        else if (time <= 25f) return "Solid speed! You have earned the Silver Cap : your textile skills are coming together.";
+        else if (time <= 30f) return "Just in time! You have earned the Bronze Bag : a steady step forward in Fashion Up.";
+        else return "You stayed with it! The Yarn icon is yours : every thread of knowledge counts.";
     }
 
 
@@ -81,12 +81,12 @@ public class TTResultsLevel1 : MonoBehaviour
         return $"{minutes:00}:{seconds:00}";
     }
 
-    public static string FormatTime(float time)
-    {
-        int minutes = Mathf.FloorToInt(time / 60);
-        int seconds = Mathf.FloorToInt(time % 60);
-        return $"{minutes:00}:{seconds:00}";
-    }
+    // public static string FormatTime(float time)
+    // {
+    //     int minutes = Mathf.FloorToInt(time / 60);
+    //     int seconds = Mathf.FloorToInt(time % 60);
+    //     return $"{minutes:00}:{seconds:00}";
+    // }
 
     public void updateTime()
     {

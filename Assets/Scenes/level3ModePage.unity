@@ -1297,7 +1297,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '3: Fabrics: How Yarns Form Surfaces
+  m_text: '3. Fabrics: How Yarns Form Surfaces
 
 '
   m_isRightToLeft: 0

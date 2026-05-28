@@ -866,8 +866,8 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1559291993}
   m_HandleRect: {fileID: 1559291992}
   m_Direction: 2
-  m_Value: 1
-  m_Size: 0.44247773
+  m_Value: 0.9999999
+  m_Size: 0.4424777
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
@@ -3373,7 +3373,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '1: Textile Fibres - The Building Blocks
+  m_text: '1. Textile Fibres: The Building Blocks
 
 '
   m_isRightToLeft: 0

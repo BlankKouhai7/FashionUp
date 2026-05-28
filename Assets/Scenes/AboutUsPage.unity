@@ -475,16 +475,16 @@ MonoBehaviour:
     your textile fundamentals.\u200B\n\n<size=42><b><color=#2f6264><align=\"center\">Acknowledgements
     / Credits</align></color></b></size>\n\n<align=\"center\"><color=#2f6264><i><b>Authors,
     Designers, Writers and Concept Creators:</b></i></color>  \nMichelle Spencer 
-    \nMaria Spichkova  \nOliver Jones</align>\n\n<align=\"center\"><color=#2f6264><i><b>Software
-    Engineering Team:</b></i></color>  \nYujie Liao  \nAadil Adheesh Akbar  \nEray
-    Cekic  \nRahal De Silva  \nSung Gyu Lee  \nFinal Semester Capstone Project (Masters
-    of Software Engineering, RMIT University)</align>\n\n<align=\"center\"><color=#2f6264><i><b>Chemistry
-    Content:</b></i></color>  \nMichelle Spencer</align>\n\n<align=\"center\"><color=#2f6264><i><b>Photography:</b></i></color> 
-    \nAadil Adheesh Akbar</align>\n\n<align=\"center\"><color=#2f6264><i><b>Artwork:</b></i></color> 
-    \nYujie Liao</align>\n\n<align=\"center\"><color=#2f6264><i><b>Audio:</b></i></color> 
-    \nMind Bender, www.soundimage.org & Mind Bender Lofi, www.soundimage.org</align>\n\n<align=\"center\">Thanks
-    to the following people for their thoughts, feedback and support on the development
-    of the app: Jack Belcher, Jeff Hughes, Kevin Tran</align>"
+    \nMaria Spichkova \nRashmita Bardalai\nNauman Choudhry\nCarolina Quintero Rodriguez\n</align>\n\n<align=\"center\"><color=#2f6264><i><b>Software
+    Engineering Team:</b></i></color>  \nJonathan Christopher Wenan  \nJulia Feliz
+    Calpito  \nBhavitha Solipuram  \nKrishna Singh  \nHitarth Sanjaybhai Khakhar 
+    \nSoftware Engineering Capstone Project | Semester 1 2026 | RMIT University</align>\n\n<align=\"center\"><color=#2f6264><i><b>Fashion
+    & Textiles Content:</b></i></color>  \nRashmita Bardalai\nNauman Choudhry\nCarolina
+    Quintero Rodriguez</align>\n\n<align=\"center\"><color=#2f6264><i><b>Artwork:</b></i></color> 
+    \nRashmita Bardalai</align>\n\n<align=\"center\"><color=#2f6264><i><b>Audio:</b></i></color> 
+    \n\u201CFashion Beauty House Music\u201D by INPLUSMUSIC, under a Royalty-Free
+    Content License via Pixabay, https://pixabay.com/music/upbeat-fashion-beauty-house-music-330821/
+    </align>\n"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -799,6 +799,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 428768316}
+  - {fileID: 212473004923569584}
   - {fileID: 1219163994}
   - {fileID: 139281009}
   m_Father: {fileID: 0}
@@ -948,11 +949,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_Pivot.x
-      value: 0
+      value: 1.1239939
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_Pivot.y
-      value: 1
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_AnchorMax.x
@@ -972,23 +973,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_SizeDelta.x
-      value: 160
+      value: 83.83
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_SizeDelta.y
-      value: 30
+      value: 16.5
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.5820609
+      value: 0.8573507
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_LocalScale.y
-      value: 2.9268003
+      value: 4.311052
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_LocalScale.z
-      value: 2.9268003
+      value: 4.311052
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1020,11 +1021,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_AnchoredPosition.x
-      value: 31
+      value: 151.2
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -7
+      value: -50
       objectReference: {fileID: 0}
     - target: {fileID: 7063897562643019873, guid: 4b4cacce8c42f4a899e0c4d1c95ef284, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -1263,6 +1264,108 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 527d5f9b51dce4436bfc42a2abd6f29c, type: 3}
+--- !u!224 &212473004923569584 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+  m_PrefabInstance: {fileID: 2558675796137433322}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &2558675796137433322
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1000240633}
+    m_Modifications:
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1646034823136352203, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8288036842399800299, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
+      propertyPath: m_Name
+      value: Background4
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 28e906db22ba1624c9cf25a7e02752df, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
