@@ -65,7 +65,7 @@ public class TTcheckAnswer : MonoBehaviour
                 TTProgressTracker.currentIndex += 1;
                 Debug.Log("Progress:" + TTProgressTracker.progress);
                 Debug.Log("Current Index: " + TTProgressTracker.currentIndex);
-                selectedButton.image.sprite = Resources.Load<Sprite>("correctButton");
+                selectedButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
             }
             else
             {
@@ -76,12 +76,12 @@ public class TTcheckAnswer : MonoBehaviour
                     Debug.Log("Type of question: "  + quizQuestions.QuizQuestions[questionIndex].type);
                     if(userAnswer == falseButton.GetComponentInChildren<TextMeshProUGUI>().text)
                     {
-                        falseButton.image.sprite = Resources.Load<Sprite>("wrongButton");
+                        falseButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
                         //trueButton.image.sprite = Resources.Load<Sprite>("correctButton");
                     }
                     else
                     {
-                        trueButton.image.sprite = Resources.Load<Sprite>("wrongButton");
+                        trueButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
                         //falseButton.image.sprite = Resources.Load<Sprite>("correctButton");   
                     }
                     trueButton.interactable = false;
@@ -108,7 +108,7 @@ public class TTcheckAnswer : MonoBehaviour
                     //supposedlyCorrect.normalColor = Color.green;
                     //supposedlyCorrect.disabledColor = Color.green;
                     //correctAns.colors = supposedlyCorrect;
-                    selectedButton.image.sprite = Resources.Load<Sprite>("wrongButton");
+                    selectedButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
                     //correctAns.image.sprite = Resources.Load<Sprite>("correctButton");
                 }
             }

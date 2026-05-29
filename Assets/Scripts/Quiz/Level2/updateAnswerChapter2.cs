@@ -44,7 +44,7 @@ public class updateAnswerChapter2 : MonoBehaviour
             }
         }
         checkAnswerChapter2.selectedButton2 = GetComponent<Button>();
-        checkAnswerChapter2.selectedButton2.image.sprite = Resources.Load<Sprite>("selectedButton");
+        checkAnswerChapter2.selectedButton2.image.sprite = Resources.Load<Sprite>("Selected");
         checkAnswerChapter2.userAnswer2 = GetComponentInChildren<TMP_Text>().text;
         Debug.Log(checkAnswerChapter2.userAnswer2);
         Debug.Log(checkAnswerChapter2.selectedButton2);
@@ -54,7 +54,7 @@ public class updateAnswerChapter2 : MonoBehaviour
     // reset sprites when user decides on choosing another option 
     public void resetSprite(Button button)
     {
-        button.GetComponent<Image>().sprite = Resources.Load<Sprite>("normal_Button");
+        button.GetComponent<Image>().sprite = Resources.Load<Sprite>("NormalButton");
     }
     
 }
