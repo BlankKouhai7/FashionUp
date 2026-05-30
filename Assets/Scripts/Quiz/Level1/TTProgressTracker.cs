@@ -62,7 +62,7 @@ public class TTProgressTracker : MonoBehaviour
 
     public void quitQuiz()
     {
-        // save quiz
+        // Reset time and progress
         timerTT.currentTime = 0f;
         progress = 1;
         currentIndex= 0;

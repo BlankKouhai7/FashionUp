@@ -57,4 +57,11 @@ public class progressTrackerChapter5 : MonoBehaviour
         quizPage.SetActive(true);
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
+    public void quitQuiz()
+    {
+        // reset score and progress
+        currentScore = 0;
+        progress = 1;
+        currentIndex= 0;
+    }
 }
