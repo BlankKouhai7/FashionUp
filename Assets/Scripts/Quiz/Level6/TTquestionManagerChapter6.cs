@@ -50,7 +50,7 @@ public class TTquestionManagerChapter6 : MonoBehaviour
     {
         public question[] QuizQuestions;
     }
-    void Start()
+void Start()
 {
 
     //  submit button not appearing on first render until an answer is made
@@ -63,10 +63,10 @@ public class TTquestionManagerChapter6 : MonoBehaviour
     option4.interactable = true;
 
     // reset button sprites
-    option1.image.sprite = Resources.Load<Sprite>("normal_Button");
-    option2.image.sprite = Resources.Load<Sprite>("normal_Button");
-    option3.image.sprite = Resources.Load<Sprite>("normal_Button");
-    option4.image.sprite = Resources.Load<Sprite>("normal_Button");
+    option1.image.sprite = Resources.Load<Sprite>("NormalButton");
+    option2.image.sprite = Resources.Load<Sprite>("NormalButton");
+    option3.image.sprite = Resources.Load<Sprite>("NormalButton");
+    option4.image.sprite = Resources.Load<Sprite>("NormalButton");
 
     // rendering the questions from the Json file
     quiz quizQuestions = JsonUtility.FromJson<quiz>(textJSON.text);

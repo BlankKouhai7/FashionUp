@@ -73,7 +73,7 @@ public class TTcheckAnswerChapter6 : MonoBehaviour
             TTProgressTrackerChapter6.currentIndex += 1;
 
             //selectedButton.image.sprite = Resources.Load<Sprite>("correctButton");
-            selectedButton.GetComponent<Image>().sprite = Resources.Load<Sprite>("correctButton");
+            selectedButton.GetComponent<Image>().sprite = Resources.Load<Sprite>("CorrectAnswer");
             selectedButton.GetComponent<Image>().color = Color.white;
             selectedButton.colors = clr;
             //selectedButton.image.color = Color.green;
@@ -93,7 +93,7 @@ public class TTcheckAnswerChapter6 : MonoBehaviour
             
 
             //selectedButton.image.sprite = Resources.Load<Sprite>("wrongButton");
-            selectedButton.GetComponent<Image>().sprite =Resources.Load<Sprite>("wrongButton");
+            selectedButton.GetComponent<Image>().sprite =Resources.Load<Sprite>("WrongAnswer");
             selectedButton.GetComponent<Image>().color = Color.white;
             selectedButton.colors = clr;
             //selectedButton.image.color = Color.red;

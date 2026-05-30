@@ -44,7 +44,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Quiz/Level4/level4Quiz.unity
     guid: 3122e587c2afabe4dabd4444ecdd8c4c
-  - enabled: 1
+  - enabled: 0
     path: Assets/Scenes/Quiz/Chapter5/level5Quiz.unity
     guid: 4c7e5287f528977448bd8cf8719d5d7f
   - enabled: 1
@@ -107,6 +107,12 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/level6ModePage.unity
     guid: 027157c38cc07724c8333feb3ba46d3d
+  - enabled: 1
+    path: Assets/Scenes/Quiz/Level5/level5Quiz.unity
+    guid: 07b5233787609c24183f1a986eb8b550
+  - enabled: 1
+    path: Assets/Scenes/Quiz/Level5/TTLevel5.unity
+    guid: c3ffb73672f38d9449f92d8b2934a711
   - enabled: 1
     path: Assets/Scenes/Quiz/Level4/TTLevel4.unity
     guid: 2e254444b7aefa243af4c8139b1fa9f1
