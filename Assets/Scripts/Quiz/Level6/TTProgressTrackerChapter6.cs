@@ -75,4 +75,12 @@ public class TTProgressTrackerChapter6 : MonoBehaviour
         quizPage.SetActive(true);
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
     }
+
+    public void quitQuiz()
+    {
+        // Reset time and progress
+        timerTT.currentTime = 0f;
+        progress = 1;
+        currentIndex= 0;
+    }
 }

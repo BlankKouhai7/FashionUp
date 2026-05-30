@@ -54,22 +54,22 @@ public class checkAnswerChapter4 : MonoBehaviour
         {
             Debug.Log("Correct Answer");
             progressTrackerChapter4.currentScore += 1;
-            selectedButton.image.sprite = Resources.Load<Sprite>("correctButton");
+            selectedButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
         }
         else
         {
             Debug.Log("Wrong Answer");
-            selectedButton.image.sprite = Resources.Load<Sprite>("wrongButton");
+            selectedButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
 
             if (questionType == "True or False")
             {
                 if (trueButton.GetComponentInChildren<TextMeshProUGUI>().text == currentQuestion.correctAnswer)
                 {
-                    trueButton.image.sprite = Resources.Load<Sprite>("correctButton");
+                    trueButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
                 }
                 else
                 {
-                    falseButton.image.sprite = Resources.Load<Sprite>("correctButton");
+                    falseButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
                 }
             }
             else
@@ -83,7 +83,7 @@ public class checkAnswerChapter4 : MonoBehaviour
                     TextMeshProUGUI text = button.GetComponentInChildren<TextMeshProUGUI>();
                     if (text != null && text.text == currentQuestion.correctAnswer)
                     {
-                        button.image.sprite = Resources.Load<Sprite>("correctButton");
+                        button.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
                         break;
                     }
                 }

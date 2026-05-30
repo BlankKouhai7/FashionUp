@@ -52,7 +52,7 @@ public class TTcheckAnswerChapter5 : MonoBehaviour
         if (checkSame(userAnswer, currentQuestion.correctAnswer))
         {
             Debug.Log("Correct Answer");
-            selectedButton.image.sprite = Resources.Load<Sprite>("correctButton");
+            selectedButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
 
             // Time Trial feature: only correct answers move to the next question.
             TTProgressTrackerChapter5.progress += 1;
@@ -61,7 +61,7 @@ public class TTcheckAnswerChapter5 : MonoBehaviour
         else
         {
             Debug.Log("Wrong Answer");
-            selectedButton.image.sprite = Resources.Load<Sprite>("wrongButton");
+            selectedButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
 
             // Time Trial feature: wrong MCQ answers do not reveal the correct option.
             // True/False still shows correct/wrong button feedback.
@@ -69,11 +69,11 @@ public class TTcheckAnswerChapter5 : MonoBehaviour
             {
                 if (trueButton != null && trueButton.GetComponentInChildren<TextMeshProUGUI>().text == currentQuestion.correctAnswer)
                 {
-                    trueButton.image.sprite = Resources.Load<Sprite>("correctButton");
+                    trueButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
                 }
                 else if (falseButton != null)
                 {
-                    falseButton.image.sprite = Resources.Load<Sprite>("correctButton");
+                    falseButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
                 }
             }
         }

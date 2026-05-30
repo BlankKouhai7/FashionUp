@@ -53,4 +53,5 @@ public class TTProgressTrackerChapter5 : MonoBehaviour
         progress = 1;
         currentIndex = 0;
     }
+
 }

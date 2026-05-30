@@ -27,7 +27,7 @@ public class TTUpdateAnswerChapter5 : MonoBehaviour
         }
 
         TTcheckAnswerChapter5.selectedButton = GetComponent<Button>();
-        TTcheckAnswerChapter5.selectedButton.image.sprite = Resources.Load<Sprite>("selectedButton");
+        TTcheckAnswerChapter5.selectedButton.image.sprite = Resources.Load<Sprite>("Selected");
         TTcheckAnswerChapter5.userAnswer = GetComponentInChildren<TMP_Text>().text;
 
         Debug.Log("Selected TT answer: " + TTcheckAnswerChapter5.userAnswer);
@@ -39,7 +39,7 @@ public class TTUpdateAnswerChapter5 : MonoBehaviour
     {
         if (button != null)
         {
-            button.image.sprite = Resources.Load<Sprite>("normal_Button");
+            button.image.sprite = Resources.Load<Sprite>("NormalButton");
         }
     }
 }

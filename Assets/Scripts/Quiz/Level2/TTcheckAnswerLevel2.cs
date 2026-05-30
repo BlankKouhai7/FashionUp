@@ -64,7 +64,7 @@ public class TTcheckAnswerLevel2 : MonoBehaviour
                 TTprogressTrackerLevel2.currentIndex += 1;
                 Debug.Log("Progress:" + TTprogressTrackerLevel2.progress);
                 Debug.Log("Current Index: " + TTprogressTrackerLevel2.currentIndex);
-                selectedButton.image.sprite = Resources.Load<Sprite>("correctButton");
+                selectedButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
             }
             else
             {
@@ -75,12 +75,12 @@ public class TTcheckAnswerLevel2 : MonoBehaviour
                     Debug.Log("Type of question: "  + quizQuestions.QuizQuestions[questionIndex].type);
                     if(userAnswer == falseButton.GetComponentInChildren<TextMeshProUGUI>().text)
                     {
-                        falseButton.image.sprite = Resources.Load<Sprite>("wrongButton");
+                        falseButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
                         //trueButton.image.sprite = Resources.Load<Sprite>("correctButton");
                     }
                     else
                     {
-                        trueButton.image.sprite = Resources.Load<Sprite>("wrongButton");
+                        trueButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
                         //falseButton.image.sprite = Resources.Load<Sprite>("correctButton");   
                     }
                     trueButton.interactable = false;
@@ -107,7 +107,7 @@ public class TTcheckAnswerLevel2 : MonoBehaviour
                     //supposedlyCorrect.normalColor = Color.green;
                     //supposedlyCorrect.disabledColor = Color.green;
                     //correctAns.colors = supposedlyCorrect;
-                    selectedButton.image.sprite = Resources.Load<Sprite>("wrongButton");
+                    selectedButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
                     //correctAns.image.sprite = Resources.Load<Sprite>("correctButton");
                 }
             }

@@ -27,7 +27,7 @@ public class updateAnswerChapter4 : MonoBehaviour
         }
 
         checkAnswerChapter4.selectedButton = GetComponent<Button>();
-        checkAnswerChapter4.selectedButton.image.sprite = Resources.Load<Sprite>("selectedButton");
+        checkAnswerChapter4.selectedButton.image.sprite = Resources.Load<Sprite>("Selected");
         checkAnswerChapter4.userAnswer = GetComponentInChildren<TMP_Text>().text;
 
         Debug.Log("Selected answer: " + checkAnswerChapter4.userAnswer);
@@ -39,7 +39,7 @@ public class updateAnswerChapter4 : MonoBehaviour
     {
         if (button != null)
         {
-            button.image.sprite = Resources.Load<Sprite>("normal_Button");
+            button.image.sprite = Resources.Load<Sprite>("NormalButton");
         }
     }
 }

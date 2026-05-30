@@ -70,7 +70,7 @@ public class progressTrackerChapter2 : MonoBehaviour
 
     public void quitQuiz()
     {
-        // save quiz
+        // Reset score and progress
         currentScore = 0;
         progress = 1;
         currentIndex= 0;

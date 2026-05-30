@@ -208,7 +208,7 @@ public class questionManagerChapter4 : MonoBehaviour
         {
             btn.gameObject.SetActive(true);
             btn.interactable = true;
-            btn.image.sprite = Resources.Load<Sprite>("normal_Button");
+            btn.image.sprite = Resources.Load<Sprite>("NormalButton");
         }
     }
 }

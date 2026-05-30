@@ -61,7 +61,7 @@ public class checkAnswerChapter5 : MonoBehaviour
                 clr.normalColor = Color.green;
                 clr.disabledColor = Color.green;
                 progressTrackerChapter5.currentScore += 1;
-                selectedButton.image.sprite = Resources.Load<Sprite>("correctButton");
+                selectedButton.image.sprite = Resources.Load<Sprite>("CorrectButton");
             }
             else
             {
@@ -72,13 +72,13 @@ public class checkAnswerChapter5 : MonoBehaviour
                     Debug.Log("Type of question: "  + quizQuestions.QuizQuestions[questionIndex].type);
                     if(userAnswer == falseButton.GetComponentInChildren<TextMeshProUGUI>().text)
                     {
-                        falseButton.image.sprite = Resources.Load<Sprite>("wrongButton");
-                        trueButton.image.sprite = Resources.Load<Sprite>("correctButton");
+                        falseButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+                        trueButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
                     }
                     else
                     {
-                        trueButton.image.sprite = Resources.Load<Sprite>("wrongButton");
-                        falseButton.image.sprite = Resources.Load<Sprite>("correctButton");   
+                        trueButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+                        falseButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");   
                     }
                     trueButton.interactable = false;
                     falseButton.interactable = false;
@@ -104,8 +104,8 @@ public class checkAnswerChapter5 : MonoBehaviour
                     supposedlyCorrect.normalColor = Color.green;
                     supposedlyCorrect.disabledColor = Color.green;
                     correctAns.colors = supposedlyCorrect;
-                    selectedButton.image.sprite = Resources.Load<Sprite>("wrongButton");
-                    correctAns.image.sprite = Resources.Load<Sprite>("correctButton");
+                    selectedButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+                    correctAns.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
                 }
             }
         selectedButton.colors = clr;

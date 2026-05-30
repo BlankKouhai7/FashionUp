@@ -38,7 +38,7 @@ public class TTupdateAnswerLevel2 : MonoBehaviour
             }
         }
         TTcheckAnswerLevel2.selectedButton = GetComponent<Button>();
-        TTcheckAnswerLevel2.selectedButton.image.sprite = Resources.Load<Sprite>("selectedButton");
+        TTcheckAnswerLevel2.selectedButton.image.sprite = Resources.Load<Sprite>("Selected");
         TTcheckAnswerLevel2.userAnswer = GetComponentInChildren<TMP_Text>().text;
         //Debug.Log(checkAnswer.userAnswer);
         //Debug.Log(checkAnswer.selectedButton);
@@ -48,6 +48,6 @@ public class TTupdateAnswerLevel2 : MonoBehaviour
     // reset sprites when user decides on choosing another option 
     public void resetSprite(Button button)
     {
-        button.GetComponent<Image>().sprite = Resources.Load<Sprite>("normal_Button");
+        button.GetComponent<Image>().sprite = Resources.Load<Sprite>("NormalButton");
     }
 }
