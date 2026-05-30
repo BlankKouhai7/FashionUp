@@ -254,7 +254,7 @@ public class TTquestionManagerChapter5 : MonoBehaviour
                 btn.interactable = true;
 
                 btn.image.sprite =
-                    Resources.Load<Sprite>("normal_Button");
+                    Resources.Load<Sprite>("NormalButton");
             }
         }
     }
