@@ -36,8 +36,8 @@ public class ResultsLevel4Tests
 
     private Sprite rustySprite;
 
-    [SetUp]
-    public void SetUp()
+    [UnitySetUp]
+    public IEnumerator SetUp()
     {
         if (resultsGO != null)
         {
@@ -78,6 +78,7 @@ public class ResultsLevel4Tests
 
         mockResults.gameObject.SetActive(false);
 
+        yield return new WaitForSeconds(1f);
     }
 
     // runs at the end, after all tests have run
@@ -123,7 +124,7 @@ public class ResultsLevel4Tests
 
         // Assert
         Assert.IsNotEmpty(mockResults.feedback.text);
-        Assert.True(mockResults.score.text.Contains("You Scored: 0"));
+        Assert.True(mockResults.score.text.Contains("You scored: 0"));
         Assert.True(mockResults.highScore.text.Contains("Your best score is: "));
 
     }

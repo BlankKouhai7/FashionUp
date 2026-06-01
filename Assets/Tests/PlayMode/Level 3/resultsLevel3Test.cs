@@ -120,7 +120,7 @@ public class ResultsLevel3Tests
 
         // Assert
         Assert.IsNotEmpty(mockResultsLevel3.feedback.text);
-        Assert.True(mockResultsLevel3.score.text.Contains("You Scored: 0"));
+        Assert.True(mockResultsLevel3.score.text.Contains("You scored: 0"));
         Assert.True(mockResultsLevel3.highScore.text.Contains("Your best score is: "));
 
     }

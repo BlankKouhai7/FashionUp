@@ -37,7 +37,6 @@ public class CheckAnswerTests
 
     private Sprite correctButtonSprite;
     private Sprite wrongButtonSprite;
-    private Sprite selectedButtonSprite;
 
 
     [SetUp]
@@ -114,9 +113,8 @@ public class CheckAnswerTests
         checkAnswer.userAnswer = "";
 
         // initialise sprites
-        correctButtonSprite = Resources.Load<Sprite>("correctButton");
-        wrongButtonSprite = Resources.Load<Sprite>("wrongButton");
-        selectedButtonSprite = Resources.Load<Sprite>("selectedButton");
+        correctButtonSprite = Resources.Load<Sprite>("CorrectAnswer");
+        wrongButtonSprite = Resources.Load<Sprite>("WrongAnswer");
     }
 
     [TearDown]
