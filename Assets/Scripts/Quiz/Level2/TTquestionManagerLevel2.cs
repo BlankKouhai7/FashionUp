@@ -7,9 +7,8 @@ using UnityEngine.UI;
 
 public class TTquestionManagerLevel2 : MonoBehaviour
 {
-   public TextAsset textJSON;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    
+    // Initializing public variables for level 2's UI 
+    public TextAsset textJSON;    
     public TextMeshProUGUI ImageBasedQuestion; 
     public TextMeshProUGUI prompt;
     public TextMeshProUGUI q1;
@@ -17,13 +16,10 @@ public class TTquestionManagerLevel2 : MonoBehaviour
     public TextMeshProUGUI q3;
     public TextMeshProUGUI q4;
     public TextMeshProUGUI ToFQuestion;
-
     public Button option1;
     public Button option2;
     public Button option3;
     public Button option4;
-    // variable for keeping selected answer
-    private string selectedAnswer;
     public GameObject MCQField;
     public GameObject ImageBasedField;
     public GameObject ToFfield;
@@ -32,7 +28,7 @@ public class TTquestionManagerLevel2 : MonoBehaviour
     public Image imagePlaceholder;
     public GameObject submitButton;
 
-    
+    // Initializing structure to fetch the data from the JSON files     
     [System.Serializable]
     public class question
     {
@@ -43,6 +39,7 @@ public class TTquestionManagerLevel2 : MonoBehaviour
         public string image;
     }
 
+    // Store the data as an array in this object 
     [System.Serializable]
     public class quiz
     {
@@ -68,10 +65,8 @@ public class TTquestionManagerLevel2 : MonoBehaviour
         //if(quizQuestions.QuizQuestions[progressTracker.currentIndex].type == "Multiple Choice"|| quizQuestions.QuizQuestions[progressTracker.currentIndex].type == "Image-based")
         if(determineType(quizQuestions.QuizQuestions[TTprogressTrackerLevel2.currentIndex].type) == "Multiple Choice" || determineType(quizQuestions.QuizQuestions[TTprogressTrackerLevel2.currentIndex].type) == "Image-based")
         {
-            Debug.Log("4 Options");
             // For displaying questions
             // For MCQ type questions
-            //if(quizQuestions.QuizQuestions[progressTracker.currentIndex].type == "Multiple Choice")
             if(determineType(quizQuestions.QuizQuestions[TTprogressTrackerLevel2.currentIndex].type) == "Multiple Choice")
             {
                 MCQQuestionField.SetActive(true);
@@ -110,7 +105,6 @@ public class TTquestionManagerLevel2 : MonoBehaviour
         // for 2 options 
         else
         {
-            Debug.Log("2 Options");
             MCQQuestionField.SetActive(true);
             ToFfield.SetActive(true);
 
@@ -119,22 +113,22 @@ public class TTquestionManagerLevel2 : MonoBehaviour
         }
     }    
 
-    // Update is called once per frame
-    void Update()
+    // A function to determine the type of question.
+    public string determineType(string type)
     {
-    }
-
-    public string determineType(String type)
-    {
-        string final = ""; 
+        // Initialize final value
+        string final = "Multiple Choice"; 
+        // If the type of question is a multiple-choice question.
         if(type == "Multiple Choice")
         {
             final = "Multiple Choice";
         }
+        // If the type of question is a image-based question. 
         else if(type == "Image-based")
         {
             final = "Image-based"; 
         }
+        // If the type of question is a true or false question. 
         else if (type == "True or False")
         {
             final = "True or False";

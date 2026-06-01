@@ -9,10 +9,8 @@ using UnityEngine.UI;
 
 public class randomizeFeature : MonoBehaviour
 {
-    
-    public TextAsset textJSON;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    
+    // Initializing public variables for level 1's UI 
+    public TextAsset textJSON;    
     public TextMeshProUGUI ImageBasedQuestion; 
     public TextMeshProUGUI prompt;
     public TextMeshProUGUI q1;
@@ -25,8 +23,6 @@ public class randomizeFeature : MonoBehaviour
     public Button option2;
     public Button option3;
     public Button option4;
-    // variable for keeping selected answer
-    private string selectedAnswer;
     public GameObject MCQField;
     public GameObject ImageBasedField;
     public GameObject ToFfield;
@@ -35,7 +31,7 @@ public class randomizeFeature : MonoBehaviour
     public Image imagePlaceholder;
     public GameObject submitButton;
 
-    
+    // Initializing structure to fetch the data from the JSON files     
     [System.Serializable]
     public class question
     {
@@ -46,6 +42,7 @@ public class randomizeFeature : MonoBehaviour
         public string image;
     }
 
+    // Store the data as an array in this object 
     [System.Serializable]
     public class quiz
     {
@@ -57,26 +54,19 @@ public class randomizeFeature : MonoBehaviour
         //  submit button not appearing on first render until an answer is made
         submitButton.SetActive(false);
 
-        
-
         // rendering the questions from the Json file
         quiz quizQuestions = JsonUtility.FromJson<quiz>(textJSON.text);
-        //Debug.Log(quizQuestions.QuizQuestions[1].otherOptions[0]);
-
+        
         // Randomize the options inserted to the quiz
         System.Random rnd = new System.Random();
         List<string> optionsDisplay = new List<string>();
-        //int randomQuestionIndex = rnd.Next(quizQuestions.QuizQuestions.Length);
         checkAnswer.questionIndex = progressTracker.currentIndex;
         
         // For 4 options : MCQ and image-based questions
-        //if(quizQuestions.QuizQuestions[progressTracker.currentIndex].type == "Multiple Choice"|| quizQuestions.QuizQuestions[progressTracker.currentIndex].type == "Image-based")
         if(determineType(quizQuestions.QuizQuestions[progressTracker.currentIndex].type) == "Multiple Choice" || determineType(quizQuestions.QuizQuestions[progressTracker.currentIndex].type) == "Image-based")
         {
-            Debug.Log("4 Options");
             // For displaying questions
             // For MCQ type questions
-            //if(quizQuestions.QuizQuestions[progressTracker.currentIndex].type == "Multiple Choice")
             if(determineType(quizQuestions.QuizQuestions[progressTracker.currentIndex].type) == "Multiple Choice")
             {
                 MCQQuestionField.SetActive(true);
@@ -105,17 +95,17 @@ public class randomizeFeature : MonoBehaviour
             // Randomize the positions of the options
             List<string> shuffledList = optionsDisplay.OrderBy(x => UnityEngine.Random.value).ToList();
 
-            // place them in each option
+            // Place them in each option
             prompt.text = quizQuestions.QuizQuestions[progressTracker.currentIndex].prompt;
             q1.text = shuffledList[0];
             q2.text = shuffledList[1];
             q3.text = shuffledList[2];
             q4.text = shuffledList[3];
         }
-        // for 2 options 
+        // For 2 options 
         else
         {
-            Debug.Log("2 Options");
+            // UI changes
             MCQQuestionField.SetActive(true);
             ToFfield.SetActive(true);
 
@@ -123,23 +113,23 @@ public class randomizeFeature : MonoBehaviour
             ToFQuestion.text = quizQuestions.QuizQuestions[progressTracker.currentIndex].prompt;
         }
     }    
-
-    // Update is called once per frame
-    void Update()
-    {
-    }
-
+    
+    // A function to determine the type of question.
     public string determineType(String type)
     {
+        // Initialize final value
         string final = ""; 
+        // If the type of question is a multiple-choice question.
         if(type == "Multiple Choice")
         {
             final = "Multiple Choice";
         }
+        // If the type of question is a image-based question. 
         else if(type == "Image-based")
         {
             final = "Image-based"; 
         }
+        // If the type of question is a true or false question. 
         else if (type == "True or False")
         {
             final = "True or False";

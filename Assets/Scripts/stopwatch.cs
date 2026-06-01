@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class timerTT : MonoBehaviour
 {
-
+    // Initialize stopwatch variables
     public static float currentTime = 0f; 
     public static float timeforOneScene; 
     public static bool isRunning;
@@ -16,13 +16,15 @@ public class timerTT : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-       if (isRunning)
+        // If the challenge is still running, the time will increase by one second.
+        // Every frame, the time will increase by one second
+        if (isRunning)
         {
             currentTime += Time.deltaTime;
             UpdateTimerUI();
         }  
     }
-
+    // Update UI of the current time.
     private void UpdateTimerUI()
     {
         int minutes = Mathf.FloorToInt(currentTime / 60);
@@ -32,6 +34,7 @@ public class timerTT : MonoBehaviour
 
     public TextMeshProUGUI timerText;
 
+    // Initialize the current time
     public void Initialize()
     {
         currentTime = 0f;
@@ -39,14 +42,9 @@ public class timerTT : MonoBehaviour
     }
 
 
+    // function to stop or freeze timer 
     public void StopTimer()
     {
         isRunning = false;
     }
-
-    public float GetTime()
-    {
-        return currentTime;
-    }
-
 }
