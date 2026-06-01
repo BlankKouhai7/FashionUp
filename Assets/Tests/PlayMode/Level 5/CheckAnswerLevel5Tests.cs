@@ -113,9 +113,8 @@ public class CheckAnswerLevel5Tests
         checkAnswerChapter5.userAnswer = "";
 
         // initialise sprites
-        correctButtonSprite = Resources.Load<Sprite>("correctButton");
-        wrongButtonSprite = Resources.Load<Sprite>("wrongButton");
-        selectedButtonSprite = Resources.Load<Sprite>("selectedButton");
+        correctButtonSprite = Resources.Load<Sprite>("CorrectAnswer");
+        wrongButtonSprite = Resources.Load<Sprite>("WrongAnswer");
     }
 
     [TearDown]

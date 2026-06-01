@@ -38,14 +38,14 @@
         }, 
         {
             "type":"True or False",
-            "prompt": "Is the following suitable for Sportswear​:Moisture-wicking polyester​​",
+            "prompt": "Is the following suitable for sportswear​: moisture-wicking polyester?​​",
             "correctAnswer": "True"
         },
           {
             "type":"Multiple Choice",
             "prompt": "Which factor is NOT considered when choosing textiles for end use?​",
             "correctAnswer": "The designer’s favourite colour​",
-            "otherOptions": ["Performance","Comfort","Aethetic"]
+            "otherOptions": ["Performance","Comfort","Aesthetic"]
         },
         {
             "type":"Multiple Choice",

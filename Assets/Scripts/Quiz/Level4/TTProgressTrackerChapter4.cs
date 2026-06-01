@@ -48,7 +48,10 @@ public class TTProgressTrackerChapter4 : MonoBehaviour
 
     public void quitQuiz()
     {
+        // reset time and progress
+        timerTT.currentTime = 0f;
         progress = 1;
-        currentIndex = 0;
+        currentIndex= 0;
     }
+
 }

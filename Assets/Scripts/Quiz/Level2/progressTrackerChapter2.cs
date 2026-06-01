@@ -5,7 +5,7 @@ using UnityEngine.UI;
 
 public class progressTrackerChapter2 : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    // Initialize the variables for detecting the progress of the current user in the quiz. 
     public static int progress = 1;
     public static int currentScore = 0;
     public static int currentIndex= 0;
@@ -20,33 +20,28 @@ public class progressTrackerChapter2 : MonoBehaviour
 
     void Start()
     {
-        Debug.Log("Current Progress: " + progress2);
-        Debug.Log("Current Index" + currentIndex2);
-        Debug.Log(SceneManager.GetActiveScene().name);
-        Debug.Log(progress);
+        // The quiz page shall refresh everytime the user proceeds to the next question.
+        // However, the progress will change depending on the user's progress.
         checkAnswerChapter2.userAnswer2 = "";
         progressStatus.text = "Question: " + progress.ToString() + "/10";  
-        //quizPage.SetActive(true);
+        
+        // If the user is not finished, with the quiz, the quiz UI is always displayed.  
         if(progress <= 10)
         {
             quizPage.SetActive(true);
         }
     }
-
-    // Update is called once per frame
-    void Update()
-    {
-     
-    }
-
+    
+    // A function that is used to proceed to the next question
     public void nextQuestion()
     {
-        Debug.Log("Next Button Pressed");
+        // If the user is done with answering all of the questions, the UI changes. 
         if(progress >= 10 )
         {
             quizPage.SetActive(false);
             resultsPage.SetActive(true);
         }
+        // Otherwise, the user will continue to answer the questions until they finish 10 questions. 
         else
         {
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
@@ -57,9 +52,10 @@ public class progressTrackerChapter2 : MonoBehaviour
         }
     }
 
+    // Function to restart the quiz
     public void redoQuiz()
     {
-        // save quiz
+        // Reset variables and UI states
         currentScore = 0;
         progress = 1;
         currentIndex= 0;
@@ -70,7 +66,7 @@ public class progressTrackerChapter2 : MonoBehaviour
 
     public void quitQuiz()
     {
-        // save quiz
+        // Reset variables
         currentScore = 0;
         progress = 1;
         currentIndex= 0;

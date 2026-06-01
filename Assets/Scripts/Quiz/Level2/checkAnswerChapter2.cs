@@ -6,11 +6,11 @@ using UnityEngine.UI;
 
 public class checkAnswerChapter2 : MonoBehaviour
 {
+    // Initializing public variables for level 2's UI 
     public static int questionIndex;
     public TextAsset textJSON;
     public static string userAnswer2 ;
     public Button submitAnswer;
-
     public static Button selectedButton2;
     public Button option1;
     public Button option2;
@@ -21,11 +21,8 @@ public class checkAnswerChapter2 : MonoBehaviour
     public GameObject TorFalse;
     public Button trueButton;
     public Button falseButton;
-    //public GameObject TorFSection;
-    //public GameObject MCQSection;
-    //public GameObject imageBasedSection;
 
-    
+    // Initializing structure to fetch the data from the JSON files     
     [System.Serializable]
     public class question
     {
@@ -34,84 +31,81 @@ public class checkAnswerChapter2 : MonoBehaviour
         public string correctAnswer;
         public string[] otherOptions;
     }
-
+    // Store the data as an array in this object 
     [System.Serializable]
     public class quiz
     {
         public question[] QuizQuestions;
     }
-
+    
+    // This shall be used for the submit button. 
+    // It shall validate the user's answer from the value in the selectedButton variable
+    // Change the UI based on whether user gets the answer correct or wrong
     public void checkAnswers2()
     {
+        // Fetch questions from JSON file
         quiz quizQuestions = JsonUtility.FromJson<quiz>(textJSON.text);
-        Debug.Log("Answer: " + userAnswer2);
-        Debug.Log("Selected Button: " + selectedButton2);
-        ColorBlock clr = selectedButton2.colors;
+        
+        // If the user did not answer anything, DO NOT DO ANYTHING
         if(selectedButton2 == null || userAnswer2 == "")
         {
             Debug.Log("No Answer is Displayed");
             return;
         }
+        
         else
         {
-            //if(userAnswer == quizQuestions.QuizQuestions[questionIndex].correctAnswer)
+            // If the answer is correct
             if(checkSame(userAnswer2,quizQuestions.QuizQuestions[questionIndex].correctAnswer))
             {
-                // indicate that the answer is correct
-                Debug.Log("Correct Answer");
-                clr.normalColor = Color.green;
-                clr.disabledColor = Color.green;
+                // provide indicator that the answer is correct
                 progressTrackerChapter2.currentScore += 1;
-                selectedButton2.image.sprite = Resources.Load<Sprite>("correctButton");
+                selectedButton2.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
             }
+            //If the answer is wrong  
             else
             {
-                //if(quizQuestions.QuizQuestions[questionIndex].type == "True or False")
-                //if(TorFSection.activeSelf == true)
+                // If the type of the current question is a true-or-false question
                 if(determineType(quizQuestions.QuizQuestions[questionIndex].type) == "True or False")
                 {
-                    Debug.Log("Type of question: "  + quizQuestions.QuizQuestions[questionIndex].type);
+                    // If the user answers false and it is wrong
                     if(userAnswer2 == falseButton.GetComponentInChildren<TextMeshProUGUI>().text)
                     {
-                        falseButton.image.sprite = Resources.Load<Sprite>("wrongButton");
-                        trueButton.image.sprite = Resources.Load<Sprite>("correctButton");
+                        // Change button sprites
+                        falseButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+                        trueButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
                     }
+                    // vice-versa
                     else
                     {
-                        trueButton.image.sprite = Resources.Load<Sprite>("wrongButton");
-                        falseButton.image.sprite = Resources.Load<Sprite>("correctButton");   
+                        // Change button sprites
+                        trueButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+                        falseButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");   
                     }
+                    // Deactivate the buttons, because the user just answered the question
                     trueButton.interactable = false;
                     falseButton.interactable = false;
                 }
-                // indicate that the answer is wrong 
-                //Debug.Log("Wrong Answer");
-                //clr.normalColor = Color.red;
-                //clr.disabledColor = Color.red;
-                // Highlighting the correct answer from 
-                //else if(quizQuestions.QuizQuestions[questionIndex].type == "Multiple Choice" || quizQuestions.QuizQuestions[questionIndex].type == "Image-based")
+                // If the type of the current question is a multiple-choice question or an image-based question
                 else if(determineType(quizQuestions.QuizQuestions[questionIndex].type) == "Multiple Choice" || determineType(quizQuestions.QuizQuestions[questionIndex].type) == "Image-based")
                 {
-                    Debug.Log("Type of question: "  + quizQuestions.QuizQuestions[questionIndex].type);
                     // find and highlight the correct answer
                     List<Button> options = new List<Button>();
                     options.Add(option1);
                     options.Add(option2);
                     options.Add(option3);
                     options.Add(option4);
+                    // change sprites
                     Button correctAns = options.Find(ans => ans.GetComponentInChildren<TextMeshProUGUI>().text == quizQuestions.QuizQuestions[questionIndex].correctAnswer);
-                    Debug.Log("Correct Answer: "+correctAns);
-                    ColorBlock supposedlyCorrect = correctAns.colors;
-                    supposedlyCorrect.normalColor = Color.green;
-                    supposedlyCorrect.disabledColor = Color.green;
-                    correctAns.colors = supposedlyCorrect;
-                    selectedButton2.image.sprite = Resources.Load<Sprite>("wrongButton");
-                    correctAns.image.sprite = Resources.Load<Sprite>("correctButton");
+                    selectedButton2.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+                    correctAns.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
                 }
             }
-        selectedButton2.colors = clr;
+        // User can proceed to the next question by showing the "Next" button
         nextButton.gameObject.SetActive(true);
         submitAnswer.gameObject.SetActive(false);
+
+         // Deactivate the buttons, because the user just answered the question
         option1.interactable = false;
         option2.interactable = false;
         option3.interactable = false;
@@ -122,32 +116,33 @@ public class checkAnswerChapter2 : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        // On the start of the scene render, it will display their initial score of the quiz (which is 0). 
         scoreStatus.text = "Score: " + progressTrackerChapter2.currentScore.ToString(); 
-   
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-        
     }
 
     void FixedUpdate()
     {
+        // Everytime the user gets the answer correctly and proceeds to the next question, they will increase the score by 1.
+        // The UI will update everytime the user answers correctly using FixedUpdate().
         scoreStatus.text = "Score: " + progressTrackerChapter2.currentScore.ToString(); 
     }
 
-     public string determineType(String type)
+    // A function to determine the type of question.
+    public string determineType(String type)
     {
+        // Initialize final value
         string final = "Multiple Choice"; 
+        // If the type of question is a multiple-choice question.
         if(type == "Multiple Choice")
         {
             final = "Multiple Choice";
         }
+        // If the type of question is a image-based question. 
         else if(type == "Image-based")
         {
             final = "Image-based"; 
         }
+        // If the type of question is a true or false question. 
         else if (type == "True or False")
         {
             final = "True or False";
@@ -155,6 +150,7 @@ public class checkAnswerChapter2 : MonoBehaviour
         return final;
     }
 
+    // A function for assisting in validating the user answer with the JSON file's.
     public bool checkSame(string inputAns, string correctAns)
     {
         if(inputAns == correctAns)

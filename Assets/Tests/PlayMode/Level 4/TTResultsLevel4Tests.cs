@@ -36,8 +36,8 @@ public class TTResultsLevel4Tests
 
     private Sprite rustySprite;
 
-    [SetUp]
-    public void SetUp()
+    [UnitySetUp]
+    public IEnumerator SetUp()
     {
         if (resultsGO != null)
         {
@@ -78,6 +78,7 @@ public class TTResultsLevel4Tests
 
         mockResults.gameObject.SetActive(false);
 
+        yield return new WaitForSeconds(1f);
     }
 
     // runs at the end, after all tests have run
@@ -123,7 +124,7 @@ public class TTResultsLevel4Tests
 
         // Assert
         Assert.IsNotEmpty(mockResults.feedback.text);
-        Assert.True(mockResults.timeTaken.text.Contains("Your time is: 00:00"));
+        Assert.True(mockResults.timeTaken.text.Contains("Your time was: 00:00"));
         Assert.True(mockResults.fastestTime.text.Contains("Your fastest time is: "));
 
     }
