@@ -29993,7 +29993,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   rotatingMedals: []
-  diamondMedalSprite: {fileID: 21300000, guid: 08b4d19e888efbb448a5708c2d74a2a8, type: 3}
+  diamondMedalSprite: {fileID: 21300000, guid: 4664994ad69259342b383c66f12f9a48, type: 3}
   goldMedalSprite: {fileID: 21300000, guid: 8ae05ea39ed08294b9a9e0ecbec35524, type: 3}
   silverMedalSprite: {fileID: 21300000, guid: f0d42768caa24ba43bca734c529c03de, type: 3}
   bronzeMedalSprite: {fileID: 21300000, guid: 4bf8441cc4d049445bb27072d74cab91, type: 3}
