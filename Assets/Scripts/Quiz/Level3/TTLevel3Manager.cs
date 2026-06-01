@@ -7,7 +7,7 @@ using UnityEngine.UI;
 
 public class TTLevel3Manager : MonoBehaviour
 {
-
+    // Initializing structure to fetch the data from the JSON files     
     [System.Serializable]
     public class question
     {
@@ -17,12 +17,15 @@ public class TTLevel3Manager : MonoBehaviour
         public int maximumValue;
         public string image; 
     }
-
+    
+    // Store the data as an array in this object 
     [System.Serializable]
     public class level3Quiz
     {
         public question[] chapter3Questions;
     }
+    
+    // Initializing public variables for level 3's UI 
     public TextAsset textJSON;
 
     public Button increaseButton;
@@ -32,14 +35,9 @@ public class TTLevel3Manager : MonoBehaviour
     public TextMeshProUGUI instructionText;
     public TextMeshProUGUI resultText;
     public Image photoPlaceholder;
-
-    private int minValue;
-    private int maxValue;
     public Button submitButton;
     public Button nextButton;
     private bool hasAnswered;
-    //private bool exceedLimit;
-
     public GameObject helpPanel;
 
     public Button helpButton;
@@ -47,61 +45,57 @@ public class TTLevel3Manager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        // turn of instruction panel
         helpPanel.SetActive(false);
+
+        // initialize variables 
         hasAnswered = false;
-        //exceedLimit = false;
         currentValue = 10;
         valueText.text = currentValue.ToString();
+        
+        // adding functionality to the gameobjects
         increaseButton.onClick.AddListener(increaseValue);
         decreaseButton.onClick.AddListener(decreaseValue);
-        minValue = 0; 
-        maxValue = 20;
 
-        // displaying the instructions 
-         Debug.Log(textJSON.text);
-        level3Quiz quizQuestions = JsonUtility.FromJson<level3Quiz>(textJSON.text);
-       
+        // displaying the question and image on start of render 
+        level3Quiz quizQuestions = JsonUtility.FromJson<level3Quiz>(textJSON.text);       
         instructionText.text = quizQuestions.chapter3Questions[TTprogressTrackerLevel3.currentIndex].instructions;
 
         // display pictures
-        //Debug.Log(quizQuestions.chapter3Questions[progressTrackerLevel3.currentIndex].image);
         photoPlaceholder.sprite = Resources.Load<Sprite>("level3Pictures/"+ quizQuestions.chapter3Questions[TTprogressTrackerLevel3.currentIndex].image);
         
+        // Give functionality for submit button. 
         submitButton.gameObject.SetActive(false);
         submitButton.onClick.AddListener(checkAnswer);
-
-
-        //helpButton.onClick.AddListener(showPanel);
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-       
-    }
     void FixedUpdate()
     {
         // if the user already answered 
         if (hasAnswered == true)
         {
-           increaseButton.interactable = false;
-           decreaseButton.interactable = false; 
+            // deactivate the buttons accept "next" button
+            increaseButton.interactable = false;
+            decreaseButton.interactable = false; 
         }
         else
         {
              valueText.text = currentValue.ToString();
         
-        // check if the current value exceeds upper limit and lower limit 
+            // check if the current value exceeds upper limit and lower limit 
         if( upperBoundLimit(20, Int32.Parse(valueText.text))== true)
         {
+            // deactivate the increase button
             increaseButton.interactable = false;
         }
         else if (lowerBoundLimit(0, Int32.Parse(valueText.text))== true)
         {
+            // deactivate the decrease button 
             decreaseButton.interactable = false;
         }
         else
         {
+            // default
             increaseButton.interactable = true;
             decreaseButton.interactable = true;
         }
@@ -111,52 +105,43 @@ public class TTLevel3Manager : MonoBehaviour
             hidePanel();
         }
         }
-       
     }
 
     // increase current value 
     public void increaseValue()
     {
-        //Debug.Log("Add value by 1");
         this.currentValue += 1;
-        //Debug.Log("Current Value: " + this.currentValue.ToString());
         submitButton.gameObject.SetActive(true);
-
     }
 
     // decrease current value
     public void decreaseValue()
     {
-        //Debug.Log("Reduce value by 1");
         this.currentValue -= 1;
-        //Debug.Log("Current Value: " + this.currentValue.ToString());
         submitButton.gameObject.SetActive(true);
     }
 
     // check answer 
     public void checkAnswer()
     {
+        // Fetch Json file 
         hasAnswered = true;
-        //increaseButton.interactable = false;
-        //decreaseButton.interactable = false;
         int userAnswer = Int32.Parse(valueText.text);
         level3Quiz quizQuestions = JsonUtility.FromJson<level3Quiz>(textJSON.text);
-        //resultText.text = "The correct answer is " + quizQuestions.chapter3Questions[TTprogressTrackerLevel3.currentIndex].correctValue;
-
         if(userAnswer == quizQuestions.chapter3Questions[TTprogressTrackerLevel3.currentIndex].correctValue)
         {
-            
+            // For time trials, if the user gets a correct answer, the text of the user's input will be turned to a purple colour
+            // AND the progress will increase by one 
             valueText.color = new Color(255f/255f, 138f/255f, 255f/255f);
-            //progressTrackerLevel3.currentScore += 1;
             TTprogressTrackerLevel3.progress += 1;
             TTprogressTrackerLevel3.currentIndex += 1;
-           // Debug.Log("current index: " + TTprogressTrackerLevel3.currentIndex);
-            //Debug.Log("current index: " + TTprogressTrackerLevel3.progress);
             resultText.text = "Correct Answer"; 
 
         }
         else
         {
+            // If the user gets the answer wrong, the text of the user's input will be set to a red colour
+            // AND the progress will not increase. 
             valueText.color = new Color(233f/255f,118f/255f,111f/255f);
             resultText.text = "Wrong Answer";
         }
@@ -219,11 +204,13 @@ public class TTLevel3Manager : MonoBehaviour
         }
     }
 
+    // For unit testing
     public int getCurrentValue()
     {
         return this.currentValue;
     }
 
+    // For unit testing 
     public void setCurrentValue(int val)
     {
         this.currentValue = val; 

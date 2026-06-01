@@ -7,7 +7,7 @@ using UnityEngine.UI;
 
 public class Level3Manager : MonoBehaviour
 {
-
+    // Initializing structure to fetch the data from the JSON files     
     [System.Serializable]
     public class question
     {
@@ -18,13 +18,15 @@ public class Level3Manager : MonoBehaviour
         public string image; 
     }
 
+    // Store the data as an array in this object 
     [System.Serializable]
     public class level3Quiz
     {
         public question[] chapter3Questions;
     }
-    public TextAsset textJSON;
 
+    // Initializing public variables for level 3's UI 
+    public TextAsset textJSON;
     public Button increaseButton;
     public Button decreaseButton;
     public TextMeshProUGUI valueText;
@@ -32,84 +34,72 @@ public class Level3Manager : MonoBehaviour
     public TextMeshProUGUI instructionText;
     public TextMeshProUGUI resultText;
     public Image photoPlaceholder;
-
-    private int minValue;
-    private int maxValue;
     public Button submitButton;
     public Button nextButton;
     private bool hasAnswered;
-    //private bool exceedLimit;
-
     public GameObject helpPanel;
-
     public Button helpButton;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        // turn of instruction panel
         helpPanel.SetActive(false);
+
+        // initialize variables 
         hasAnswered = false;
-        //exceedLimit = false;
         currentValue = 10;
         valueText.text = currentValue.ToString();
+        
+        // adding functionality to the gameobjects
         increaseButton.onClick.AddListener(increaseValue);
         decreaseButton.onClick.AddListener(decreaseValue);
-        minValue = 0; 
-        maxValue = 20;
 
-        // displaying the instructions 
-         Debug.Log(textJSON.text);
+        // displaying the question and image on start of render 
         level3Quiz quizQuestions = JsonUtility.FromJson<level3Quiz>(textJSON.text);
-       
         instructionText.text = quizQuestions.chapter3Questions[progressTrackerLevel3.currentIndex].instructions;
-
         // display pictures
-        //Debug.Log(quizQuestions.chapter3Questions[progressTrackerLevel3.currentIndex].image);
         photoPlaceholder.sprite = Resources.Load<Sprite>("level3Pictures/"+ quizQuestions.chapter3Questions[progressTrackerLevel3.currentIndex].image);
         
+        // Give functionality for submit button. 
         submitButton.gameObject.SetActive(false);
         submitButton.onClick.AddListener(checkAnswer);
-
-
-        //helpButton.onClick.AddListener(showPanel);
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-       
-    }
     void FixedUpdate()
     {
         // if the user already answered 
         if (hasAnswered == true)
         {
+            // deactivate the buttons accept "next" button
            increaseButton.interactable = false;
            decreaseButton.interactable = false; 
         }
         else
         {
-             valueText.text = currentValue.ToString();
-        
-        // check if the current value exceeds upper limit and lower limit 
-        if( upperBoundLimit(20, Int32.Parse(valueText.text))== true)
-        {
-            increaseButton.interactable = false;
-        }
-        else if (lowerBoundLimit(0, Int32.Parse(valueText.text))== true)
-        {
-            decreaseButton.interactable = false;
-        }
-        else
-        {
-            increaseButton.interactable = true;
-            decreaseButton.interactable = true;
-        }
-        // hides the panel when the user taps any parts of the screen AND the info panel is active
-        if(helpPanel.activeSelf == true && detectInput())
-        {
-            hidePanel();
-        }
+            valueText.text = currentValue.ToString();
+            // check if the current value exceeds upper limit and lower limit 
+            if( upperBoundLimit(20, Int32.Parse(valueText.text))== true)
+            {
+                // deactivate the increase button
+                increaseButton.interactable = false;
+            }
+            else if (lowerBoundLimit(0, Int32.Parse(valueText.text))== true)
+            {
+                // deactivate the decrease button 
+                decreaseButton.interactable = false;
+            }
+            else
+            {
+                // default 
+                increaseButton.interactable = true;
+                decreaseButton.interactable = true;
+            }
+            // hides the panel when the user taps any parts of the screen AND the info panel is active
+            if(helpPanel.activeSelf == true && detectInput())
+            {
+                hidePanel();
+            }
         }
        
     }
@@ -117,19 +107,14 @@ public class Level3Manager : MonoBehaviour
     // increase current value 
     public void increaseValue()
     {
-        //Debug.Log("Add value by 1");
         this.currentValue += 1;
-        //Debug.Log("Current Value: " + this.currentValue.ToString());
         submitButton.gameObject.SetActive(true);
-
     }
 
     // decrease current value
     public void decreaseValue()
     {
-        //Debug.Log("Reduce value by 1");
         this.currentValue -= 1;
-        //Debug.Log("Current Value: " + this.currentValue.ToString());
         submitButton.gameObject.SetActive(true);
     }
 
@@ -137,18 +122,21 @@ public class Level3Manager : MonoBehaviour
     public void checkAnswer()
     {
         hasAnswered = true;
-        //increaseButton.interactable = false;
-        //decreaseButton.interactable = false;
         int userAnswer = Int32.Parse(valueText.text);
+        // Fetch Json files 
         level3Quiz quizQuestions = JsonUtility.FromJson<level3Quiz>(textJSON.text);
+        // Comparing the value of the user's answer with the answer from the JSON file 
+        // If they are correct
         if(userAnswer == quizQuestions.chapter3Questions[progressTrackerLevel3.currentIndex].correctValue)
         {
-            
+            // change the indicator of the user input to purple 
             valueText.color = new Color(255f/255f, 138f/255f, 255f/255f);
+            // current score increases 
             progressTrackerLevel3.currentScore += 1;
         }
         else
         {
+            // change the indicator of the user input to red
             valueText.color = new Color(233f/255f,118f/255f,111f/255f);
         }
         resultText.text = "The correct answer is " + quizQuestions.chapter3Questions[progressTrackerLevel3.currentIndex].correctValue;
@@ -184,7 +172,6 @@ public class Level3Manager : MonoBehaviour
     // Show info panel
     public void showPanel()
     {
-        Debug.Log("Show Panel");
         helpPanel.SetActive(true);
     }
 
@@ -211,11 +198,13 @@ public class Level3Manager : MonoBehaviour
         }
     }
 
+    // for unit testing
     public int getCurrentValue()
     {
         return this.currentValue;
     }
 
+    // for unit testing 
     public void setCurrentValue(int val)
     {
         this.currentValue = val; 
