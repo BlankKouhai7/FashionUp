@@ -62,7 +62,6 @@ public class TTquestionManager : MonoBehaviour
         // For 4 options : MCQ and image-based questions
         if(determineType(quizQuestions.QuizQuestions[TTProgressTracker.currentIndex].type) == "Multiple Choice" || determineType(quizQuestions.QuizQuestions[TTProgressTracker.currentIndex].type) == "Image-based")
         {
-            Debug.Log("4 Options");
             // For displaying questions
             // For MCQ type questions
             if(determineType(quizQuestions.QuizQuestions[TTProgressTracker.currentIndex].type) == "Multiple Choice")
@@ -103,7 +102,6 @@ public class TTquestionManager : MonoBehaviour
         // for 2 options 
         else
         {
-            Debug.Log("2 Options");
             MCQQuestionField.SetActive(true);
             ToFfield.SetActive(true);
 
