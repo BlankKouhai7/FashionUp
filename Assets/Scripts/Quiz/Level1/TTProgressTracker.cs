@@ -4,53 +4,50 @@ using UnityEngine.SceneManagement;
 
 public class TTProgressTracker : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    // Initialize the variables for detecting the progress of the current user in the quiz. 
     public static int progress = 1;
     public static int currentIndex= 0;
     public TextMeshProUGUI progressStatus; 
     public GameObject quizPage;
     public GameObject resultsPage;
     
-    //public timerTT stopwatch;
-
     void Start()
     {
-        Debug.Log(progress);
+        // The quiz page shall refresh everytime the user submits their answer and presses the "next" button.
+        // However, the progress will change depending on the user's progress.
         checkAnswer.userAnswer = "";
         progressStatus.text = "Question: " + progress.ToString() + "/10";  
-        //quizPage.SetActive(true);
+        // If the user is not finished, with the quiz, the quiz UI is always displayed.  
         if(progress <= 10)
         {
             quizPage.SetActive(true);
         }
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-    
-    }
-
-    
+    // A function that is used to proceed to the next question
 
     public void nextQuestion()
     {
+        // If the user is done with answering all of the questions, the UI changes. 
+        // For time trials, the timer will immediately deactivate and display the final result.
         if(progress > 10 )
         {
             timerTT.isRunning = false;
             quizPage.SetActive(false);
             resultsPage.SetActive(true);
         }
+        
+        // Otherwise, the user will continue to answer the questions until they finish 10 questions. 
         else
         {
-          
             SceneManager.LoadScene(SceneManager.GetActiveScene().name);
         }
     }
 
+    // Function to restart the quiz
     public void redoQuiz()
     {
-        // save quiz
+        // Reset variables and UI states
         progress = 1;
         currentIndex= 0;
         timerTT.currentTime = 0f;
@@ -62,7 +59,7 @@ public class TTProgressTracker : MonoBehaviour
 
     public void quitQuiz()
     {
-        // Reset time and progress
+        // Reset variables (time and progress)
         timerTT.currentTime = 0f;
         progress = 1;
         currentIndex= 0;
