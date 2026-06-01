@@ -19,7 +19,7 @@ public class TTresultsLevel2 : MonoBehaviour
     public Button restartLevel; 
     void Start()
     {
-        //score.text = "You Scored: " + progressTracker.currentScore.ToString();
+        //score.text = "You scored: " + progressTracker.currentScore.ToString();
         //highScore.text = "Your best score is: " ; 
         //Debug.Log(stopwatch.GetTime());
         updateTime();
@@ -49,7 +49,7 @@ public class TTresultsLevel2 : MonoBehaviour
         }
 
         feedback.text = getTimeFeedback(timerTT.currentTime);
-        timeTaken.text = "Your time is: " + GetFormattedTime(timerTT.currentTime);
+        timeTaken.text = "Your time was: " + GetFormattedTime(timerTT.currentTime);
 
         // Add time to level 2 time trial history
         HistoryManager.SaveNewEntry("Level2TimeHistory", timerTT.currentTime);
@@ -64,11 +64,11 @@ public class TTresultsLevel2 : MonoBehaviour
 
     public string getTimeFeedback(float time)
     {
-        if (time <= 15f) return "Blazing fast! The Platinum Grad Hat is yours : sharp, confident and textile-smart.";
-        else if (time <= 20f) return "Great job! You have earned the Gold T-shirt : a fast and well-structured performance.";
-        else if (time <= 25f) return "Solid speed! You have earned the Silver Cap : your textile skills are coming together.";
-        else if (time <= 30f) return "Just in time! You have earned the Bronze Bag : a steady step forward in Fashion Up.";
-        else return "You stayed with it! The Yarn icon is yours : every thread of knowledge counts.";
+        if (time <= 15f) return "Blazing fast! The Platinum Grad Hat is yours. \nSharp, confident and textile-smart.";
+        else if (time <= 20f) return "Great job! You have earned the Gold T-shirt. \nA fast and well-structured performance.";
+        else if (time <= 25f) return "Solid speed! You have earned the Silver Cap. \nYour textile skills are coming together.";
+        else if (time <= 30f) return "Just in time! You have earned the Bronze Bag. \nA steady step forward in Fashion Up.";
+        else return "You stayed with it! The Yarn icon is yours. \nEvery thread of knowledge counts.";
     }
 
 

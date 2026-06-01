@@ -15,7 +15,7 @@ public class TTResultsChapter4 : MonoBehaviour
         updateTime();
 
         if (timeTaken != null)
-            timeTaken.text = "Your time is: " + GetFormattedTime(timerTT.currentTime);
+            timeTaken.text = "Your time was: " + GetFormattedTime(timerTT.currentTime);
 
         if (fastestTime != null)
             fastestTime.text = "Your fastest time is: " + GetFormattedTime(PlayerPrefs.GetFloat("Level4BestTime"));
@@ -42,11 +42,11 @@ public class TTResultsChapter4 : MonoBehaviour
 
     public string getTimeFeedback(float time)
     {
-        if (time <= 15f) return "Blazing fast! The Platinum Grad Hat is yours : sharp, confident and textile-smart.";
-        if (time <= 20f) return "Great job! You have earned the Gold T-shirt : a fast and well-structured performance.";
-        if (time <= 25f) return "Solid speed! You have earned the Silver Cap : your textile skills are coming together.";
-        if (time <= 30f) return "Just in time! You have earned the Bronze Bag : a steady step forward in Fashion Up.";
-        return "You stayed with it! The Yarn icon is yours : every thread of knowledge counts.";
+        if (time <= 15f) return "Blazing fast! The Platinum Grad Hat is yours. \nSharp, confident and textile-smart.";
+        if (time <= 20f) return "Great job! You have earned the Gold T-shirt. \nA fast and well-structured performance.";
+        if (time <= 25f) return "Solid speed! You have earned the Silver Cap. \nYour textile skills are coming together.";
+        if (time <= 30f) return "Just in time! You have earned the Bronze Bag. \nA steady step forward in Fashion Up.";
+        return "You stayed with it! The Yarn icon is yours. \nEvery thread of knowledge counts.";
     }
 
     public string GetFormattedTime(float time)
