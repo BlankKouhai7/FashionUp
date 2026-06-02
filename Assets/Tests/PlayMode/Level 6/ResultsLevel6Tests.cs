@@ -272,7 +272,7 @@ public class ResultsLevel6Tests
         Debug.Log(feedbackText2);
 
         // Assert
-        Assert.True(feedbackText1.Contains("A perfect score!"));
+        Assert.True(feedbackText1.Contains("Perfect!"));
         Assert.True(feedbackText2.Contains("Great work"));
 
 
