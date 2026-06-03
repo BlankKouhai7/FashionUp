@@ -1121,7 +1121,7 @@ PrefabInstance:
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_SpriteState.m_SelectedSprite
       value: 
-      objectReference: {fileID: 3340238675223402174, guid: 72ab4d59506d24223b46eb1fcc0e1e7d, type: 3}
+      objectReference: {fileID: 9093235980811339148, guid: d84e10432cd5a4849ad0e6b63a8417c2, type: 3}
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -1914,7 +1914,7 @@ PrefabInstance:
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_SpriteState.m_SelectedSprite
       value: 
-      objectReference: {fileID: 3340238675223402174, guid: 72ab4d59506d24223b46eb1fcc0e1e7d, type: 3}
+      objectReference: {fileID: 9093235980811339148, guid: d84e10432cd5a4849ad0e6b63a8417c2, type: 3}
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -2396,7 +2396,7 @@ PrefabInstance:
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_SpriteState.m_SelectedSprite
       value: 
-      objectReference: {fileID: 3340238675223402174, guid: 72ab4d59506d24223b46eb1fcc0e1e7d, type: 3}
+      objectReference: {fileID: 9093235980811339148, guid: d84e10432cd5a4849ad0e6b63a8417c2, type: 3}
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -3162,7 +3162,7 @@ PrefabInstance:
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_SpriteState.m_SelectedSprite
       value: 
-      objectReference: {fileID: 3340238675223402174, guid: 72ab4d59506d24223b46eb1fcc0e1e7d, type: 3}
+      objectReference: {fileID: 9093235980811339148, guid: d84e10432cd5a4849ad0e6b63a8417c2, type: 3}
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -4858,7 +4858,7 @@ PrefabInstance:
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_SpriteState.m_SelectedSprite
       value: 
-      objectReference: {fileID: 3340238675223402174, guid: 72ab4d59506d24223b46eb1fcc0e1e7d, type: 3}
+      objectReference: {fileID: 9093235980811339148, guid: d84e10432cd5a4849ad0e6b63a8417c2, type: 3}
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -5120,7 +5120,7 @@ PrefabInstance:
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_SpriteState.m_SelectedSprite
       value: 
-      objectReference: {fileID: 3340238675223402174, guid: 72ab4d59506d24223b46eb1fcc0e1e7d, type: 3}
+      objectReference: {fileID: 9093235980811339148, guid: d84e10432cd5a4849ad0e6b63a8417c2, type: 3}
     - target: {fileID: 3879044660519386284, guid: 581bee623382c4654b6e9705884d4e43, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
