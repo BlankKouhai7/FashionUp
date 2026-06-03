@@ -63,6 +63,7 @@ public class TTcheckAnswerChapter4 : MonoBehaviour
             // Time Trial feature: wrong MCQ answers do not reveal the correct option.
             Debug.Log("Wrong Answer");
             selectedButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+            selectedButton.GetComponentInChildren<TextMeshProUGUI>().color = new Color(0f/255f,0f/255f,0f/255f);
         }
 
         if (nextButton != null) nextButton.gameObject.SetActive(true);

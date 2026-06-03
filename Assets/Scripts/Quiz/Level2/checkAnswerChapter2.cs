@@ -73,6 +73,7 @@ public class checkAnswerChapter2 : MonoBehaviour
                     {
                         // Change button sprites
                         falseButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+                        falseButton.GetComponentInChildren<TextMeshProUGUI>().color = new Color(0f/255f,0f/255f,0f/255f);
                         trueButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
                     }
                     // vice-versa
@@ -80,6 +81,7 @@ public class checkAnswerChapter2 : MonoBehaviour
                     {
                         // Change button sprites
                         trueButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+                        trueButton.GetComponentInChildren<TextMeshProUGUI>().color = new Color(0f/255f,0f/255f,0f/255f);
                         falseButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");   
                     }
                     // Deactivate the buttons, because the user just answered the question
@@ -98,6 +100,7 @@ public class checkAnswerChapter2 : MonoBehaviour
                     // change sprites
                     Button correctAns = options.Find(ans => ans.GetComponentInChildren<TextMeshProUGUI>().text == quizQuestions.QuizQuestions[questionIndex].correctAnswer);
                     selectedButton2.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+                    selectedButton2.GetComponentInChildren<TextMeshProUGUI>().color = new Color(0f/255f,0f/255f,0f/255f);
                     correctAns.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
                 }
             }

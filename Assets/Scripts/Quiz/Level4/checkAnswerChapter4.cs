@@ -60,6 +60,7 @@ public class checkAnswerChapter4 : MonoBehaviour
         {
             Debug.Log("Wrong Answer");
             selectedButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+            selectedButton.GetComponentInChildren<TextMeshProUGUI>().color = new Color(0f/255f,0f/255f,0f/255f);
 
             if (questionType == "True or False")
             {

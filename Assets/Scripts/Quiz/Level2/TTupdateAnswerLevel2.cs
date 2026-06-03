@@ -33,7 +33,7 @@ public class TTupdateAnswerLevel2 : MonoBehaviour
         }
         // Highlight the button the user selects by pressing that button. 
         TTcheckAnswerLevel2.selectedButton = GetComponent<Button>();
-        TTcheckAnswerLevel2.selectedButton.image.sprite = Resources.Load<Sprite>("Selected");
+        TTcheckAnswerLevel2.selectedButton.image.sprite = Resources.Load<Sprite>("SelectedFinal");
         TTcheckAnswerLevel2.userAnswer = GetComponentInChildren<TMP_Text>().text;
         submitButton.SetActive(true);
     }
