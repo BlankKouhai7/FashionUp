@@ -36,7 +36,7 @@ public class updateAnswerChapter2 : MonoBehaviour
         }
         // Highlight the button the user selects by pressing that button. 
         checkAnswerChapter2.selectedButton2 = GetComponent<Button>();
-        checkAnswerChapter2.selectedButton2.image.sprite = Resources.Load<Sprite>("Selected");
+        checkAnswerChapter2.selectedButton2.image.sprite = Resources.Load<Sprite>("SelectedFinal");
         checkAnswerChapter2.userAnswer2 = GetComponentInChildren<TMP_Text>().text;
         submitButton.SetActive(true);
     }
