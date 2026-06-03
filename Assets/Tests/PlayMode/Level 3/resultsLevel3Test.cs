@@ -67,11 +67,11 @@ public class ResultsLevel3Tests
 
         progressTrackerLevel3.currentScore = 0;
         
-        diamondSprite = Resources.Load<Sprite>("Diamond");
-        goldSprite = Resources.Load<Sprite>("Gold");
-        silverSprite = Resources.Load<Sprite>("Silver");
-        bronzeSprite = Resources.Load<Sprite>("Bronze");
-        rustySprite = Resources.Load<Sprite>("Rust");
+        diamondSprite = Resources.Load<Sprite>("Medals/Diamond");
+        goldSprite = Resources.Load<Sprite>("Medals/Gold");
+        silverSprite = Resources.Load<Sprite>("Medals/Silver");
+        bronzeSprite = Resources.Load<Sprite>("Medals/Bronze");
+        rustySprite = Resources.Load<Sprite>("Medals/Rust");
 
         mockResultsLevel3.gameObject.SetActive(false);
 
@@ -120,7 +120,7 @@ public class ResultsLevel3Tests
 
         // Assert
         Assert.IsNotEmpty(mockResultsLevel3.feedback.text);
-        Assert.True(mockResultsLevel3.score.text.Contains("You Scored: 0"));
+        Assert.True(mockResultsLevel3.score.text.Contains("You scored: 0"));
         Assert.True(mockResultsLevel3.highScore.text.Contains("Your best score is: "));
 
     }
@@ -268,7 +268,7 @@ public class ResultsLevel3Tests
         //Debug.Log(feedbackText2);
 
         // Assert
-        Assert.True(feedbackText1.Contains("A perfect score!"));
+        Assert.True(feedbackText1.Contains("Perfect!"));
         Assert.True(feedbackText2.Contains("Great work"));
 
 

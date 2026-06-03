@@ -456,7 +456,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "<size=42><b><color=#2f6264><align=\"center\">About FashionUp</align></color></b></size>\n\nFashion
+  m_text: "<size=42><b><color=#DED86E><align=\"center\">About FashionUp</align></color></b></size>\n\nFashion
     Up is a beginner-friendly, gamified learning app designed specifically for entry-level
     fashion and textile learners. The app supports learning by introducing the essential
     building blocks of textiles in an easy and engaging way.\u200B\n\nThrough interactive
@@ -472,16 +472,16 @@ MonoBehaviour:
     step by step.\u200B\n\nStart by selecting a level, read the short lesson, and
     then answer the quiz questions. Each correct answer earns points and unlocks
     the next challenge. You can replay levels anytime to improve your score and strengthen
-    your textile fundamentals.\u200B\n\n<size=42><b><color=#2f6264><align=\"center\">Acknowledgements
-    / Credits</align></color></b></size>\n\n<align=\"center\"><color=#2f6264><i><b>Authors,
+    your textile fundamentals.\u200B\n\n<size=42><b><color=#DED86E><align=\"center\">Acknowledgements
+    / Credits</align></color></b></size>\n\n<align=\"center\"><color=#DED86E><i><b>Authors,
     Designers, Writers and Concept Creators:</b></i></color>  \nMichelle Spencer 
-    \nMaria Spichkova \nRashmita Bardalai\nNauman Choudhry\nCarolina Quintero Rodriguez\n</align>\n\n<align=\"center\"><color=#2f6264><i><b>Software
+    \nMaria Spichkova \nRashmita Bardalai\nNauman Choudhry\nCarolina Quintero Rodriguez\n</align>\n\n<align=\"center\"><color=#DED86E><i><b>Software
     Engineering Team:</b></i></color>  \nJonathan Christopher Wenan  \nJulia Feliz
     Calpito  \nBhavitha Solipuram  \nKrishna Singh  \nHitarth Sanjaybhai Khakhar 
-    \nSoftware Engineering Capstone Project | Semester 1 2026 | RMIT University</align>\n\n<align=\"center\"><color=#2f6264><i><b>Fashion
+    \nSoftware Engineering Capstone Project | Semester 1 2026 | RMIT University</align>\n\n<align=\"center\"><color=#DED86E><i><b>Fashion
     & Textiles Content:</b></i></color>  \nRashmita Bardalai\nNauman Choudhry\nCarolina
-    Quintero Rodriguez</align>\n\n<align=\"center\"><color=#2f6264><i><b>Artwork:</b></i></color> 
-    \nRashmita Bardalai</align>\n\n<align=\"center\"><color=#2f6264><i><b>Audio:</b></i></color> 
+    Quintero Rodriguez</align>\n\n<align=\"center\"><color=#DED86E><i><b>Artwork:</b></i></color> 
+    \nRashmita Bardalai</align>\n\n<align=\"center\"><color=#DED86E><i><b>Audio:</b></i></color> 
     \n\u201CFashion Beauty House Music\u201D by INPLUSMUSIC, under a Royalty-Free
     Content License via Pixabay, https://pixabay.com/music/upbeat-fashion-beauty-house-music-330821/
     </align>\n"
@@ -493,8 +493,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4279639062
-  m_fontColor: {r: 0.08627451, g: 0.10980393, b: 0.08627451, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1087,7 +1087,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 950, y: 0}
+  m_SizeDelta: {x: 861, y: 0}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &2061150678
 MonoBehaviour:
@@ -1149,7 +1149,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 0a1c184fe5b77584390a10d31a362732, type: 3}
+  m_Sprite: {fileID: -3041668031251389390, guid: 80d23f2ff5cf13047a8956d11e586ef7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

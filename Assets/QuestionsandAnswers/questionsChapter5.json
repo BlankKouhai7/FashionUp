@@ -33,7 +33,7 @@
         },
         {
             "type": "True or False",
-            "prompt": "Functional textiles are designed to perform a specific task​",
+            "prompt": "Functional textiles are designed to perform a specific task.​",
             "correctAnswer": "True"
         },
         {

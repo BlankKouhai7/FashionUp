@@ -111,9 +111,8 @@ public class TTCheckAnswerLevel4Tests
         TTProgressTrackerChapter4.currentIndex = 0;
 
         // initialise sprites
-        correctButtonSprite = Resources.Load<Sprite>("correctButton");
-        wrongButtonSprite = Resources.Load<Sprite>("wrongButton");
-        selectedButtonSprite = Resources.Load<Sprite>("selectedButton");
+        correctButtonSprite = Resources.Load<Sprite>("CorrectAnswer");
+        wrongButtonSprite = Resources.Load<Sprite>("WrongAnswer");
     }
 
     [TearDown]

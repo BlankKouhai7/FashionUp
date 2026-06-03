@@ -17,7 +17,7 @@
         },
         {
             "type": "True or False",
-            "prompt": "Printing applies colour to specific areas only​",
+            "prompt": "Printing applies colour to specific areas only.​",
             "correctAnswer": "True"
         },
         {
@@ -48,7 +48,7 @@
         },
           {
             "type":"True or False",
-            "prompt": "Digital printing allows very detailed patterns​​",
+            "prompt": "Digital printing allows very detailed patterns.​​",
             "correctAnswer": "True"
         }
         ,

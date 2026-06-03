@@ -18,7 +18,7 @@ public class resultsChapter6 : MonoBehaviour
     void Start()
     {
         updateScore();
-        score.text = "You Scored: " + progressTrackerChapter6.currentScore.ToString();
+        score.text = "You scored: " + progressTrackerChapter6.currentScore.ToString();
         highScore.text = "Your best score is: " + PlayerPrefs.GetInt("Level6BestScore"); 
 
         if(progressTrackerChapter6.currentScore == 10)
@@ -61,11 +61,11 @@ public class resultsChapter6 : MonoBehaviour
         string feedbackSummary = score switch
         {
             
-            10 => "A perfect score! You have earned the Platinum Grad Hat : your textile knowledge is polished and ready to lead.", 
-            >= 9 => "Well done! You have earned the Gold T-shirt : your understanding of yarns, fabrics and structures is shining.", 
-            >= 7 => "Great work! You have earned the Silver Cap : your textile thinking is taking shape with style.", 
-            >= 5 => "Nice try! You have earned the Bronze Bag : you are carrying a strong foundation in textile knowledge.",
-            _ => "Good effort! You have earned the Yarn icon : keep spinning your textile knowledge into something stronger."
+            10 => "Perfect! You have earned the Platinum Grad Hat. \nYour knowledge is polished and ready to lead.", 
+            >= 9 => "Well done! You have earned the Gold T-shirt. \nYour textile knowledge is shining.", 
+            >= 7 => "Great work! You have earned the Silver Cap. \nYour textile thinking is taking shape with style.", 
+            >= 5 => "Nice try! You have earned the Bronze Bag. \nYou have a strong foundation in textile knowledge.",
+            _ => "Good effort! You have earned the Yarn icon. \nKeep spinning your textile knowledge."
         };
         return feedbackSummary;
     }

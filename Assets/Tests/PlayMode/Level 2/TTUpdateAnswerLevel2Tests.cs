@@ -104,8 +104,8 @@ public class TTUpdateAnswerLevel2Tests
         falseButtonTextGO.transform.SetParent(falseButtonGO.transform);
 
         // initialise sprites
-        normalButtonSprite = Resources.Load<Sprite>("normal_Button");
-        selectedButtonSprite = Resources.Load<Sprite>("selectedButton");
+        normalButtonSprite = Resources.Load<Sprite>("NormalButton");
+        selectedButtonSprite = Resources.Load<Sprite>("Selected");
 
     }
 
