@@ -36,7 +36,7 @@ public class updateAnswer : MonoBehaviour
         }
         // Highlight the button the user selects by pressing that button. 
         checkAnswer.selectedButton = GetComponent<Button>();
-        checkAnswer.selectedButton.image.sprite = Resources.Load<Sprite>("Selected");
+        checkAnswer.selectedButton.image.sprite = Resources.Load<Sprite>("SelectedFinal");
         checkAnswer.userAnswer = GetComponentInChildren<TMP_Text>().text;
         submitButton.SetActive(true);
     }
