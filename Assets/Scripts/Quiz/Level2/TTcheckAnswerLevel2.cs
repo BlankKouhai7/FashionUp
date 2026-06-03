@@ -71,6 +71,7 @@ public class TTcheckAnswerLevel2 : MonoBehaviour
                     {
                         // Change button sprites
                         falseButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+                        falseButton.GetComponentInChildren<TextMeshProUGUI>().color = new Color(0f/255f,0f/255f,0f/255f);
                     }
                     
                     // vice-versa
@@ -78,6 +79,8 @@ public class TTcheckAnswerLevel2 : MonoBehaviour
                     {
                         // Change button sprites
                         trueButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+                        trueButton.GetComponentInChildren<TextMeshProUGUI>().color = new Color(0f/255f,0f/255f,0f/255f);
+
                     }
                     // Deactivate the buttons, because the user just answered the question
                     trueButton.interactable = false;
@@ -89,6 +92,7 @@ public class TTcheckAnswerLevel2 : MonoBehaviour
                     // Provide indicator that the answer is wrong. 
                     // In time trials, the user will not progress if the answer is wrong.  
                     selectedButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+                    selectedButton.GetComponentInChildren<TextMeshProUGUI>().color = new Color(0f/255f,0f/255f,0f/255f);
                 }
             }
         
