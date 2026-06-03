@@ -27,7 +27,7 @@ public class TTUpdateAnswerChapter4 : MonoBehaviour
         }
 
         TTcheckAnswerChapter4.selectedButton = GetComponent<Button>();
-        TTcheckAnswerChapter4.selectedButton.image.sprite = Resources.Load<Sprite>("Selected");
+        TTcheckAnswerChapter4.selectedButton.image.sprite = Resources.Load<Sprite>("SelectedFinal");
         TTcheckAnswerChapter4.userAnswer = GetComponentInChildren<TMP_Text>().text;
 
         Debug.Log("Selected TT answer: " + TTcheckAnswerChapter4.userAnswer);
