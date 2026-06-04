@@ -44,7 +44,7 @@ public class updateAnswerChapter5 : MonoBehaviour
             }
         }
         checkAnswerChapter5.selectedButton = GetComponent<Button>();
-        checkAnswerChapter5.selectedButton.image.sprite = Resources.Load<Sprite>("Selected");
+        checkAnswerChapter5.selectedButton.image.sprite = Resources.Load<Sprite>("SelectedFinal");
         checkAnswerChapter5.userAnswer = GetComponentInChildren<TMP_Text>().text;
         Debug.Log(checkAnswerChapter5.userAnswer);
         Debug.Log(checkAnswerChapter5.selectedButton);

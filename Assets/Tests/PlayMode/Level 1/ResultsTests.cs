@@ -36,6 +36,8 @@ public class ResultsTests
 
     private Sprite rustySprite;
 
+    private int savedBestScore;
+
     [UnitySetUp]
     public IEnumerator SetUp()
     {
@@ -78,6 +80,8 @@ public class ResultsTests
 
         mockResults.gameObject.SetActive(false);
 
+        savedBestScore = PlayerPrefs.HasKey("Level1BestScore") ? PlayerPrefs.GetInt("Level1BestScore") : -1;
+
         yield return new WaitForSeconds(1f);
     }
 
@@ -95,6 +99,11 @@ public class ResultsTests
         // reset progressTracker static vars
         progressTracker.currentScore = 0;
 
+        // restore saved best score if exists
+        if (savedBestScore > -1)
+        {
+            PlayerPrefs.SetInt("Level1BestScore", savedBestScore);
+        }
     }
 
     [UnityTest]
@@ -131,7 +140,7 @@ public class ResultsTests
 
 
     [UnityTest]
-    public IEnumerator Start_SetsDiamondSpriteForScore10()
+    public IEnumerator Start_SetsDiamondSpriteForScore10_AndGivesCorrectFeedback()
     {
         // Arrange
 
@@ -151,11 +160,12 @@ public class ResultsTests
 
         // Assert
         Assert.AreEqual(diamondSprite, mockResults.medalFromScore.sprite);
+        Assert.True(mockResults.feedback.text.Contains("Perfect!"));
 
     }
 
     [UnityTest]
-    public IEnumerator Start_SetsGoldSpriteForScore9()
+    public IEnumerator Start_SetsGoldSpriteForScore9_AndGivesCorrectFeedback()
     {
         // Arrange
 
@@ -175,11 +185,12 @@ public class ResultsTests
 
         // Assert
         Assert.AreEqual(goldSprite, mockResults.medalFromScore.sprite);
+        Assert.True(mockResults.feedback.text.Contains("Well done!"));
 
     }
 
     [UnityTest]
-    public IEnumerator Start_SetsSilverSpriteForScore7()
+    public IEnumerator Start_SetsSilverSpriteForScore7_AndGivesCorrectFeedback()
     {
         // Arrange
 
@@ -199,10 +210,11 @@ public class ResultsTests
 
         // Assert
         Assert.AreEqual(silverSprite, mockResults.medalFromScore.sprite);
+        Assert.True(mockResults.feedback.text.Contains("Great work!"));
     }
 
     [UnityTest]
-    public IEnumerator Start_SetsBronzeSpriteForScore5()
+    public IEnumerator Start_SetsBronzeSpriteForScore5_AndGivesCorrectFeedback()
     {
         // Arrange
 
@@ -222,10 +234,11 @@ public class ResultsTests
 
         // Assert
         Assert.AreEqual(bronzeSprite, mockResults.medalFromScore.sprite);
+        Assert.True(mockResults.feedback.text.Contains("Nice try!"));
     }
 
     [UnityTest]
-    public IEnumerator Start_SetsRustSpriteForScore4()
+    public IEnumerator Start_SetsRustSpriteForScore4_AndGivesCorrectFeedback()
     {
         // Arrange
 
@@ -245,11 +258,12 @@ public class ResultsTests
 
         // Assert
         Assert.AreEqual(rustySprite, mockResults.medalFromScore.sprite);
+        Assert.True(mockResults.feedback.text.Contains("Good effort!"));
     }
 
 
     [Test]
-    public void addFeedback_ReturnsCorrectFeedbackText_BasedOnScore()
+    public void updateScore_UpdatesBestScore_IfCurrentScoreIsGreater()
     {
         // Arrange
 
@@ -261,21 +275,14 @@ public class ResultsTests
             SetUp();
         }
 
-        var score1 = 10;
-        var score2 = 8;
+        PlayerPrefs.SetInt("Level1BestScore", 9);
 
         // Act
-        var feedbackText1 = mockResults.addFeedback(score1);
-        var feedbackText2 = mockResults.addFeedback(score2);
-
-        Debug.Log(feedbackText1);
-        Debug.Log(feedbackText2);
+        progressTracker.currentScore = 10;
+        mockResults.updateScore();
 
         // Assert
-        Assert.True(feedbackText1.Contains("Perfect!"));
-        Assert.True(feedbackText2.Contains("Great work"));
-
-
+        Assert.AreEqual(10, PlayerPrefs.GetInt("Level1BestScore"));
     }
 
 }
