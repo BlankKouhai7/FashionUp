@@ -36,6 +36,8 @@ public class TTResultsLevel4Tests
 
     private Sprite rustySprite;
 
+    private float savedBestTime;
+
     [UnitySetUp]
     public IEnumerator SetUp()
     {
@@ -78,6 +80,8 @@ public class TTResultsLevel4Tests
 
         mockResults.gameObject.SetActive(false);
 
+        savedBestTime = PlayerPrefs.HasKey("Level4BestTime") ? PlayerPrefs.GetFloat("Level4BestTime") : -1f;
+
         yield return new WaitForSeconds(1f);
     }
 
@@ -94,6 +98,12 @@ public class TTResultsLevel4Tests
 
         // reset timerTT static vars
         timerTT.currentTime = 0f;
+
+        // restore saved best time if exists
+        if (savedBestTime > -1f)
+        {
+            PlayerPrefs.SetFloat("Level4BestTime", savedBestTime);
+        }
 
     }
 
@@ -271,6 +281,29 @@ public class TTResultsLevel4Tests
         Assert.AreEqual("00:15", formattedTime2);
         Assert.AreEqual("02:03", formattedTime3);
 
+    }
+
+    [Test]
+    public void updateTime_UpdatesBestTime_IfCurrentTimeIsShorter()
+    {
+        // Arrange
+
+        // its possible the game objs are still destroyed when this test runs
+        // since it is a coroutine, resulting in error. If game objs are still
+        // destroyed, rerun setup 
+        if (mockResults == null)
+        {
+            SetUp();
+        }
+
+        PlayerPrefs.SetFloat("Level4BestTime", 11f);
+
+        // Act
+        timerTT.currentTime = 10f;
+        mockResults.updateTime();
+
+        // Assert
+        Assert.AreEqual(10f, PlayerPrefs.GetFloat("Level4BestTime"));
     }
 
 }
