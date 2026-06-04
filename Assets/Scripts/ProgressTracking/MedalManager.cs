@@ -85,6 +85,12 @@ public class MedalManager : MonoBehaviour
     public void SetMedalImageByTime(Image medalImage, float timeInSeconds)
     {
         if (medalImage == null) return;
+        if (timeInSeconds < 0f)
+        {
+            medalImage.sprite = null;
+            medalImage.color  = new Color(1,1,1,0);
+            return;
+        }
 
         if      (timeInSeconds <= 15f) medalImage.sprite = diamondMedalSprite;
         else if (timeInSeconds <= 20f) medalImage.sprite = goldMedalSprite;
