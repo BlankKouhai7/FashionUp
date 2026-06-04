@@ -131,7 +131,7 @@ public class TTResultsLevel5Tests
 
 
     [UnityTest]
-    public IEnumerator Start_SetsDiamondSpriteFor15Seconds()
+    public IEnumerator Start_SetsDiamondSpriteFor15Seconds_AndGivesCorrectFeedback()
     {
         // Arrange
 
@@ -151,11 +151,12 @@ public class TTResultsLevel5Tests
 
         // Assert
         Assert.AreEqual(diamondSprite, mockResults.medalFromScore.sprite);
+        Assert.True(mockResults.feedback.text.Contains("Blazing fast!"));
 
     }
 
     [UnityTest]
-    public IEnumerator Start_SetsGoldSpriteFor20Seconds()
+    public IEnumerator Start_SetsGoldSpriteFor20Seconds_AndGivesCorrectFeedback()
     {
         // Arrange
 
@@ -175,11 +176,12 @@ public class TTResultsLevel5Tests
 
         // Assert
         Assert.AreEqual(goldSprite, mockResults.medalFromScore.sprite);
+        Assert.True(mockResults.feedback.text.Contains("Great job!"));
 
     }
 
     [UnityTest]
-    public IEnumerator Start_SetsSilverSpriteFor25Seconds()
+    public IEnumerator Start_SetsSilverSpriteFor25Seconds_AndGivesCorrectFeedback()
     {
         // Arrange
 
@@ -199,10 +201,11 @@ public class TTResultsLevel5Tests
 
         // Assert
         Assert.AreEqual(silverSprite, mockResults.medalFromScore.sprite);
+        Assert.True(mockResults.feedback.text.Contains("Solid speed!"));
     }
 
     [UnityTest]
-    public IEnumerator Start_SetsBronzeSpriteFor30Seconds()
+    public IEnumerator Start_SetsBronzeSpriteFor30Seconds_AndGivesCorrectFeedback()
     {
         // Arrange
 
@@ -222,10 +225,11 @@ public class TTResultsLevel5Tests
 
         // Assert
         Assert.AreEqual(bronzeSprite, mockResults.medalFromScore.sprite);
+        Assert.True(mockResults.feedback.text.Contains("Just in time!"));
     }
 
     [UnityTest]
-    public IEnumerator Start_SetsRustSpriteFor31Seconds()
+    public IEnumerator Start_SetsRustSpriteFor31Seconds_AndGivesCorrectFeedback()
     {
         // Arrange
 
@@ -245,38 +249,9 @@ public class TTResultsLevel5Tests
 
         // Assert
         Assert.AreEqual(rustySprite, mockResults.medalFromScore.sprite);
+        Assert.True(mockResults.feedback.text.Contains("You stayed with it!"));
     }
 
-
-    [Test]
-    public void getTimeFeedback_ReturnsCorrectFeedbackText_BasedOnTime()
-    {
-        // Arrange
-
-        // its possible the game objs are still destroyed when this test runs
-        // since it is a coroutine, resulting in error. If game objs are still
-        // destroyed, rerun setup 
-        if (mockResults == null)
-        {
-            SetUp();
-        }
-
-        var time1 = 15f;
-        var time2 = 20f;
-
-        // Act
-        var feedbackText1 = mockResults.getTimeFeedback(time1);
-        var feedbackText2 = mockResults.getTimeFeedback(time2);
-
-        Debug.Log(feedbackText1);
-        Debug.Log(feedbackText2);
-
-        // Assert
-        Assert.True(feedbackText1.Contains("Blazing fast!"));
-        Assert.True(feedbackText2.Contains("Great job!"));
-
-
-    }
 
     [Test]
     public void GetFormattedTime_FormatsTimeCorrectly()
