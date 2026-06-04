@@ -20,6 +20,7 @@ public class results : MonoBehaviour
         // update score 
         updateScore(); 
         
+        // Display final results 
         score.text = "You scored: " + progressTracker.currentScore.ToString();
         highScore.text = "Your best score is: "+  PlayerPrefs.GetInt("Level1BestScore"); 
         
@@ -31,7 +32,6 @@ public class results : MonoBehaviour
 
         // Add score to level 1 standard quiz history
         HistoryManager.SaveNewEntry("Level1ScoreHistory", progressTracker.currentScore);
-
     }
 
     public void updateScore()
