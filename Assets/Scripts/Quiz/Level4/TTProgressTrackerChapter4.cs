@@ -40,7 +40,8 @@ public class TTProgressTrackerChapter4 : MonoBehaviour
     }
 
     public void redoQuiz()
-    {
+    {   
+        timerTT.currentTime = 0f;
         progress = 1;
         currentIndex = 0;
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);

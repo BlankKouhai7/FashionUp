@@ -12,7 +12,7 @@ using System.Linq;
 public class UpdateAnswerLevel6Tests
 {
     
-    private updateAnswerChapter4 mockUpdateAnswer;
+    private updateAnswerChapter6 mockUpdateAnswer;
     
     private GameObject selectedButtonGO;
 
@@ -51,7 +51,7 @@ public class UpdateAnswerLevel6Tests
         // mock answer game objs 
         option1GO = new GameObject("Option1");
         option1GO.AddComponent<Image>();
-        option1GO.AddComponent<updateAnswerChapter4>();
+        option1GO.AddComponent<updateAnswerChapter6>();
         option1GO.transform.SetParent(mcqSectionGO.transform);
 
         option1TextGO = new GameObject("o1");
@@ -60,7 +60,7 @@ public class UpdateAnswerLevel6Tests
 
         option2GO = new GameObject("Option2");
         option2GO.AddComponent<Image>();
-        option2GO.AddComponent<updateAnswerChapter4>();
+        option2GO.AddComponent<updateAnswerChapter6>();
         option2GO.transform.SetParent(mcqSectionGO.transform);
 
         option2TextGO = new GameObject("o2");
@@ -69,7 +69,7 @@ public class UpdateAnswerLevel6Tests
 
         option3GO = new GameObject("Option3");
         option3GO.AddComponent<Image>();
-        option3GO.AddComponent<updateAnswerChapter4>();
+        option3GO.AddComponent<updateAnswerChapter6>();
         option3GO.transform.SetParent(mcqSectionGO.transform);
 
         option3TextGO = new GameObject("o3");
@@ -78,7 +78,7 @@ public class UpdateAnswerLevel6Tests
 
         option4GO = new GameObject("Option4");
         option4GO.AddComponent<Image>();
-        option4GO.AddComponent<updateAnswerChapter4>();
+        option4GO.AddComponent<updateAnswerChapter6>();
         option4GO.transform.SetParent(mcqSectionGO.transform);
 
         option4TextGO = new GameObject("o4");
@@ -87,7 +87,7 @@ public class UpdateAnswerLevel6Tests
 
         trueButtonGO = new GameObject("True");
         trueButtonGO.AddComponent<Image>();
-        trueButtonGO.AddComponent<updateAnswerChapter4>();
+        trueButtonGO.AddComponent<updateAnswerChapter6>();
         trueButtonGO.transform.SetParent(TorFSectionGO.transform);
 
         trueButtonTextGO = new GameObject("trueText");
@@ -96,7 +96,7 @@ public class UpdateAnswerLevel6Tests
 
         falseButtonGO = new GameObject("False");
         falseButtonGO.AddComponent<Image>();
-        falseButtonGO.AddComponent<updateAnswerChapter4>();
+        falseButtonGO.AddComponent<updateAnswerChapter6>();
         falseButtonGO.transform.SetParent(TorFSectionGO.transform);
 
         falseButtonTextGO = new GameObject("falseText");
@@ -105,7 +105,7 @@ public class UpdateAnswerLevel6Tests
 
         // initialise sprites
         normalButtonSprite = Resources.Load<Sprite>("NormalButton");
-        selectedButtonSprite = Resources.Load<Sprite>("Selected");
+        selectedButtonSprite = Resources.Load<Sprite>("SelectedFinal");
 
     }
 
@@ -127,8 +127,8 @@ public class UpdateAnswerLevel6Tests
         GameObject.DestroyImmediate(falseButtonGO);
 
         // reset static vars
-        checkAnswerChapter4.userAnswer = "";
-        checkAnswerChapter4.selectedButton = null;
+        checkAnswerChapter6.userAnswer = "";
+        checkAnswerChapter6.selectedButton = null;
     }
 
     [Test]
@@ -139,7 +139,7 @@ public class UpdateAnswerLevel6Tests
         Button option2Button = option2GO.AddComponent<Button>(); 
         Button option3Button = option3GO.AddComponent<Button>(); 
         Button option4Button = option4GO.AddComponent<Button>(); 
-        mockUpdateAnswer = selectedButton.GetComponent<updateAnswerChapter4>();
+        mockUpdateAnswer = selectedButton.GetComponent<updateAnswerChapter6>();
 
         mockUpdateAnswer.submitButton = submitButtonGO; 
         mockUpdateAnswer.mcqSection = mcqSectionGO; 
@@ -164,7 +164,7 @@ public class UpdateAnswerLevel6Tests
         // Arrange 
         Button selectedButton = trueButtonGO.AddComponent<Button>();
         Button falseButton = falseButtonGO.AddComponent<Button>();
-        mockUpdateAnswer = selectedButton.GetComponent<updateAnswerChapter4>();
+        mockUpdateAnswer = selectedButton.GetComponent<updateAnswerChapter6>();
 
         mockUpdateAnswer.submitButton = submitButtonGO;
         mockUpdateAnswer.mcqSection = mcqSectionGO;
@@ -188,7 +188,7 @@ public class UpdateAnswerLevel6Tests
         // Arrange
         option1TextGO.GetComponent<TextMeshProUGUI>().text = "Option 1";
         Button selectedButton = option1GO.AddComponent<Button>();
-        mockUpdateAnswer = selectedButton.GetComponent<updateAnswerChapter4>();
+        mockUpdateAnswer = selectedButton.GetComponent<updateAnswerChapter6>();
 
         mockUpdateAnswer.submitButton = submitButtonGO; 
         mockUpdateAnswer.mcqSection = mcqSectionGO; 
@@ -200,7 +200,7 @@ public class UpdateAnswerLevel6Tests
         mockUpdateAnswer.updateUserAnswer();
 
         // Assert
-        Assert.AreEqual("Option 1", checkAnswerChapter4.userAnswer);
+        Assert.AreEqual("Option 1", checkAnswerChapter6.userAnswer);
         Assert.True(mockUpdateAnswer.submitButton.activeSelf);
 
     }
@@ -210,7 +210,7 @@ public class UpdateAnswerLevel6Tests
     {
         // Arrange
         Button selectedButton = option1GO.AddComponent<Button>();
-        mockUpdateAnswer = selectedButton.GetComponent<updateAnswerChapter4>();
+        mockUpdateAnswer = selectedButton.GetComponent<updateAnswerChapter6>();
 
         Button testButton = option2GO.AddComponent<Button>();
 

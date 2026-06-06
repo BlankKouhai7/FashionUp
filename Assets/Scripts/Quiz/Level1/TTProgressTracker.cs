@@ -15,7 +15,7 @@ public class TTProgressTracker : MonoBehaviour
     {
         // The quiz page shall refresh everytime the user submits their answer and presses the "next" button.
         // However, the progress will change depending on the user's progress.
-        checkAnswer.userAnswer = "";
+        TTcheckAnswer.userAnswer = "";
         progressStatus.text = "Question: " + progress.ToString() + "/10";  
         // If the user is not finished, with the quiz, the quiz UI is always displayed.  
         if(progress <= 10)

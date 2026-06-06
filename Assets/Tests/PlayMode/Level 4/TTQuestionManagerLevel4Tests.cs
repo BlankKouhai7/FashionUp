@@ -63,6 +63,7 @@ public class TTQuestionManagerLevel4Tests
         }
 
         questionManagerGO = new GameObject("questionManager");
+        questionManagerGO.SetActive(false);
         mockQuestionManager = questionManagerGO.AddComponent<TTquestionManagerChapter4>();
 
         imageBasedQuestionGO = new GameObject("imageBasedQuestion");
@@ -89,18 +90,22 @@ public class TTQuestionManagerLevel4Tests
         option1GO = new GameObject("Option1");
         option1GO.AddComponent<Image>();
         mockQuestionManager.option1 = option1GO.AddComponent<Button>();
+        mockQuestionManager.option1.transform.position = new Vector3(1, 2, 3);
 
         option2GO = new GameObject("Option2");
         option2GO.AddComponent<Image>();
         mockQuestionManager.option2 = option2GO.AddComponent<Button>();
+        mockQuestionManager.option2.transform.position = new Vector3(1, 2, 3);
 
         option3GO = new GameObject("Option3");
         option3GO.AddComponent<Image>();
         mockQuestionManager.option3 = option3GO.AddComponent<Button>();
+        mockQuestionManager.option3.transform.position = new Vector3(1, 2, 3);
 
         option4GO = new GameObject("Option4");
         option4GO.AddComponent<Image>();
         mockQuestionManager.option4 = option4GO.AddComponent<Button>();
+        mockQuestionManager.option4.transform.position = new Vector3(1, 2, 3);
 
         mockQuestionManager.MCQField = new GameObject("MCQField");
 

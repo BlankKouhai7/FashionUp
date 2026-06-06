@@ -66,6 +66,8 @@ public class Level3ManagerTest
         // initialize static functions 
         progressTrackerLevel3.currentIndex = 0;
 
+        mockLevel3Manager.gameObject.SetActive(false);
+
         // initialize expected colour of texts
         //correctAnswerText.color = new Color(55f/255f, 53f/255f, 145f/255f);
         //wrongAnswerText.color = new Color(233f/255f,118f/255f,111f/255f);
@@ -201,14 +203,12 @@ public class Level3ManagerTest
         mockLevel3Manager.valueText.text = "10";
         progressTrackerLevel3.currentIndex = 0;
         
-        
-        
         //Act
         Color expectedColor = new Color(233f/255f,118f/255f,111f/255f);
         mockLevel3Manager.checkAnswer();
 
         //Assert 
-        Assert.AreEqual(valueTextTest.GetComponent<TextMeshProUGUI>().color ,expectedColor);
+        Assert.AreEqual(valueTextTest.GetComponent<TextMeshProUGUI>().color, expectedColor);
     }
 
     // check whether the help panel is activated
@@ -241,5 +241,69 @@ public class Level3ManagerTest
         
         //assert
         Assert.False(mockLevel3Manager.helpPanel.activeSelf);
+    }
+
+    [UnityTest]
+    public IEnumerator FixedUpdate_DisablesInput_WhenAnswered()
+    {
+        //initialize dummy data
+        string dummyData = "{\"chapter3Questions\": [{ \"instructions\": \"instruction1\", \"correctValue\": 11, \"maximumValue\": 20, \"minimumValue\": 0, \"image\": \"image\" }]}";
+        mockLevel3Manager.textJSON = new TextAsset(dummyData);
+        progressTrackerLevel3.currentIndex = 0;
+
+        mockLevel3Manager.gameObject.SetActive(true);
+
+        // Act
+        yield return null;
+        mockLevel3Manager.checkAnswer(); // hasAnswered = true
+        yield return new WaitForFixedUpdate();
+
+        // Assert
+        Assert.False(mockLevel3Manager.increaseButton.interactable);
+        Assert.False(mockLevel3Manager.decreaseButton.interactable); 
+
+    }
+
+    [UnityTest]
+    public IEnumerator FixedUpdate_DisablesInput_WhenMinimumValueExceeded()
+    {
+        //initialize dummy data
+        string dummyData = "{\"chapter3Questions\": [{ \"instructions\": \"instruction1\", \"correctValue\": 11, \"maximumValue\": 20, \"minimumValue\": 0, \"image\": \"image\" }]}";
+        mockLevel3Manager.textJSON = new TextAsset(dummyData);
+        progressTrackerLevel3.currentIndex = 0;
+        
+        mockLevel3Manager.gameObject.SetActive(true);
+
+        // Act
+        yield return null;
+        mockLevel3Manager.setCurrentValue(-1); // exceeds minimum value
+        yield return new WaitForFixedUpdate();
+
+        // Assert
+        Assert.False(mockLevel3Manager.decreaseButton.interactable); 
+        Assert.True(mockLevel3Manager.increaseButton.interactable);
+
+    }
+
+
+    [UnityTest]
+    public IEnumerator FixedUpdate_DisablesInput_WhenMaximumValueExceeded()
+    {
+        //initialize dummy data
+        string dummyData = "{\"chapter3Questions\": [{ \"instructions\": \"instruction1\", \"correctValue\": 11, \"maximumValue\": 20, \"minimumValue\": 0, \"image\": \"image\" }]}";
+        mockLevel3Manager.textJSON = new TextAsset(dummyData);
+        progressTrackerLevel3.currentIndex = 0;
+
+        mockLevel3Manager.gameObject.SetActive(true);
+
+        // Act
+        yield return null;
+        mockLevel3Manager.setCurrentValue(21); // exceeds maximum value
+        yield return new WaitForFixedUpdate();
+
+        // Assert
+        Assert.False(mockLevel3Manager.increaseButton.interactable);
+        Assert.True(mockLevel3Manager.decreaseButton.interactable); 
+
     }
 }

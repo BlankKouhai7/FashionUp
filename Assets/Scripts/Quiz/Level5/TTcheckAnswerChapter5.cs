@@ -60,22 +60,9 @@ public class TTcheckAnswerChapter5 : MonoBehaviour
         }
         else
         {
+            // Time Trial feature: wrong MCQ answers do not reveal the correct option.
             Debug.Log("Wrong Answer");
             selectedButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
-
-            // Time Trial feature: wrong MCQ answers do not reveal the correct option.
-            // True/False still shows correct/wrong button feedback.
-            if (questionType == "True or False")
-            {
-                if (trueButton != null && trueButton.GetComponentInChildren<TextMeshProUGUI>().text == currentQuestion.correctAnswer)
-                {
-                    trueButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
-                }
-                else if (falseButton != null)
-                {
-                    falseButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
-                }
-            }
         }
 
         if (nextButton != null) nextButton.gameObject.SetActive(true);

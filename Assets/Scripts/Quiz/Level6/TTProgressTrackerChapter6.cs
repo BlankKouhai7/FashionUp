@@ -18,7 +18,7 @@ public class TTProgressTrackerChapter6 : MonoBehaviour
     {
         Debug.Log(progress);
 
-        checkAnswerChapter6.userAnswer = "";
+        TTcheckAnswerChapter6.userAnswer = "";
 
         // reset TT logic
         TTcheckAnswerChapter6.answeredCorrectly = false;

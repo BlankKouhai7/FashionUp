@@ -36,6 +36,8 @@ public class TTResultsTests
 
     private Sprite rustySprite;
 
+    private float savedBestTime;
+
     [UnitySetUp]
     public IEnumerator SetUp()
     {
@@ -78,6 +80,8 @@ public class TTResultsTests
 
         mockResults.gameObject.SetActive(false);
 
+        savedBestTime = PlayerPrefs.HasKey("Level1BestTime") ? PlayerPrefs.GetFloat("Level1BestTime") : -1f;
+
         yield return new WaitForSeconds(1f);
     }
 
@@ -94,6 +98,12 @@ public class TTResultsTests
 
         // reset timerTT static vars
         timerTT.currentTime = 0f;
+
+        // restore saved best time if exists
+        if (savedBestTime > -1f)
+        {
+            PlayerPrefs.SetFloat("Level1BestTime", savedBestTime);
+        }
 
     }
 
@@ -131,7 +141,7 @@ public class TTResultsTests
 
 
     [UnityTest]
-    public IEnumerator Start_SetsDiamondSpriteFor15Seconds()
+    public IEnumerator Start_SetsDiamondSpriteFor15Seconds_AndGivesCorrectFeedback()
     {
         // Arrange
 
@@ -151,11 +161,12 @@ public class TTResultsTests
 
         // Assert
         Assert.AreEqual(diamondSprite, mockResults.medalFromScore.sprite);
+        Assert.True(mockResults.feedback.text.Contains("Blazing fast!"));
 
     }
 
     [UnityTest]
-    public IEnumerator Start_SetsGoldSpriteFor20Seconds()
+    public IEnumerator Start_SetsGoldSpriteFor20Seconds_AndGivesCorrectFeedback()
     {
         // Arrange
 
@@ -175,11 +186,12 @@ public class TTResultsTests
 
         // Assert
         Assert.AreEqual(goldSprite, mockResults.medalFromScore.sprite);
+        Assert.True(mockResults.feedback.text.Contains("Great job!"));
 
     }
 
     [UnityTest]
-    public IEnumerator Start_SetsSilverSpriteFor25Seconds()
+    public IEnumerator Start_SetsSilverSpriteFor25Seconds_AndGivesCorrectFeedback()
     {
         // Arrange
 
@@ -199,10 +211,11 @@ public class TTResultsTests
 
         // Assert
         Assert.AreEqual(silverSprite, mockResults.medalFromScore.sprite);
+        Assert.True(mockResults.feedback.text.Contains("Solid speed!"));
     }
 
     [UnityTest]
-    public IEnumerator Start_SetsBronzeSpriteFor30Seconds()
+    public IEnumerator Start_SetsBronzeSpriteFor30Seconds_AndGivesCorrectFeedback()
     {
         // Arrange
 
@@ -222,10 +235,11 @@ public class TTResultsTests
 
         // Assert
         Assert.AreEqual(bronzeSprite, mockResults.medalFromScore.sprite);
+        Assert.True(mockResults.feedback.text.Contains("Just in time!"));
     }
 
     [UnityTest]
-    public IEnumerator Start_SetsRustSpriteFor31Seconds()
+    public IEnumerator Start_SetsRustSpriteFor31Seconds_AndGivesCorrectFeedback()
     {
         // Arrange
 
@@ -245,37 +259,7 @@ public class TTResultsTests
 
         // Assert
         Assert.AreEqual(rustySprite, mockResults.medalFromScore.sprite);
-    }
-
-
-    [Test]
-    public void getTimeFeedback_ReturnsCorrectFeedbackText_BasedOnTime()
-    {
-        // Arrange
-
-        // its possible the game objs are still destroyed when this test runs
-        // since it is a coroutine, resulting in error. If game objs are still
-        // destroyed, rerun setup 
-        if (mockResults == null)
-        {
-            SetUp();
-        }
-
-        var time1 = 15f;
-        var time2 = 20f;
-
-        // Act
-        var feedbackText1 = mockResults.getTimeFeedback(time1);
-        var feedbackText2 = mockResults.getTimeFeedback(time2);
-
-        Debug.Log(feedbackText1);
-        Debug.Log(feedbackText2);
-
-        // Assert
-        Assert.True(feedbackText1.Contains("Blazing fast!"));
-        Assert.True(feedbackText2.Contains("Great job!"));
-
-
+        Assert.True(mockResults.feedback.text.Contains("You stayed with it!"));
     }
 
     [Test]
@@ -296,6 +280,29 @@ public class TTResultsTests
         Assert.AreEqual("00:15", formattedTime2);
         Assert.AreEqual("02:03", formattedTime3);
 
+    }
+
+    [Test]
+    public void updateTime_UpdatesBestTime_IfCurrentTimeIsShorter()
+    {
+        // Arrange
+
+        // its possible the game objs are still destroyed when this test runs
+        // since it is a coroutine, resulting in error. If game objs are still
+        // destroyed, rerun setup 
+        if (mockResults == null)
+        {
+            SetUp();
+        }
+
+        PlayerPrefs.SetFloat("Level1BestTime", 11f);
+
+        // Act
+        timerTT.currentTime = 10f;
+        mockResults.updateTime();
+
+        // Assert
+        Assert.AreEqual(10f, PlayerPrefs.GetFloat("Level1BestTime"));
     }
 
 }

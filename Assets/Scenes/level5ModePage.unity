@@ -1255,6 +1255,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8478649879730157630, guid: 395067e6bc2954f15be26c2126052b1e, type: 3}
+      propertyPath: m_text
+      value: Level Information
+      objectReference: {fileID: 0}
+    - target: {fileID: 8478649879730157630, guid: 395067e6bc2954f15be26c2126052b1e, type: 3}
       propertyPath: m_fontSize
       value: 30
       objectReference: {fileID: 0}

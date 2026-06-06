@@ -61,7 +61,7 @@ public class checkAnswerChapter5 : MonoBehaviour
                 clr.normalColor = Color.green;
                 clr.disabledColor = Color.green;
                 progressTrackerChapter5.currentScore += 1;
-                selectedButton.image.sprite = Resources.Load<Sprite>("CorrectButton");
+                selectedButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
             }
             else
             {

@@ -120,7 +120,7 @@ public class TTProgressTrackerTests
     }
 
     [UnityTest]
-    public IEnumerator Start_DisplaysCorrectProgressTextAndResetsUserAnswer_AfterCallingNextQuestion()
+    public IEnumerator Start_UpdatesProgressTextAndUserAnswer_AfterCallingNextQuestion()
     {
         // Arrange
         TTcheckAnswer.userAnswer = "A selected answer";

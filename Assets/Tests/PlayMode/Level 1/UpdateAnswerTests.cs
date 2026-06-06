@@ -105,7 +105,7 @@ public class UpdateAnswerTests
 
         // initialise sprites
         normalButtonSprite = Resources.Load<Sprite>("NormalButton");
-        selectedButtonSprite = Resources.Load<Sprite>("Selected");
+        selectedButtonSprite = Resources.Load<Sprite>("SelectedFinal");
 
     }
 

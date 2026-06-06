@@ -63,6 +63,7 @@ public class QuestionManagerLevel4Tests
         }
 
         questionManagerGO = new GameObject("questionManager");
+        questionManagerGO.SetActive(false);
         mockQuestionManager = questionManagerGO.AddComponent<questionManagerChapter4>();
 
         imageBasedQuestionGO = new GameObject("imageBasedQuestion");
@@ -89,18 +90,22 @@ public class QuestionManagerLevel4Tests
         option1GO = new GameObject("Option1");
         option1GO.AddComponent<Image>();
         mockQuestionManager.option1 = option1GO.AddComponent<Button>();
+        mockQuestionManager.option1.transform.position = new Vector3(1, 2, 3);
 
         option2GO = new GameObject("Option2");
         option2GO.AddComponent<Image>();
         mockQuestionManager.option2 = option2GO.AddComponent<Button>();
+        mockQuestionManager.option2.transform.position = new Vector3(1, 2, 3);
 
         option3GO = new GameObject("Option3");
         option3GO.AddComponent<Image>();
         mockQuestionManager.option3 = option3GO.AddComponent<Button>();
+        mockQuestionManager.option3.transform.position = new Vector3(1, 2, 3);
 
         option4GO = new GameObject("Option4");
         option4GO.AddComponent<Image>();
         mockQuestionManager.option4 = option4GO.AddComponent<Button>();
+        mockQuestionManager.option4.transform.position = new Vector3(1, 2, 3);
 
         mockQuestionManager.MCQField = new GameObject("MCQField");
 
@@ -114,8 +119,6 @@ public class QuestionManagerLevel4Tests
         mockQuestionManager.imagePlaceholder = imagePlaceholderGO.AddComponent<Image>();
 
         mockQuestionManager.submitButton = new GameObject("submitButton");
-
-        mockQuestionManager.gameObject.SetActive(false);
 
         // reset affected static vars
         checkAnswerChapter4.questionIndex = 0;
@@ -162,7 +165,6 @@ public class QuestionManagerLevel4Tests
         mockQuestionManager.textJSON = new TextAsset(testQuestionData);
 
         List<string> options = new List<string>();
-        Debug.Log("running mcq test");
 
         // Act
         // waits for one frame to allow Start() to run
@@ -188,11 +190,53 @@ public class QuestionManagerLevel4Tests
 
         // tests whether question prompt is displayed  
         // could not use AreEqual because for some reason it failed even though the prompt text was "Test Question" 
+        Assert.True(mockQuestionManager.prompt.text.Contains("Test Question"));
+    }
+
+    [UnityTest]
+    public IEnumerator Start_Displays2OptionsCorrectly()
+    {
+        // Arrange
+
+        // its possible the game objs are still destroyed when this test runs
+        // since it is a coroutine, resulting in error. If game objs are still
+        // destroyed, rerun setup 
+        if (mockQuestionManager == null)
+        {
+            SetUp();
+        }
+
+        string testQuestionData = "{\"QuizQuestions\": [{ \"type\": \"2Options\", \"prompt\": \"Test Question​\", \"correctAnswer\": \"Option 2\", \"otherOptions\": [\"Option 1​\"]}]}";
+        mockQuestionManager.textJSON = new TextAsset(testQuestionData);
+
+        List<string> options = new List<string>();
+
+        // Act
+        // waits for one frame to allow Start() to run
+        mockQuestionManager.gameObject.SetActive(true);
+        yield return null;
+
+        // Assert
+        Assert.True(mockQuestionManager.MCQQuestionField.activeSelf);
+        Assert.True(mockQuestionManager.MCQField.activeSelf);
+
+        // checks amongst the randomised options that all of the possible options managed to be displayed
+        options.Add(mockQuestionManager.q1.text);
+        options.Add(mockQuestionManager.q2.text);
+
+        // had to check if it contained "Option x" as a substring instead of just using options.Contains("Option x")
+        // because it was failing even though they contained the exact texts  
+        Assert.True(options.Any(o => o.Contains("Option 1")));
+        Assert.True(options.Any(o => o.Contains("Option 2")));
+
+        // tests whether question prompt is displayed  
+        // could not use AreEqual because for some reason it failed even though the prompt text was "Test Question" 
+        Assert.True(mockQuestionManager.prompt.text.Contains("Test Question"));
     }
 
 
     [UnityTest]
-    public IEnumerator Start_DisplaysImageBasedCorrectly()
+    public IEnumerator Start_Displays2OptionsImageBasedCorrectly()
     {
         // Arrange
 
@@ -211,7 +255,6 @@ public class QuestionManagerLevel4Tests
 
         List<string> options = new List<string>();
 
-        Debug.Log("running image test");
         // Act
         // waits for one frame to allow Start() to run
         mockQuestionManager.gameObject.SetActive(true);
@@ -255,7 +298,6 @@ public class QuestionManagerLevel4Tests
 
         List<string> options = new List<string>();
 
-        Debug.Log("running ToF test");
         // Act
         // waits for one frame to allow Start() to run
         mockQuestionManager.gameObject.SetActive(true);

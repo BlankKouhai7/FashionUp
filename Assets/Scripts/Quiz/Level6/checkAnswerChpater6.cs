@@ -75,11 +75,13 @@ public class checkAnswerChapter6 : MonoBehaviour
                     if(userAnswer == falseButton.GetComponentInChildren<TextMeshProUGUI>().text)
                     {
                         falseButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+                        falseButton.GetComponentInChildren<TextMeshProUGUI>().color = new Color(0f/255f,0f/255f,0f/255f);
                         trueButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
                     }
                     else
                     {
                         trueButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+                        trueButton.GetComponentInChildren<TextMeshProUGUI>().color = new Color(0f/255f,0f/255f,0f/255f);
                         falseButton.image.sprite = Resources.Load<Sprite>("CorrectAnswer");   
                     }
                     trueButton.interactable = false;
@@ -107,6 +109,7 @@ public class checkAnswerChapter6 : MonoBehaviour
                     supposedlyCorrect.disabledColor = Color.green;
                     correctAns.colors = supposedlyCorrect;
                     selectedButton.image.sprite = Resources.Load<Sprite>("WrongAnswer");
+                    selectedButton.GetComponentInChildren<TextMeshProUGUI>().color = new Color(0f/255f,0f/255f,0f/255f);
                     correctAns.image.sprite = Resources.Load<Sprite>("CorrectAnswer");
                 }
             }
