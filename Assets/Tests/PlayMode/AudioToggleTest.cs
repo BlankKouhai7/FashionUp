@@ -71,7 +71,7 @@ public class AudioToggleTests
     }
 
     [UnityTest]
-    public IEnumerator Start_DoesNotPlayMusic_WhenDisabledByDefault()
+    public IEnumerator Start_PlaysMusic_WhenEnabledByDefault()
     {
         yield return new WaitForSeconds(0.5f);
 
@@ -82,7 +82,7 @@ public class AudioToggleTests
         var backgroundMusic = GetBackgroundMusic(audioManager);
 
         // Assert
-        Assert.False(backgroundMusic.isPlaying, "Music should not be playing by default.");
+        Assert.True(backgroundMusic.isPlaying, "Music should be playing by default.");
     }
 
 
