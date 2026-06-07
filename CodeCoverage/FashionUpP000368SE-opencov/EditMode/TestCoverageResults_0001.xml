@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CoverageSession xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Version="0.0.0.0">
+  <Summary numSequencePoints="12" visitedSequencePoints="12" numBranchPoints="0" visitedBranchPoints="0" sequenceCoverage="100.0" branchCoverage="0.0" maxCyclomaticComplexity="0" minCyclomaticComplexity="0" maxCrapScore="0" minCrapScore="0" visitedClasses="1" numClasses="1" visitedMethods="2" numMethods="2" />
+  <Modules>
+    <Module>
+      <Summary numSequencePoints="12" visitedSequencePoints="12" numBranchPoints="0" visitedBranchPoints="0" sequenceCoverage="100.0" branchCoverage="0.0" maxCyclomaticComplexity="0" minCyclomaticComplexity="0" maxCrapScore="0" minCrapScore="0" visitedClasses="1" numClasses="1" visitedMethods="2" numMethods="2" />
+      <ModuleTime>0001-01-01T00:00:00</ModuleTime>
+      <ModuleName>Runtime</ModuleName>
+      <Files>
+        <File uid="1" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/AboutPanel/ScrollResetOnEnable.cs" />
+        <File uid="2" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Glossary/GlossaryNavigation.cs" />
+        <File uid="3" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/HomeButton.cs" />
+        <File uid="4" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Navigation.cs" />
+        <File uid="5" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/PanelManager.cs" />
+        <File uid="6" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/ProgressTracking/MedalManager.cs" />
+        <File uid="7" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level1/TTProgressTracker.cs" />
+        <File uid="8" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level1/TTResultsLevel1.cs" />
+        <File uid="9" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level1/TTUpdateAnswer.cs" />
+        <File uid="10" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level1/TTcheckAnswer.cs" />
+        <File uid="11" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level1/TTquestionManager.cs" />
+        <File uid="12" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level1/checkAnswer.cs" />
+        <File uid="13" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level1/progressTracker.cs" />
+        <File uid="14" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level1/questionManager.cs" />
+        <File uid="15" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level1/results.cs" />
+        <File uid="16" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level1/updateAnswer.cs" />
+        <File uid="17" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level2/TTcheckAnswerLevel2.cs" />
+        <File uid="18" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level2/TTprogressTrackerLevel2.cs" />
+        <File uid="19" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level2/TTquestionManagerLevel2.cs" />
+        <File uid="20" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level2/TTresultsLevel2.cs" />
+        <File uid="21" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level2/TTupdateAnswerLevel2.cs" />
+        <File uid="22" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level2/checkAnswerChapter2.cs" />
+        <File uid="23" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level2/progressTrackerChapter2.cs" />
+        <File uid="24" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level2/questionManagerChapter2.cs" />
+        <File uid="25" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level2/resultsChapter2.cs" />
+        <File uid="26" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level2/updateAnswerChapter2.cs" />
+        <File uid="27" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level3/Level3Manager.cs" />
+        <File uid="28" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level3/TTLevel3Manager.cs" />
+        <File uid="29" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level3/TTprogressTrackerLevel3.cs" />
+        <File uid="30" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level3/TTresultsLevel3.cs" />
+        <File uid="31" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level3/progressTrackerLevel3.cs" />
+        <File uid="32" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level3/resultsLevel3.cs" />
+        <File uid="33" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level4/TTProgressTrackerChapter4.cs" />
+        <File uid="34" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level4/TTResultsChapter4.cs" />
+        <File uid="35" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level4/TTUpdateAnswerChapter4.cs" />
+        <File uid="36" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level4/TTcheckAnswerChapter4.cs" />
+        <File uid="37" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level4/TTquestionManagerChapter4.cs" />
+        <File uid="38" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level4/checkAnswerChapter4.cs" />
+        <File uid="39" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level4/progressTrackerChapter4.cs" />
+        <File uid="40" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level4/questionManagerChapter4.cs" />
+        <File uid="41" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level4/resultsChapter4.cs" />
+        <File uid="42" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level4/updateAnswerChapter4.cs" />
+        <File uid="43" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level5/TTProgressTrackerChapter5.cs" />
+        <File uid="44" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level5/TTResultsChapter5.cs" />
+        <File uid="45" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level5/TTUpdateAnswerChapter5.cs" />
+        <File uid="46" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level5/TTcheckAnswerChapter5.cs" />
+        <File uid="47" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level5/TTquestionManagerChapter5.cs" />
+        <File uid="48" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level5/checkAnswerChapter5.cs" />
+        <File uid="49" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level5/progressTrackerChapter5.cs" />
+        <File uid="50" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level5/questionManagerChapter5.cs" />
+        <File uid="51" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level5/resultsChapter5.cs" />
+        <File uid="52" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level5/updateAnswerChapter5.cs" />
+        <File uid="53" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level6/TTProgressTrackerChapter6.cs" />
+        <File uid="54" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level6/TTcheckAnswerChapter6.cs" />
+        <File uid="55" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level6/TTquestionManagerChapter6.cs" />
+        <File uid="56" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level6/TTresultsChapter6.cs" />
+        <File uid="57" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level6/TTupdateAnswerChapter6.cs" />
+        <File uid="58" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level6/checkAnswerChpater6.cs" />
+        <File uid="59" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level6/progressTrackerChapter6.cs" />
+        <File uid="60" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level6/questionManagerChpater6.cs" />
+        <File uid="61" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level6/resultsChpater6.cs" />
+        <File uid="62" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Quiz/Level6/updateAnswerChpater6.cs" />
+        <File uid="63" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/ResultManager.cs" />
+        <File uid="64" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Scoreboard/HistoryManager.cs" />
+        <File uid="65" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Scoreboard/PlayHistoryEntry.cs" />
+        <File uid="66" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Scoreboard/ResetScoreManager.cs" />
+        <File uid="67" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Scoreboard/ScoreboardManager.cs" />
+        <File uid="68" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Settings/AudioManager.cs" />
+        <File uid="69" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/Settings/SettingsToggleHandler.cs" />
+        <File uid="70" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/showInstructionsPanel.cs" />
+        <File uid="71" fullPath="D:/UnityProjects/FashionUpP000368SE/Assets/Scripts/stopwatch.cs" />
+      </Files>
+      <Classes>
+        <Class>
+          <Summary numSequencePoints="12" visitedSequencePoints="12" numBranchPoints="0" visitedBranchPoints="0" sequenceCoverage="100.0" branchCoverage="0.0" maxCyclomaticComplexity="0" minCyclomaticComplexity="0" maxCrapScore="0" minCrapScore="0" visitedClasses="1" numClasses="1" visitedMethods="2" numMethods="2" />
+          <FullName>PanelManager</FullName>
+          <Methods>
+            <Method visited="true" cyclomaticComplexity="0" nPathComplexity="0" sequenceCoverage="100.0" branchCoverage="0" crapScore="0" isConstructor="false" isStatic="false" isGetter="false" isSetter="false">
+              <Summary numSequencePoints="6" visitedSequencePoints="6" numBranchPoints="0" visitedBranchPoints="0" sequenceCoverage="100.0" branchCoverage="0" maxCyclomaticComplexity="0" minCyclomaticComplexity="0" maxCrapScore="0" minCrapScore="0" visitedClasses="0" numClasses="0" visitedMethods="1" numMethods="1" />
+              <MetadataToken>100663337</MetadataToken>
+              <Name>System.Void PanelManager::ShowPanel(UnityEngine.GameObject)</Name>
+              <FileRef uid="5" />
+              <SequencePoints>
+                <SequencePoint vc="2" uspid="10595" ordinal="0" offset="0" sl="8" sc="5" el="8" ec="5" bec="0" bev="0" fileid="5" />
+                <SequencePoint vc="2" uspid="10596" ordinal="0" offset="1" sl="9" sc="9" el="9" ec="9" bec="0" bev="0" fileid="5" />
+                <SequencePoint vc="1" uspid="10597" ordinal="0" offset="12" sl="10" sc="9" el="10" ec="9" bec="0" bev="0" fileid="5" />
+                <SequencePoint vc="1" uspid="10598" ordinal="0" offset="13" sl="11" sc="13" el="11" ec="13" bec="0" bev="0" fileid="5" />
+                <SequencePoint vc="1" uspid="10599" ordinal="0" offset="21" sl="12" sc="9" el="12" ec="9" bec="0" bev="0" fileid="5" />
+                <SequencePoint vc="2" uspid="10600" ordinal="0" offset="22" sl="13" sc="5" el="13" ec="5" bec="0" bev="0" fileid="5" />
+              </SequencePoints>
+              <BranchPoints />
+            </Method>
+            <Method visited="true" cyclomaticComplexity="0" nPathComplexity="0" sequenceCoverage="100.0" branchCoverage="0" crapScore="0" isConstructor="false" isStatic="false" isGetter="false" isSetter="false">
+              <Summary numSequencePoints="6" visitedSequencePoints="6" numBranchPoints="0" visitedBranchPoints="0" sequenceCoverage="100.0" branchCoverage="0" maxCyclomaticComplexity="0" minCyclomaticComplexity="0" maxCrapScore="0" minCrapScore="0" visitedClasses="0" numClasses="0" visitedMethods="1" numMethods="1" />
+              <MetadataToken>100663338</MetadataToken>
+              <Name>System.Void PanelManager::HidePanel(UnityEngine.GameObject)</Name>
+              <FileRef uid="5" />
+              <SequencePoints>
+                <SequencePoint vc="2" uspid="10601" ordinal="0" offset="0" sl="17" sc="5" el="17" ec="5" bec="0" bev="0" fileid="5" />
+                <SequencePoint vc="2" uspid="10602" ordinal="0" offset="1" sl="18" sc="9" el="18" ec="9" bec="0" bev="0" fileid="5" />
+                <SequencePoint vc="1" uspid="10603" ordinal="0" offset="12" sl="19" sc="9" el="19" ec="9" bec="0" bev="0" fileid="5" />
+                <SequencePoint vc="1" uspid="10604" ordinal="0" offset="13" sl="20" sc="13" el="20" ec="13" bec="0" bev="0" fileid="5" />
+                <SequencePoint vc="1" uspid="10605" ordinal="0" offset="15" sl="22" sc="9" el="22" ec="9" bec="0" bev="0" fileid="5" />
+                <SequencePoint vc="2" uspid="10606" ordinal="0" offset="23" sl="23" sc="5" el="23" ec="5" bec="0" bev="0" fileid="5" />
+              </SequencePoints>
+              <BranchPoints />
+            </Method>
+          </Methods>
+        </Class>
+      </Classes>
+    </Module>
+  </Modules>
+</CoverageSession>
