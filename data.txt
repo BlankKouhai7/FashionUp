@@ -1,0 +1,69 @@
+Data management information
+
+Currently, this project does not make use of dedicated databases and instead manages data in JSON files and in the built-in Unity class, PlayerPrefs. Hence, there is no database type, version, connection address or authorisation information required for this project.
+
+
+Example JSON structure for question storage:
+
+Below represents an example JSON structure used for multiple-choice based levels (1, 2, 4, 5, 6).
+
+{
+    "chapter": "1",
+    "QuizQuestions":
+    [
+        {
+            "type": "Multiple Choice",
+            "prompt": "Which of the following best describes a textile fibre?​",
+            "correctAnswer": "A long, thin structure that forms yarns​",
+            "otherOptions": ["A finished garment​", "A chemical dye​", "A fabric finish​"]
+        },
+        {   "type": "Image-based",
+            "prompt": "Which material matches the image shown?​",
+            "correctAnswer": "Cotton",
+            "otherOptions": ["Wool", "Polyester", "Silk"],
+            "image":"cotton" 
+        },
+        {
+            "type":"True or False",
+            "prompt": "Wool fibres come from animal sources​.",
+            "correctAnswer": "True"
+        }
+    ]
+}
+
+Below represents an example JSON structure for questions used in level 3.
+
+{
+    "chapter": "3",
+    "chapter3Questions":
+    [
+        {
+            "instructions": "Determine the number of weft yarns inserted across the fabric​",
+            "correctValue": 10,
+            "maximumValue": 20,
+            "minimumValue": 0,
+            "image": "q1L3"
+        }
+    ]
+}
+
+
+Storing scores/times in PlayerPrefs:
+
+Data stored in PlayerPrefs is in the form of key-value pairs.
+
+Best scores/times for each level are stored in keys named "Level_BestScore" and "Level_BestTime". Scores are stored as integers, and times are stored as floats.
+
+e.g.
+- "Level1BestScore": 10
+- "Level2BestScore": 9
+- "Level1BestTime": 15.0
+- "Level2BestTime": 20.0
+
+Past 50 scores/times achieved for each level are stored in keys named "Level_ScoreHistory" and "Level_TimeHistory". The past 50 scores/times are concatenated together (using a '|' character as a delimiter) in a single string stored in each key.
+
+e.g.
+- "Level1ScoreHistory": "2026-05-01,7|2026-05-01,8|2026-05-02,10"
+- "Level1TimeHistory": "2026-05-01,30.0|2026-05-01,25.0"
+- "Level2ScoreHistory": "2026-05-10,7|2026-05-05,6|2026-05-12,4|2026-05-12,2"
+- "Level2TimeHistory": "2026-05-15,30.0|2026-05-11,25.0|2026-05-10,22.0|2026-05-08,29.0|2026-05-07,19.0"
