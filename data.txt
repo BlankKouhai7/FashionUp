@@ -46,3 +46,24 @@ Below represents an example JSON structure for questions used in level 3.
         }
     ]
 }
+
+
+Storing scores/times in PlayerPrefs:
+
+Data stored in PlayerPrefs is in the form of key-value pairs.
+
+Best scores/times for each level are stored in keys named "Level_BestScore" and "Level_BestTime". Scores are stored as integers, and times are stored as floats.
+
+e.g.
+- "Level1BestScore": 10
+- "Level2BestScore": 9
+- "Level1BestTime": 15.0
+- "Level2BestTime": 20.0
+
+Past 50 scores/times achieved for each level are stored in keys named "Level_ScoreHistory" and "Level_TimeHistory". The past 50 scores/times are concatenated together (using a '|' character as a delimiter) in a single string stored in each key.
+
+e.g.
+- "Level1ScoreHistory": "2026-05-01,7|2026-05-01,8|2026-05-02,10"
+- "Level1TimeHistory": "2026-05-01,30.0|2026-05-01,25.0"
+- "Level2ScoreHistory": "2026-05-10,7|2026-05-05,6|2026-05-12,4|2026-05-12,2"
+- "Level2TimeHistory": "2026-05-15,30.0|2026-05-11,25.0|2026-05-10,22.0|2026-05-08,29.0|2026-05-07,19.0"
