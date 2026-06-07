@@ -1,0 +1,2 @@
+Known bugs and issues:
+- Scoreboard rows occasionally glitch and rows start overlapping
