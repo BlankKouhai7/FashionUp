@@ -14,11 +14,11 @@ public class ScrollResetOnEnableTests
     [UnitySetUp]
     public IEnumerator SetUp()
     {
-        // Load the MainMenu scene
+        // Load the AboutUsPage scene
         SceneManager.LoadScene("AboutUsPage");
         yield return new WaitForSeconds(1f);
 
-        // Find the MainAboutPanel (even if inactive)
+        // Find the aboutPanel (even if inactive)
         var aboutPanel = GameObject.FindObjectsOfType<Transform>(true)
             .FirstOrDefault(t => t.name == "Image")?.gameObject;
 
