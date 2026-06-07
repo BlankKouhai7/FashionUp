@@ -923,6 +923,10 @@ PrefabInstance:
       propertyPath: m_text
       value: '4. Dyeing & Colouring: Adding Colour '
       objectReference: {fileID: 0}
+    - target: {fileID: 4381196527499020439, guid: 934e133a0f7284718803286550b2cb21, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -934,6 +938,14 @@ PrefabInstance:
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: Navigation, Runtime
+      objectReference: {fileID: 0}
+    - target: {fileID: 4626215901852273773, guid: 934e133a0f7284718803286550b2cb21, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: -25.700075
+      objectReference: {fileID: 0}
+    - target: {fileID: 4626215901852273773, guid: 934e133a0f7284718803286550b2cb21, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 12.849963
       objectReference: {fileID: 0}
     - target: {fileID: 8943570741220131972, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_Name
@@ -1168,7 +1180,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4381196527499020439, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_text
-      value: '2. Yarns: How Fibres become usable'
+      value: '2. Yarns: How Fibres Become Usable'
       objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -1353,6 +1365,10 @@ PrefabInstance:
       propertyPath: m_text
       value: 5. Finishes & Functional Textiles
       objectReference: {fileID: 0}
+    - target: {fileID: 4381196527499020439, guid: 934e133a0f7284718803286550b2cb21, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -1364,6 +1380,14 @@ PrefabInstance:
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: Navigation, Runtime
+      objectReference: {fileID: 0}
+    - target: {fileID: 4626215901852273773, guid: 934e133a0f7284718803286550b2cb21, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: -25.700075
+      objectReference: {fileID: 0}
+    - target: {fileID: 4626215901852273773, guid: 934e133a0f7284718803286550b2cb21, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 12.849963
       objectReference: {fileID: 0}
     - target: {fileID: 8943570741220131972, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_Name
@@ -1862,6 +1886,10 @@ PrefabInstance:
       propertyPath: m_text
       value: 6. Selecting Textiles for End Use
       objectReference: {fileID: 0}
+    - target: {fileID: 4381196527499020439, guid: 934e133a0f7284718803286550b2cb21, type: 3}
+      propertyPath: m_HorizontalAlignment
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -1873,6 +1901,14 @@ PrefabInstance:
     - target: {fileID: 4515610012074174531, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_TargetAssemblyTypeName
       value: Navigation, Runtime
+      objectReference: {fileID: 0}
+    - target: {fileID: 4626215901852273773, guid: 934e133a0f7284718803286550b2cb21, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: -25.70038
+      objectReference: {fileID: 0}
+    - target: {fileID: 4626215901852273773, guid: 934e133a0f7284718803286550b2cb21, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 12.849811
       objectReference: {fileID: 0}
     - target: {fileID: 8943570741220131972, guid: 934e133a0f7284718803286550b2cb21, type: 3}
       propertyPath: m_Name
